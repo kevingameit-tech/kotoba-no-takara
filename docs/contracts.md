@@ -1,14 +1,14 @@
 # Contracts between modules (v0)
 
-> **Status: v0 draft.** Written by Kevin on 2026-10-05, presented at the lab on 2026-10-12.
+> **Status: v0.2 draft.** Written by Kevin on 2026-10-05, updated on 2026-10-07, presented at the lab on 2026-10-12.
 > Items marked **PROPOSAL** are decided by the team vote on 2026-10-12 or by the owners before the freeze date.
 
 **Why this file exists.** Four people build four parts of one game at the same time. A contract fixes the names, signatures and data shapes that two parts use to talk to each other, so each person can work (and test with fakes) without waiting for the others.
 
 **How to change a contract.**
 
-- Before its freeze date: a normal pull request with 1 approval from the other side of the contract.
-- After its freeze date: a pull request with **2 approvals** (one from the other side), the `contract` label, and a line in the [changelog](#14-changelog). Code on both sides and the fakes (for example `FakeQuizEngine`) change in the same pull request.
+- Before its freeze date: a normal pull request, with the agreement of the other side of the contract (a comment in the pull request or a message in the team group).
+- After its freeze date: a pull request with the **written agreement of the other side** in the pull request (a comment such as "agreed" or "de acord"), the `contract` label, and a line in the [changelog](#14-changelog). Since 2026-10-07 GitHub needs no approval, only the automatic checks. Code on both sides and the fakes (for example `FakeQuizEngine`) change in the same pull request.
 
 ## Contents
 
@@ -65,7 +65,7 @@ Other options on the ballot: **B** 384x216 canvas_items; **C** 384x216 viewport 
 
 ## 3. Folders and ownership
 
-One owner per folder and per scene. Others change it only through an issue or with the owner's approval. `.github/CODEOWNERS` mirrors this table.
+One owner per folder and per scene. Others change it only through an issue or with the owner's agreement. `.github/CODEOWNERS` lists the same owners with every rule commented out: since 2026-10-07 a PR needs no approval, so GitHub does not request reviews automatically.
 
 | Path | Owner | Content |
 |---|---|---|
@@ -83,7 +83,7 @@ One owner per folder and per scene. Others change it only through an issue or wi
 | `docs/` | Kevin (`contracts.md`, `ghid-git/`), Ioana (`DEFINITION_OF_DONE.md`) | documentation |
 | `CONTRIBUTING.md`, `.github/pull_request_template.md`, `.github/ISSUE_TEMPLATE/` | Ioana | contribution rules, PR and issue templates |
 | `tests/fakes/`, `.gutconfig.json` | Ioana | `FakeQuizEngine` and other fakes, GUT settings used by CI |
-| `README.md`, `LICENSE`, `.github/CODEOWNERS` | Kevin | front page, code licence, review owners |
+| `README.md`, `LICENSE`, `.github/CODEOWNERS` | Kevin | front page, code licence, owner list (rules off) |
 | `PRIVACY.md` | Kevin and Mariana | privacy note (RO/EN) |
 | `.github/workflows/` | Ioana | CI: jobs `validate-data` and `gut-tests` |
 | `project.godot` | small dedicated PRs only; Input Map and resolution: David; each autoload line: its owner | project settings |
@@ -215,7 +215,16 @@ Kana item:
 
 `script` is `"hira"` or `"kata"`. `row` is one of `a k s t n h m y r w`, or `n_final` for ん / ン. `romaji` is Hepburn; `alt_romaji` lists other accepted spellings for typing mode. Audio fields are added later (Could) with a `schema_version` bump.
 
-Pool ids frozen on 2026-10-19 for chapter 1: `c1_row_a`, `c1_row_k`, `c1_row_s`, `c1_row_t`, `c1_row_n`, `c1_row_h`, `c1_row_m`, `c1_row_y`, `c1_row_r`, `c1_row_w`, `c1_boss_tengu`. Chapter 2 pool ids are fixed on 2026-11-16 (`c2_katakana_all` in `pools.json` is a draft until then). Scenes and encounters pass only pool ids, never item lists.
+Pool ids frozen on 2026-10-19 for chapter 1: `c1_row_a`, `c1_row_k`, `c1_row_s`, `c1_row_t`, `c1_row_n`, `c1_row_h`, `c1_row_m`, `c1_row_y`, `c1_row_r`, `c1_row_w` (one row each, for practice and NPC lessons), `c1_rows_a_k`, `c1_rows_s_t`, `c1_rows_n_h_m`, `c1_rows_y_r_w` (the 4 regular enemies: each asks the new rows since the previous enemy, so battles cover all 46 hiragana before the boss) `c1_boss_tengu` and `c1_boss_tengu_phase2` (the 17 hiragana with `confusable_ids`, for the Tengu's phase 2). Chapter 2 pool ids are fixed on 2026-11-16 (`c2_katakana_all` in `pools.json` is a draft until then). Scenes and encounters pass only pool ids, never item lists.
+
+**Real data for stubs (use it now).** Fakes and first scenes read these ids, which already exist in `data/`:
+
+| What | Id | Content |
+|---|---|---|
+| Pools | `c1_row_a`, `c1_row_k` | 10 hiragana: あいうえお, かきくけこ |
+| Encounter | `c1_kappa_1` | pool `c1_rows_a_k` (the same 10 hiragana), enemy `placeholder.tres` |
+| Boss encounter | `c1_boss_tengu` | pool `c1_boss_tengu` (all 46 hiragana) |
+| Dialogue | `c1_intro_kenji` | 6 lines by Kenji-sensei, the last one sets the flag `c1_intro_done` |
 
 ## 8. QuestionBank and QuizEngine
 
@@ -244,6 +253,7 @@ extends RefCounted
 
 signal answered(qid: String, item_id: String, correct: bool, elapsed_ms: int)
 
+func _init(bank: Object = null) -> void      # data source; null = the QuestionBank autoload
 func start(pool_id: String, rng_seed: int = -1) -> void
 func next_question() -> Dictionary
 func submit(qid: String, answer: String, elapsed_ms: int) -> Dictionary
@@ -278,14 +288,18 @@ The parameter is named `rng_seed`, not `seed`, because `seed()` is a built-in GD
 
 Rules:
 
+- `QuizEngine.new()` uses the `QuestionBank` autoload. Tests pass any object with `get_pool()`, `get_item()` and `items_for()` (`QuizEngine.new(fake_bank)`), so they do not depend on `data/`.
 - `rng_seed = -1` means random. Any other value makes the order and the distractors deterministic (used by tests).
-- After `start()`, `next_question()` never returns an empty dictionary: when the pool runs out, it reshuffles.
+- After `start()`, `next_question()` never returns an empty dictionary: when the pool runs out, it reshuffles, and the same item never comes twice in a row. The only exception is a pool that `start()` could not find: then `start()` and `next_question()` call `push_error()` and `next_question()` returns `{}`.
 - `submit()` emits `answered` exactly once per `qid`. An unknown or already answered `qid` returns `{}` and calls `push_error()` (tests use `assert_push_error`).
-- Distractors come only from rows the player has already met and never equal the expected answer.
+- Distractors come only from rows the player has already met and never equal the expected answer. "Met" means every row, in the teaching order `a k s t n h m y r w n_final`, up to the last row used by the pool. Confusable kana (`confusable_ids`) come first, then the others; no reading appears twice.
+- `explain` is the item's `mnemonic` from `data/`. Both strings stay `""` until Kevin writes the mnemonic; the battle then shows only `expected`, with a `BATTLE_` text from `ui.csv`.
 - `"choice"` answers are compared exactly. `"type"` answers are normalised inside the engine (trim, lower case, romaji to kana).
 - The engine has no nodes, no UI and no timers. The battle UI measures `elapsed_ms`. **The battle decides damage**, the engine only says correct or wrong.
 - The engine does not call `Telemetry`; the battle forwards `answered` (section 13).
-- `get_state()` returns `{ item_id: { "box": int, "seen": int, "wrong": int } }` for the save file (Leitner boxes 1 to 3 are Should). `set_state()` accepts the same shape.
+- `get_state()` returns `{ item_id: { "box": int, "seen": int, "wrong": int } }` for the save file (Leitner boxes 1 to 3 are Should). `set_state()` accepts the same shape, casts the numbers with `int()` (a JSON save gives floats) and keeps `box` between 1 and 3.
+- Every `submit()` adds 1 to `seen`. A correct answer moves the item one box up (at most 3); a wrong one adds 1 to `wrong` and sends the item back to box 1.
+- v0.1 asks only `"choice"` questions. `"type"` comes after `RomajiConverter` (decision 10, 2026-11-16).
 
 ### FakeQuizEngine (Ioana)
 
@@ -345,6 +359,7 @@ Between Kevin (`data/encounters.json`) and Ioana (enemy `.tres`). Frozen **2026-
     "c1_boss_tengu": {
       "chapter": 1,
       "pool_id": "c1_boss_tengu",
+      "phase2_pool_id": "c1_boss_tengu_phase2",
       "is_boss": true,
       "enemy": "res://battle/data/enemies/placeholder.tres"
     }
@@ -360,6 +375,16 @@ Between Kevin (`data/encounters.json`) and Ioana (enemy `.tres`). Frozen **2026-
 | `is_boss` | bool | boss rules (phase 2, higher HP) |
 | `enemy` | String | `res://` path of an `EnemyData` or `BossData` `.tres` |
 | `phase2_pool_id` | String, optional (PROPOSAL) | harder pool for boss phase 2 (Should) |
+
+Encounter ids frozen on 2026-10-19 for chapter 1, in the order the player meets them (all in `data/encounters.json` today, every enemy on `placeholder.tres` until Ioana's `.tres` files exist):
+
+| Encounter id | `pool_id` | Rows asked |
+|---|---|---|
+| `c1_kappa_1` | `c1_rows_a_k` | a, k (10 hiragana) |
+| `c1_kodama_1` | `c1_rows_s_t` | s, t (10) |
+| `c1_tanuki_1` | `c1_rows_n_h_m` | n, h, m (15) |
+| `c1_kappa_2` | `c1_rows_y_r_w` | y, r, w and ん (11) |
+| `c1_boss_tengu` (boss) | `c1_boss_tengu`, phase 2 `c1_boss_tengu_phase2` | all 46; phase 2 the 17 with `confusable_ids` |
 
 ```gdscript
 # battle/data/enemy_data.gd (Ioana)
@@ -441,6 +466,7 @@ Owner: Mariana. Frozen **2026-10-26**. Saving is Should for v0.1.
 | `flags` | Dictionary, String to bool | David (dialogue) |
 | `hp`, `max_hp` | int | Ioana |
 | `quiz` | Dictionary from `QuizEngine.get_state()` | Kevin |
+| `pretest` | Dictionary `{ "form": "A", "score": 6 }`, `{}` before the pre-test | Kevin (pre-test screen) |
 | `version` | int, save schema version | Mariana |
 | `build` | String, game version | Mariana |
 
@@ -486,21 +512,39 @@ Fields added by `Telemetry` to every event:
 | `platform` | `"web_desktop"` \| `"web_android"` \| `"web_ios"` \| `"desktop"` |
 | `lang` | `Settings.lang` |
 
-Catalog (PLACEHOLDER, fields may change until 2026-10-26):
+Wire format (PROPOSAL, frozen with the catalog): each event travels as one JSON object, the six fields above plus `event` (the name from the catalog) and `data` (its fields). A batch is a JSON array of such objects, sent as the `text/plain` body of one POST. The backend stores one row per event with the columns `received_at, v, build, sid, t_ms, platform, lang, event, data`, where `data` is kept as JSON text. The analysis reads exactly this export.
+
+```json
+{"v": 1, "build": "0.1.0", "sid": "9f2c41d0e7ab5c3812fe06a9d4b7c1e5", "t_ms": 51234, "platform": "web_ios", "lang": "ro",
+ "event": "answer", "data": {"encounter_id": "c1_kappa_1", "qid": "q_0003", "item_id": "h_ki", "mode": "choice",
+ "correct": false, "elapsed_ms": 3120, "chosen": "sa"}}
+```
+
+Catalog (v1, PROPOSAL until the freeze on 2026-10-26):
 
 | Event | Emitted by | When | `data` fields |
 |---|---|---|---|
 | `session_start` | Telemetry (Mariana) | after "Tap to start" | none |
-| `chapter_enter` | SceneRouter (David) | a chapter starts | `chapter` |
-| `answer` | BattleScene (Ioana), on `QuizEngine.answered` | every answer | `qid`, `item_id`, `mode`, `correct`, `elapsed_ms`, `choice_index` |
-| `battle_end` | SceneRouter (David), on `battle_finished` | end of every battle | `encounter_id`, `outcome`, `correct`, `wrong` |
-| `pretest` | pre-test screen (Kevin) | after the 10 pre-test items | `form` (`"A"` \| `"B"`), `score`, `n_items` |
-| `posttest` | post-test screen (Kevin) | after the Tengu | `form`, `score`, `n_items` |
-| `quit` | Telemetry (Mariana) | page hidden or closed | `scene` |
+| `chapter_enter` | SceneRouter (David) | a chapter starts, also after loading a save | `chapter` (int) |
+| `answer` | BattleScene (Ioana), on `QuizEngine.answered` | every answer in a battle | `encounter_id`, `qid`, `item_id`, `mode`, `correct` (bool), `elapsed_ms` (int), `chosen` |
+| `battle_end` | SceneRouter (David), on `battle_finished` | end of every battle | `encounter_id`, `outcome` (`"win"` \| `"lose"` \| `"flee"`), `correct` (int), `wrong` (int) |
+| `pretest` | pre-test screen (Kevin) | after the 10 pre-test items | `form` (`"A"` \| `"B"`), `score` (int, 0 to 10), `n_items` (10) |
+| `posttest` | post-test screen (Kevin) | after the Tengu | `form`, `score`, `n_items`, `pre_form`, `pre_score` (from `GameState.pretest`; `""` and `-1` if unknown) |
+| `quit` | Telemetry (Mariana) | page hidden or closed | `scene` (scene file name, for example `"tokyo_town"`) |
+
+`chosen` is the reading the player picked, one of the four choices (for example `"sa"` when the expected answer was `"ki"`). It shows which kana get confused. In `"type"` mode it stays `""`: typed text is never logged.
+
+Pre-test and post-test (decision 9):
+
+- Two forms of 10 hiragana, one kana from each row (ん counts with the w row) and no kana in both forms. Form A is the pool `c1_test_a` (あ き し つ ぬ ひ め ゆ る わ), form B is the pool `c1_test_b` (お こ さ ち ね ほ む よ れ ん). Each form has 6 kana from the confusable pairs.
+- The pre-test picks A or B at random; the post-test uses the other form, so nobody answers the same items twice.
+- The test screens use their own `QuizEngine`, show no correct answers and no `explain`, and never save its state.
+- The pre-test result goes into `GameState.pretest` (section 12). The `posttest` event repeats it, so one event holds both scores of one player: we compare before and after without any id that recognises the player.
+- The pool ids `c1_test_a` and `c1_test_b` freeze with the other chapter 1 pool ids on 2026-10-19.
 
 Rules:
 
-- **Only ids, numbers and fixed values.** No free text, no names, no typed answers (log `choice_index`, not the text). No persistent id.
+- **Only ids, numbers and fixed values.** No free text, no names, no typed text (in `"type"` mode only `correct` is logged). No persistent id.
 - `Settings.telemetry_enabled == false` means nothing is sent.
 - Events are sent in small batches (for example at the end of a battle) and also when the page loses focus.
 - Backend (PROPOSAL): Google Apps Script writing to a Google Sheet, POST with a `text/plain` body (no CORS preflight). Alternative: Supabase with an insert-only policy. The endpoint URL ends up in the public web build, so it must accept inserts only.
@@ -511,3 +555,9 @@ Rules:
 | Version | Date | Change | Approved by |
 |---|---|---|---|
 | v0 | 2026-10-05 | First draft (Kevin) | to be presented on 2026-10-12 |
+| v0.1 | 2026-10-06 | Real data for stubs and one pool per regular enemy (section 7). QuizEngine details: `_init(bank)`, distractors, `explain`, boxes, choice mode only in v0.1 (section 8) | to be reviewed by Ioana |
+| v0.2 | 2026-10-07 | Section 12: `pretest` field. Section 13: event catalog v1 (`answer` gets `encounter_id` and `chosen` instead of `choice_index`; `posttest` repeats the pre-test with `pre_form` and `pre_score`; forms `c1_test_a` and `c1_test_b`; wire format). Sections 7 and 10: pool `c1_boss_tengu_phase2` for the Tengu's phase 2 | to be reviewed by Mariana (12, 13) and Ioana (7, 10) |
+
+## Notă de revizuire - Ioana (Task #14)
+- Confirmat interacțiunea cu QuizEngine injectat prin setup().
+- Semnalul `battle_finished` va fi emis conform specificațiilor din secțiunea 9.
