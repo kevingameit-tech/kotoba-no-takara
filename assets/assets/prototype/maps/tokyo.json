@@ -1,0 +1,1603 @@
+{
+  "id": "tokyo",
+  "chapter": 1,
+  "size_tiles": [
+    60,
+    44
+  ],
+  "tile_px": 16,
+  "size_px": [
+    960,
+    704
+  ],
+  "wrap": false,
+  "theme": "city",
+  "room_kind": null,
+  "png": "tokyo.png",
+  "png_letters_stolen": "tokyo_letters_stolen.png",
+  "png_x4": "x4/tokyo.png",
+  "rows": [
+    "sssssssssssssAAkkkkkkkkkkkkkkAAkkkkkkkkkkkkkkAAkkkkkkkk~~~..",
+    "sssssssssssssAAkkkkkkkkkkkkkkAAkkkkkkkkkkkkkkAAkkkkkkkk~~~..",
+    "sssssssssssssAAkkkkkkkkkkkkkkAAkkkkkkkkkkkkkkAAkkkkkkkk~~~..",
+    "sssssssssssssAAkkkkkkkkkkkkkkAAkkkkkkkkkkkkkkAAkkkkkkkk~~~..",
+    "sssssssssssssAAkkkkkkkkkkkkkkAAkkkkkkkkkkkkkkAAkkkkkkkk~~~..",
+    "sssssksssssssAAkkkkkkkkkkkkkkAAkkkkkkkkkkkkkkAAkkkkkkkk~~~..",
+    "sssssksssssssAAkkkkkkkkkkkkkkAAkkkkkkkkkkkkkkAAkkkkkkkk~~~..",
+    "sssssksssssssAAkkkkkkkkkkkkkkAAkkkkkkkkkkkkkkAAkkkkkkkk~~~..",
+    "sssssksssssssAAkkkkkkkkkkkkkkAAkkkkkkkkkkkkkkAAkkkkkkkk~~~..",
+    "sssssksssssssAAkkkkkkkkkkkkkkAAkkkkkkkkkkkkkkAAkkkkkkkk~~~..",
+    "sssssksssssssAAkkkkkkkkkkkkkkAAkkkkkkkkkkkkkkAAkkkkkkkk~~~..",
+    "AAAAAAAAAAAAZAAZAAAAAAAAAAAAZAAZAAAAAAAAAAAAZAAZAAAAAAA~~~..",
+    "AAAAAAAAAAAAZAAZAAAAAAAAAAAAZAAZAAAAAAAAAAAAZAAZAAAAAAA~~~..",
+    ".K....K.K...kAAkkkkkkkkkkkkkkAAkkkkkkkkkkkkkkAAkkkkkkkk~~~..",
+    "....K.......kAAkkkkkkkkkkkkkkAAkkkkkkkkkkkkkkAAkkkkkkkk~~~..",
+    "...,......K.kAAkkkkkkkkkkkkkkkAkkkkkkkkkkkkkkAAkkkkkkkk~~~..",
+    "..,......,..kAAkkkLLLLLLLLLLLLLLLLLLLLLLLkkkkAAkkkkkkkk~~~..",
+    "RRRRRRRRRRRRRXXRRRRRRRRRRRRRRXXRRRRRRRRRRRRRRXXRRRRRRRRRRRRR",
+    "RRRRRRRRRRRRRXXRRRRRRRRRRRRRRXXRRRRRRRRRRRRRRXXRRRRRRRRRRRRR",
+    "..~~~~~~,...kAAkkkLLLLLLLLLLLLLLLLLLLLLLLkkkkAAkkkkkkkk~~~..",
+    "..~~~~~~.K..kAAkkkkkkkkkkkkkkAAkkkkkkkkkkkkkkAAkkkkkkkk~~~..",
+    "K.~~~~~~...KkAAkkkkkkkkkkkkkkAAkkkkkkkkkkkkkkAAkkkkkkkk~~~..",
+    "............kAAkkkkkkkkkkkkkkAAkkkkkkkkkkkkkkAAkkkkkkkk~~~..",
+    "AAAAAAAAAAAAZAAZAAAAAAAAAAAAZAAZAAAAAAAAAAAAZAAZAAAAAAABBBAA",
+    "AAAAAAAAAAAAZAAZAAAAAAAAAAAAZAAZAAAAAAAAAAAAZAAZAAAAAAABBBAA",
+    "kkkkkkkkkkkkkAAkkkkkkkkkkkkkkAAK............KAAkkkkkkkk~~~..",
+    "kkkkkkkkkkkkkAAkkkkkkkkkkkkkkAA..............AAkkkkkkkk~~~..",
+    "kkkkkkkkkkkkkAAkkkkkkkkkkkkkkAA..K........K..AAkkkkkkkk~~~..",
+    "kkkkkkkkkkkkkAAkkkkkkkkkkkkkkAA..............AAkkkkkkkk~~~..",
+    "kkkkkkkkkkkkkAAkkkkkkkkkkkkkkAA.....kkkk.....AAkkkkkkkk~~~..",
+    "kkkkkkkkkkkkkAAkkkkkkkkkkkkkkAA.....kkkk.....AAkkkkkkkk~~~..",
+    "kkkkkkkkkkkkkAAkkkkkkkkkkkkkkAA.....kkkk.....AAkkkkkkkk~~~..",
+    "kkkkkkkkkkkkkAAkkkkkkkkkkkkkkAA.....kkkk.....AAkkkkkkkk~~~..",
+    "kkkkkkkkkkkkkAAkkkkkkkkkkkkkkAA.....kkkk.....AAkkkkkkkk~~~..",
+    "kkkkkkkkkkkkkAAkkkkkkkkkkkkkkAAK....kkkk....KAAkkkkkkkk~~~..",
+    "AAAAAAAAAAAAZAAZAAAAAAAAAAAAZAAZAAAAAAAAAAAAZAAZAAAAAAA~~~..",
+    "AAAAAAAAAAAAZAAZAAAAAAAAAAAAZAAZAAAAAAAAAAAAZAAZAAAAAAA~~~..",
+    "kkkkkkkkkkkkkAAkkkkkkkkkkkkkkAAkkkkkkkkkkkkkkAAkkkkkkkk~~~..",
+    "kkkkkkkkkkkkkAAkkkkkkkkkkkkkkAAkkkkkkkkkkkkkkAAkkkkkkkk~~~..",
+    "kkkkkkkkkkkkkAAkkkkkkkkkkkkkkAAkkkkkkkkkkkkkkAAkkkkkkkk~~~..",
+    "kkkkkkkkkkkkkAAkkkkkkkkkkkkkkAAkkkkkkkkkkkkkkAAkkkkkkkk~~~..",
+    "kkkkkkkkkkkkkAAkkkkkkkkkkkkkkAAkkkkkkkkkkkkkkAAkkkkkkkk~~~..",
+    "kkkkkkkkkkkkkAAkkkkkkkkkkkkkkAAKkkKkkKkkKkkKkAAkkkkkkkk~~~..",
+    "kkkkkkkkkkkkkAAkkkkkkkkkkkkkkAAkkkkkkkkkkkkkkAAkkkkkkkk~~~.."
+  ],
+  "blocked": [
+    "..........##...........................................###..",
+    "..#######.##...................####.....####...###########..",
+    ".###########...#############...####.########...###########..",
+    "..#######.##...############....####.########...###########..",
+    "..###.###.##...##.###.###.#....####.########...###########..",
+    "##............#................####.########...###########..",
+    ".........##....#############...####.########...###########..",
+    "##.............############....####.########...###########..",
+    "...#...#.......##.###.###.#....####.########...###########..",
+    "...#...#...............................................###..",
+    ".......................................................###..",
+    ".......................................................###..",
+    ".......................................................###..",
+    ".#....#.#............################..........#######.###..",
+    "....#................################....#.....#######.###..",
+    "..........#..........########.#######..........#######.###..",
+    ".....#.........................................#######.###..",
+    "#############..##############..##############..#############",
+    "#############..##############..##############..#############",
+    "..######.......................................#######.###..",
+    "..######.#.....................................#######.###..",
+    "#.######...#...................................#######.###..",
+    ".........#.............................................###..",
+    "............................................................",
+    "............................................................",
+    "...............................#....####....#..........###..",
+    ".####.####......######.#####........####.......#####...###..",
+    ".####.####......######.####......#..####..#....#####...###..",
+    ".##.#.##.#......######.##.#.........####.......#####...###..",
+    "................###.##..............####.......##.##...###..",
+    ".####.####..........................####...............###..",
+    ".####.####......####..####.......#..####..#....###########..",
+    ".##.#.##.#......####..####..........####.......###########..",
+    "................##.#..##.#.........######......##.###.####..",
+    "...............................#............#..........###..",
+    ".......................................................###..",
+    ".......................................................###..",
+    ".......................................................###..",
+    ".####.####......####.####.......####.####......####....###..",
+    ".####.####..#...####.####.......####.####......####....###..",
+    ".####.####......####.####...#...####.####.#....####....###..",
+    ".......................................................###..",
+    "...............................#..#..#..#..#...........###..",
+    ".......................................................###.."
+  ],
+  "doors": {
+    "5,4": "temple",
+    "17,4": "sushi",
+    "21,4": "book",
+    "25,4": "shop_flower",
+    "17,8": "shop_sweets",
+    "21,8": "shop_drug",
+    "25,8": "shop_veg",
+    "29,15": "station",
+    "19,29": "terakoya",
+    "25,28": "shop_obaa",
+    "3,28": "house_a",
+    "8,28": "house_b",
+    "3,32": "house_c",
+    "8,32": "house_d",
+    "18,33": "house_e",
+    "24,33": "house_f",
+    "49,29": "sento",
+    "49,33": "shop_fish",
+    "53,33": "sushi2"
+  },
+  "objects": [
+    {
+      "kind": "temple",
+      "x": 2,
+      "y": 1,
+      "w": 7,
+      "h": 4,
+      "extra": {
+        "door": [
+          5,
+          4
+        ],
+        "room": "temple"
+      }
+    },
+    {
+      "kind": "pagoda",
+      "x": 10,
+      "y": 0,
+      "w": 2,
+      "h": 5
+    },
+    {
+      "kind": "gate",
+      "x": 3,
+      "y": 8,
+      "w": 5,
+      "h": 2
+    },
+    {
+      "kind": "stall",
+      "x": 0,
+      "y": 5,
+      "w": 2,
+      "h": 1,
+      "extra": {
+        "color": 0
+      }
+    },
+    {
+      "kind": "stall",
+      "x": 0,
+      "y": 7,
+      "w": 2,
+      "h": 1,
+      "extra": {
+        "color": 1
+      }
+    },
+    {
+      "kind": "stall",
+      "x": 9,
+      "y": 6,
+      "w": 2,
+      "h": 1,
+      "extra": {
+        "color": 2
+      }
+    },
+    {
+      "kind": "lantern",
+      "x": 1,
+      "y": 2,
+      "w": 1,
+      "h": 1
+    },
+    {
+      "kind": "lantern",
+      "x": 9,
+      "y": 2,
+      "w": 1,
+      "h": 1
+    },
+    {
+      "kind": "shop",
+      "x": 15,
+      "y": 2,
+      "w": 4,
+      "h": 3,
+      "extra": {
+        "sign": "すし",
+        "door": [
+          17,
+          4
+        ],
+        "room": "sushi",
+        "color": 0
+      }
+    },
+    {
+      "kind": "shop",
+      "x": 19,
+      "y": 2,
+      "w": 4,
+      "h": 3,
+      "extra": {
+        "sign": "ほんや",
+        "door": [
+          21,
+          4
+        ],
+        "room": "book",
+        "color": 1
+      }
+    },
+    {
+      "kind": "shop",
+      "x": 23,
+      "y": 2,
+      "w": 4,
+      "h": 3,
+      "extra": {
+        "sign": "はなや",
+        "door": [
+          25,
+          4
+        ],
+        "room": "shop_flower",
+        "color": 2
+      }
+    },
+    {
+      "kind": "shop",
+      "x": 15,
+      "y": 6,
+      "w": 4,
+      "h": 3,
+      "extra": {
+        "sign": "おかしや",
+        "door": [
+          17,
+          8
+        ],
+        "room": "shop_sweets",
+        "color": 3
+      }
+    },
+    {
+      "kind": "shop",
+      "x": 19,
+      "y": 6,
+      "w": 4,
+      "h": 3,
+      "extra": {
+        "sign": "くすりや",
+        "door": [
+          21,
+          8
+        ],
+        "room": "shop_drug",
+        "color": 4
+      }
+    },
+    {
+      "kind": "shop",
+      "x": 23,
+      "y": 6,
+      "w": 4,
+      "h": 3,
+      "extra": {
+        "sign": "やおや",
+        "door": [
+          25,
+          8
+        ],
+        "room": "shop_veg",
+        "color": 5
+      }
+    },
+    {
+      "kind": "vending",
+      "x": 27,
+      "y": 2,
+      "w": 1,
+      "h": 1
+    },
+    {
+      "kind": "vending",
+      "x": 27,
+      "y": 6,
+      "w": 1,
+      "h": 1
+    },
+    {
+      "kind": "lamp",
+      "x": 14,
+      "y": 5,
+      "w": 1,
+      "h": 1
+    },
+    {
+      "kind": "office",
+      "x": 31,
+      "y": 1,
+      "w": 4,
+      "h": 8,
+      "extra": {
+        "seed": 0
+      }
+    },
+    {
+      "kind": "office",
+      "x": 36,
+      "y": 2,
+      "w": 4,
+      "h": 7,
+      "extra": {
+        "seed": 1
+      }
+    },
+    {
+      "kind": "office",
+      "x": 40,
+      "y": 1,
+      "w": 4,
+      "h": 8,
+      "extra": {
+        "seed": 2
+      }
+    },
+    {
+      "kind": "office",
+      "x": 47,
+      "y": 1,
+      "w": 4,
+      "h": 8,
+      "extra": {
+        "seed": 5
+      }
+    },
+    {
+      "kind": "office",
+      "x": 51,
+      "y": 1,
+      "w": 4,
+      "h": 8,
+      "extra": {
+        "seed": 6
+      }
+    },
+    {
+      "kind": "station",
+      "x": 21,
+      "y": 13,
+      "w": 16,
+      "h": 3,
+      "extra": {
+        "door": [
+          29,
+          15
+        ],
+        "room": "station"
+      }
+    },
+    {
+      "kind": "bench",
+      "x": 5,
+      "y": 16,
+      "w": 1,
+      "h": 1
+    },
+    {
+      "kind": "bench",
+      "x": 9,
+      "y": 22,
+      "w": 1,
+      "h": 1
+    },
+    {
+      "kind": "office",
+      "x": 47,
+      "y": 13,
+      "w": 4,
+      "h": 4,
+      "extra": {
+        "seed": 7
+      }
+    },
+    {
+      "kind": "office",
+      "x": 51,
+      "y": 13,
+      "w": 3,
+      "h": 4,
+      "extra": {
+        "seed": 8
+      }
+    },
+    {
+      "kind": "vending",
+      "x": 41,
+      "y": 14,
+      "w": 1,
+      "h": 1
+    },
+    {
+      "kind": "office",
+      "x": 47,
+      "y": 19,
+      "w": 7,
+      "h": 3,
+      "extra": {
+        "seed": 9
+      }
+    },
+    {
+      "kind": "bigtower",
+      "x": 36,
+      "y": 25,
+      "w": 4,
+      "h": 9
+    },
+    {
+      "kind": "bench",
+      "x": 33,
+      "y": 31,
+      "w": 1,
+      "h": 1
+    },
+    {
+      "kind": "bench",
+      "x": 42,
+      "y": 31,
+      "w": 1,
+      "h": 1
+    },
+    {
+      "kind": "lamp",
+      "x": 35,
+      "y": 33,
+      "w": 1,
+      "h": 1
+    },
+    {
+      "kind": "lamp",
+      "x": 40,
+      "y": 33,
+      "w": 1,
+      "h": 1
+    },
+    {
+      "kind": "terakoya",
+      "x": 16,
+      "y": 26,
+      "w": 6,
+      "h": 4,
+      "extra": {
+        "door": [
+          19,
+          29
+        ],
+        "room": "terakoya",
+        "sign": "てらこや"
+      }
+    },
+    {
+      "kind": "shop",
+      "x": 23,
+      "y": 26,
+      "w": 4,
+      "h": 3,
+      "extra": {
+        "sign": "みせ",
+        "door": [
+          25,
+          28
+        ],
+        "room": "shop_obaa",
+        "color": 6
+      }
+    },
+    {
+      "kind": "vending",
+      "x": 27,
+      "y": 26,
+      "w": 1,
+      "h": 1
+    },
+    {
+      "kind": "house",
+      "x": 1,
+      "y": 26,
+      "w": 4,
+      "h": 3,
+      "extra": {
+        "door": [
+          3,
+          28
+        ],
+        "room": "house_a",
+        "color": 0
+      }
+    },
+    {
+      "kind": "house",
+      "x": 6,
+      "y": 26,
+      "w": 4,
+      "h": 3,
+      "extra": {
+        "door": [
+          8,
+          28
+        ],
+        "room": "house_b",
+        "color": 1
+      }
+    },
+    {
+      "kind": "house",
+      "x": 1,
+      "y": 30,
+      "w": 4,
+      "h": 3,
+      "extra": {
+        "door": [
+          3,
+          32
+        ],
+        "room": "house_c",
+        "color": 0
+      }
+    },
+    {
+      "kind": "house",
+      "x": 6,
+      "y": 30,
+      "w": 4,
+      "h": 3,
+      "extra": {
+        "door": [
+          8,
+          32
+        ],
+        "room": "house_d",
+        "color": 1
+      }
+    },
+    {
+      "kind": "house",
+      "x": 16,
+      "y": 31,
+      "w": 4,
+      "h": 3,
+      "extra": {
+        "door": [
+          18,
+          33
+        ],
+        "room": "house_e",
+        "color": 0
+      }
+    },
+    {
+      "kind": "house",
+      "x": 22,
+      "y": 31,
+      "w": 4,
+      "h": 3,
+      "extra": {
+        "door": [
+          24,
+          33
+        ],
+        "room": "house_f",
+        "color": 1
+      }
+    },
+    {
+      "kind": "sento",
+      "x": 47,
+      "y": 26,
+      "w": 5,
+      "h": 4,
+      "extra": {
+        "door": [
+          49,
+          29
+        ],
+        "room": "sento",
+        "sign": "ゆ"
+      }
+    },
+    {
+      "kind": "shop",
+      "x": 47,
+      "y": 31,
+      "w": 4,
+      "h": 3,
+      "extra": {
+        "sign": "さかなや",
+        "door": [
+          49,
+          33
+        ],
+        "room": "shop_fish",
+        "color": 7
+      }
+    },
+    {
+      "kind": "shop",
+      "x": 51,
+      "y": 31,
+      "w": 4,
+      "h": 3,
+      "extra": {
+        "sign": "すし",
+        "door": [
+          53,
+          33
+        ],
+        "room": "sushi2",
+        "color": 8
+      }
+    },
+    {
+      "kind": "house",
+      "x": 1,
+      "y": 38,
+      "w": 4,
+      "h": 3,
+      "extra": {
+        "color": 1
+      }
+    },
+    {
+      "kind": "house",
+      "x": 6,
+      "y": 38,
+      "w": 4,
+      "h": 3,
+      "extra": {
+        "color": 0
+      }
+    },
+    {
+      "kind": "house",
+      "x": 16,
+      "y": 38,
+      "w": 4,
+      "h": 3,
+      "extra": {
+        "color": 1
+      }
+    },
+    {
+      "kind": "house",
+      "x": 21,
+      "y": 38,
+      "w": 4,
+      "h": 3,
+      "extra": {
+        "color": 0
+      }
+    },
+    {
+      "kind": "house",
+      "x": 32,
+      "y": 38,
+      "w": 4,
+      "h": 3,
+      "extra": {
+        "color": 1
+      }
+    },
+    {
+      "kind": "house",
+      "x": 37,
+      "y": 38,
+      "w": 4,
+      "h": 3,
+      "extra": {
+        "color": 0
+      }
+    },
+    {
+      "kind": "house",
+      "x": 47,
+      "y": 38,
+      "w": 4,
+      "h": 3,
+      "extra": {
+        "color": 1
+      }
+    },
+    {
+      "kind": "vending",
+      "x": 12,
+      "y": 39,
+      "w": 1,
+      "h": 1
+    },
+    {
+      "kind": "lamp",
+      "x": 28,
+      "y": 40,
+      "w": 1,
+      "h": 1
+    },
+    {
+      "kind": "bench",
+      "x": 42,
+      "y": 40,
+      "w": 1,
+      "h": 1
+    }
+  ],
+  "places": [
+    {
+      "kind": "npc",
+      "id": "kenji_home",
+      "x": 36,
+      "y": 34,
+      "sprite": "kenji",
+      "station": "town"
+    },
+    {
+      "kind": "npc",
+      "id": "taro",
+      "x": 24,
+      "y": 30,
+      "sprite": "taro",
+      "role": "quiz",
+      "name": {
+        "ro": "Taro, un copil",
+        "en": "Taro, a kid"
+      },
+      "line": {
+        "text": {
+          "ro": "Hei! Știi să citești asta? Dacă ghicești, îți dau 3 mon.",
+          "en": "Hey! Can you read this? Get it right and I'll give you 3 mon."
+        },
+        "ja": "これ、よめる？",
+        "romaji": "Kore, yomeru?"
+      }
+    },
+    {
+      "kind": "npc",
+      "x": 8,
+      "y": 15,
+      "sprite": "obaasan",
+      "wander": 2,
+      "word": "kouen",
+      "name": {
+        "ro": "O bunică în parc",
+        "en": "A grandma in the park"
+      },
+      "line": {
+        "text": {
+          "ro": "Parcul e plin de flori primăvara.",
+          "en": "The park is full of flowers in spring."
+        },
+        "ja": "こうえんは きれいね。",
+        "romaji": "Kouen wa kirei ne."
+      }
+    },
+    {
+      "kind": "npc",
+      "x": 6,
+      "y": 6,
+      "sprite": "tourist",
+      "wander": 2,
+      "word": "tera",
+      "name": {
+        "ro": "O turistă",
+        "en": "A tourist"
+      },
+      "line": {
+        "text": {
+          "ro": "Templul ăsta are peste o mie de ani!",
+          "en": "This temple is over a thousand years old!"
+        },
+        "ja": "おてらだ！",
+        "romaji": "Otera da!"
+      }
+    },
+    {
+      "kind": "npc",
+      "x": 58,
+      "y": 21,
+      "sprite": "fisher",
+      "word": "kawa",
+      "name": {
+        "ro": "Un pescar",
+        "en": "A fisherman"
+      },
+      "line": {
+        "text": {
+          "ro": "Râul Sumida trece prin tot orașul.",
+          "en": "The Sumida river runs through the whole city."
+        },
+        "ja": "かわで さかなを つる。",
+        "romaji": "Kawa de sakana o tsuru."
+      },
+      "role": "fish",
+      "where": "river",
+      "offer": {
+        "text": {
+          "ro": "Vrei să pescuiești? Ia undița mea. Ca să prinzi un pește, trebuie să-i citești numele!",
+          "en": "Want to fish? Take my rod. To land a fish, you have to read its name!"
+        },
+        "ja": "つりを する？",
+        "romaji": "Tsuri o suru?"
+      }
+    },
+    {
+      "kind": "npc",
+      "x": 58,
+      "y": 25,
+      "sprite": "student2",
+      "word": "hashi",
+      "name": {
+        "ro": "O elevă",
+        "en": "A schoolgirl"
+      },
+      "line": {
+        "text": {
+          "ro": "Podul duce afară din oraș, spre râul cu kappa.",
+          "en": "The bridge leads out of the city, towards the river with the kappa."
+        },
+        "ja": "はしを わたろう。",
+        "romaji": "Hashi o watarou."
+      }
+    },
+    {
+      "kind": "npc",
+      "x": 32,
+      "y": 21,
+      "sprite": "tourist2",
+      "quest": "q_station",
+      "name": {
+        "ro": "Un turist pierdut",
+        "en": "A lost tourist"
+      },
+      "line": {
+        "text": {
+          "ro": "Nu pot citi nicio firmă... Și eu am venit de departe, ca tine.",
+          "en": "I can't read a single sign... I came from far away too, like you."
+        },
+        "ja": "よめない…",
+        "romaji": "Yomenai..."
+      }
+    },
+    {
+      "kind": "npc",
+      "x": 25,
+      "y": 20,
+      "sprite": "salaryman",
+      "wander": 2,
+      "word": "eki",
+      "name": {
+        "ro": "Un domn grăbit",
+        "en": "A man in a hurry"
+      },
+      "line": {
+        "text": {
+          "ro": "Întârzii la tren! Gara e chiar aici.",
+          "en": "I'm late for the train! The station is right here."
+        },
+        "ja": "でんしゃに おくれる！",
+        "romaji": "Densha ni okureru!"
+      }
+    },
+    {
+      "kind": "npc",
+      "x": 20,
+      "y": 5,
+      "sprite": "student",
+      "wander": 2,
+      "word": "mise",
+      "name": {
+        "ro": "O elevă",
+        "en": "A schoolgirl"
+      },
+      "line": {
+        "text": {
+          "ro": "Pe strada asta sunt cele mai bune magazine.",
+          "en": "This street has the best shops."
+        },
+        "ja": "みせが いっぱい！",
+        "romaji": "Mise ga ippai!"
+      }
+    },
+    {
+      "kind": "npc",
+      "x": 35,
+      "y": 10,
+      "sprite": "salaryman2",
+      "wander": 2,
+      "word": "hito",
+      "name": {
+        "ro": "Un funcționar",
+        "en": "An office worker"
+      },
+      "line": {
+        "text": {
+          "ro": "În Tokyo trăiesc milioane de oameni.",
+          "en": "Millions of people live in Tokyo."
+        },
+        "ja": "ひとが おおいね。",
+        "romaji": "Hito ga ooi ne."
+      }
+    },
+    {
+      "kind": "npc",
+      "x": 44,
+      "y": 41,
+      "sprite": "tourist2",
+      "wander": 2,
+      "word": "konnichiwa",
+      "name": {
+        "ro": "Un turist",
+        "en": "A tourist"
+      },
+      "line": {
+        "text": {
+          "ro": "Am învățat primul meu salut: konnichiwa!",
+          "en": "I learned my first greeting: konnichiwa!"
+        },
+        "ja": "こんにちは！",
+        "romaji": "Konnichiwa!"
+      }
+    },
+    {
+      "kind": "npc",
+      "x": 20,
+      "y": 37,
+      "sprite": "kid2",
+      "wander": 2,
+      "word": "kuruma",
+      "name": {
+        "ro": "Un copil",
+        "en": "A kid"
+      },
+      "line": {
+        "text": {
+          "ro": "Uite câte mașini! Ai grijă când treci strada.",
+          "en": "Look at all the cars! Be careful crossing the street."
+        },
+        "ja": "くるまに きを つけて！",
+        "romaji": "Kuruma ni ki o tsukete!"
+      }
+    },
+    {
+      "kind": "npc",
+      "x": 10,
+      "y": 25,
+      "sprite": "neko",
+      "wander": 3,
+      "word": "neko",
+      "name": {
+        "ro": "O pisică",
+        "en": "A cat"
+      },
+      "line": {
+        "text": {
+          "ro": "Miau.",
+          "en": "Meow."
+        },
+        "ja": "にゃあ。",
+        "romaji": "Nyaa."
+      }
+    },
+    {
+      "kind": "npc",
+      "x": 34,
+      "y": 28,
+      "sprite": "neko3",
+      "wander": 3,
+      "word": "neko",
+      "name": {
+        "ro": "O pisică neagră",
+        "en": "A black cat"
+      },
+      "line": {
+        "text": {
+          "ro": "Miau?",
+          "en": "Meow?"
+        },
+        "ja": "にゃ？",
+        "romaji": "Nya?"
+      }
+    },
+    {
+      "kind": "npc",
+      "x": 54,
+      "y": 22,
+      "sprite": "neko2",
+      "wander": 2,
+      "word": "neko",
+      "name": {
+        "ro": "O pisică gri",
+        "en": "A grey cat"
+      },
+      "line": {
+        "text": {
+          "ro": "Mrrr...",
+          "en": "Purr..."
+        },
+        "ja": "ごろごろ…",
+        "romaji": "Gorogoro..."
+      }
+    },
+    {
+      "kind": "sign",
+      "x": 12,
+      "y": 16,
+      "word": "kouen"
+    },
+    {
+      "kind": "sign",
+      "x": 4,
+      "y": 10,
+      "word": "tera"
+    },
+    {
+      "kind": "sign",
+      "x": 28,
+      "y": 20,
+      "word": "eki"
+    },
+    {
+      "kind": "sign",
+      "x": 54,
+      "y": 20,
+      "word": "kawa"
+    },
+    {
+      "kind": "sign",
+      "x": 58,
+      "y": 26,
+      "word": "hashi"
+    },
+    {
+      "kind": "sign",
+      "x": 12,
+      "y": 33,
+      "word": "machi"
+    },
+    {
+      "kind": "sign",
+      "x": 44,
+      "y": 33,
+      "word": "michi"
+    },
+    {
+      "kind": "chest",
+      "id": "c_tokyo_park",
+      "x": 0,
+      "y": 14,
+      "reward": {
+        "mon": 30
+      }
+    },
+    {
+      "kind": "chest",
+      "id": "c_tokyo_roof",
+      "x": 59,
+      "y": 1,
+      "reward": {
+        "item": "hint",
+        "n": 2
+      }
+    },
+    {
+      "kind": "npc",
+      "x": 21,
+      "y": 12,
+      "sprite": "inu",
+      "wander": 2,
+      "follow": 5,
+      "fast": true,
+      "bob": true,
+      "word": "inu",
+      "name": {
+        "ro": "Un câine shiba",
+        "en": "A shiba dog"
+      },
+      "line": {
+        "text": {
+          "ro": "Ham! Ham! Dă din coadă.",
+          "en": "Woof! Woof! It wags its tail."
+        },
+        "ja": "わん！わん！",
+        "romaji": "Wan! Wan!"
+      }
+    },
+    {
+      "kind": "npc",
+      "x": 43,
+      "y": 25,
+      "sprite": "inu2",
+      "wander": 2,
+      "follow": 5,
+      "fast": true,
+      "bob": true,
+      "word": "inu",
+      "name": {
+        "ro": "Un câine alb",
+        "en": "A white dog"
+      },
+      "line": {
+        "text": {
+          "ro": "Ham! Ham! Dă din coadă.",
+          "en": "Woof! Woof! It wags its tail."
+        },
+        "ja": "わん！わん！",
+        "romaji": "Wan! Wan!"
+      }
+    }
+  ],
+  "stations": [
+    {
+      "station": "town",
+      "x": 36,
+      "y": 34,
+      "sprite": "kenji",
+      "scene": "town",
+      "map": "tokyo"
+    }
+  ],
+  "rooms_exiting_here": [
+    {
+      "room": "temple",
+      "exit_to": {
+        "map": "tokyo",
+        "x": 5,
+        "y": 5,
+        "dir": "down"
+      }
+    },
+    {
+      "room": "sushi",
+      "exit_to": {
+        "map": "tokyo",
+        "x": 17,
+        "y": 5,
+        "dir": "down"
+      }
+    },
+    {
+      "room": "book",
+      "exit_to": {
+        "map": "tokyo",
+        "x": 21,
+        "y": 5,
+        "dir": "down"
+      }
+    },
+    {
+      "room": "shop_flower",
+      "exit_to": {
+        "map": "tokyo",
+        "x": 25,
+        "y": 5,
+        "dir": "down"
+      }
+    },
+    {
+      "room": "shop_sweets",
+      "exit_to": {
+        "map": "tokyo",
+        "x": 17,
+        "y": 9,
+        "dir": "down"
+      }
+    },
+    {
+      "room": "shop_drug",
+      "exit_to": {
+        "map": "tokyo",
+        "x": 21,
+        "y": 9,
+        "dir": "down"
+      }
+    },
+    {
+      "room": "shop_veg",
+      "exit_to": {
+        "map": "tokyo",
+        "x": 25,
+        "y": 9,
+        "dir": "down"
+      }
+    },
+    {
+      "room": "station",
+      "exit_to": {
+        "map": "tokyo",
+        "x": 29,
+        "y": 16,
+        "dir": "down"
+      }
+    },
+    {
+      "room": "terakoya",
+      "exit_to": {
+        "map": "tokyo",
+        "x": 19,
+        "y": 30,
+        "dir": "down"
+      }
+    },
+    {
+      "room": "shop_obaa",
+      "exit_to": {
+        "map": "tokyo",
+        "x": 25,
+        "y": 29,
+        "dir": "down"
+      }
+    },
+    {
+      "room": "house_a",
+      "exit_to": {
+        "map": "tokyo",
+        "x": 3,
+        "y": 29,
+        "dir": "down"
+      }
+    },
+    {
+      "room": "house_b",
+      "exit_to": {
+        "map": "tokyo",
+        "x": 8,
+        "y": 29,
+        "dir": "down"
+      }
+    },
+    {
+      "room": "house_c",
+      "exit_to": {
+        "map": "tokyo",
+        "x": 3,
+        "y": 33,
+        "dir": "down"
+      }
+    },
+    {
+      "room": "house_d",
+      "exit_to": {
+        "map": "tokyo",
+        "x": 8,
+        "y": 33,
+        "dir": "down"
+      }
+    },
+    {
+      "room": "house_e",
+      "exit_to": {
+        "map": "tokyo",
+        "x": 18,
+        "y": 34,
+        "dir": "down"
+      }
+    },
+    {
+      "room": "house_f",
+      "exit_to": {
+        "map": "tokyo",
+        "x": 24,
+        "y": 34,
+        "dir": "down"
+      }
+    },
+    {
+      "room": "sento",
+      "exit_to": {
+        "map": "tokyo",
+        "x": 49,
+        "y": 30,
+        "dir": "down"
+      }
+    },
+    {
+      "room": "shop_fish",
+      "exit_to": {
+        "map": "tokyo",
+        "x": 49,
+        "y": 34,
+        "dir": "down"
+      }
+    },
+    {
+      "room": "sushi2",
+      "exit_to": {
+        "map": "tokyo",
+        "x": 53,
+        "y": 34,
+        "dir": "down"
+      }
+    }
+  ],
+  "room_exit": null,
+  "town_gates": null,
+  "town_exit": {
+    "x": 66,
+    "y": 53,
+    "dir": "down"
+  },
+  "crowd": {
+    "spots": [
+      [
+        18,
+        10
+      ],
+      [
+        24,
+        9
+      ],
+      [
+        33,
+        9
+      ],
+      [
+        40,
+        10
+      ],
+      [
+        50,
+        9
+      ],
+      [
+        16,
+        14
+      ],
+      [
+        40,
+        15
+      ],
+      [
+        20,
+        21
+      ],
+      [
+        35,
+        21
+      ],
+      [
+        42,
+        22
+      ],
+      [
+        6,
+        24
+      ],
+      [
+        20,
+        25
+      ],
+      [
+        49,
+        30
+      ],
+      [
+        20,
+        38
+      ],
+      [
+        40,
+        37
+      ],
+      [
+        10,
+        41
+      ],
+      [
+        25,
+        42
+      ],
+      [
+        50,
+        42
+      ],
+      [
+        32,
+        26
+      ],
+      [
+        43,
+        29
+      ],
+      [
+        8,
+        33
+      ],
+      [
+        26,
+        33
+      ],
+      [
+        38,
+        20
+      ],
+      [
+        52,
+        36
+      ]
+    ],
+    "sprites": [
+      "salaryman",
+      "salaryman2",
+      "salaryman3",
+      "student",
+      "student2",
+      "tourist",
+      "tourist2",
+      "obaasan",
+      "kid2",
+      "taro"
+    ],
+    "rule": "CROWD_SPOTS[i] gets sprite CROWD_SPRITES[i % 10], wander 3, slow; every 3rd (i%3==1) greets by time of day (SKY_GREET); even i says CROWD_LINES_LOST (until all 4 restores) / CROWD_LINES_BACK, odd i says CROWD_LINES[i % 8]"
+  },
+  "birds": [
+    [
+      30,
+      12
+    ],
+    [
+      31,
+      11
+    ],
+    [
+      29,
+      11
+    ],
+    [
+      36,
+      26
+    ],
+    [
+      37,
+      26
+    ],
+    [
+      38,
+      27
+    ],
+    [
+      1,
+      20
+    ],
+    [
+      0,
+      21
+    ]
+  ],
+  "vending": [
+    {
+      "x": 27,
+      "y": 2
+    },
+    {
+      "x": 27,
+      "y": 6
+    },
+    {
+      "x": 41,
+      "y": 14
+    },
+    {
+      "x": 27,
+      "y": 26
+    },
+    {
+      "x": 12,
+      "y": 39
+    }
+  ],
+  "signboards": [
+    {
+      "kind": "shop",
+      "x": 15,
+      "y": 2,
+      "w": 4,
+      "h": 3,
+      "sign": "すし",
+      "room": "sushi"
+    },
+    {
+      "kind": "shop",
+      "x": 19,
+      "y": 2,
+      "w": 4,
+      "h": 3,
+      "sign": "ほんや",
+      "room": "book"
+    },
+    {
+      "kind": "shop",
+      "x": 23,
+      "y": 2,
+      "w": 4,
+      "h": 3,
+      "sign": "はなや",
+      "room": "shop_flower"
+    },
+    {
+      "kind": "shop",
+      "x": 15,
+      "y": 6,
+      "w": 4,
+      "h": 3,
+      "sign": "おかしや",
+      "room": "shop_sweets"
+    },
+    {
+      "kind": "shop",
+      "x": 19,
+      "y": 6,
+      "w": 4,
+      "h": 3,
+      "sign": "くすりや",
+      "room": "shop_drug"
+    },
+    {
+      "kind": "shop",
+      "x": 23,
+      "y": 6,
+      "w": 4,
+      "h": 3,
+      "sign": "やおや",
+      "room": "shop_veg"
+    },
+    {
+      "kind": "terakoya",
+      "x": 16,
+      "y": 26,
+      "w": 6,
+      "h": 4,
+      "sign": "てらこや",
+      "room": "terakoya"
+    },
+    {
+      "kind": "shop",
+      "x": 23,
+      "y": 26,
+      "w": 4,
+      "h": 3,
+      "sign": "みせ",
+      "room": "shop_obaa"
+    },
+    {
+      "kind": "sento",
+      "x": 47,
+      "y": 26,
+      "w": 5,
+      "h": 4,
+      "sign": "ゆ",
+      "room": "sento"
+    },
+    {
+      "kind": "shop",
+      "x": 47,
+      "y": 31,
+      "w": 4,
+      "h": 3,
+      "sign": "さかなや",
+      "room": "shop_fish"
+    },
+    {
+      "kind": "shop",
+      "x": 51,
+      "y": 31,
+      "w": 4,
+      "h": 3,
+      "sign": "すし",
+      "room": "sushi2"
+    }
+  ]
+}

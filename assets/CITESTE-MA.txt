@@ -1,0 +1,59 @@
+ASSET-URILE PENTRU CAP. 1 (pentru David)
+
+Ai avut dreptate: nu erau pe GitHub, erau doar la mine pe laptop.
+Le pui tu în repo, ca să fie commit-ul tău (assets/ e folderul tău).
+
+
+CE E ÎN ZIP
+
+1. assets/prototype/ (aprox. 18 MB)
+   Arta, hărțile, sunetele și muzica din prototipul nostru:
+   https://kevingameit-tech.github.io/kotoba-no-takara-play/
+   Totul e desenat de codul prototipului, deci are licența proiectului (MIT).
+   Detalii: assets/prototype/README.md
+
+2. assets/ninja_adventure/ (aprox. 6 MB)
+   Tile-uri, personaje, UI și sunete din Ninja Adventure (CC0, Pixel-boy și AAA).
+   Doar fișierele de care avem nevoie, nu tot pachetul.
+
+3. Fișierele .import sunt incluse. Păstrează-le: în ele sunt setările de import
+   (de exemplu muzica pe Loop).
+
+4. de_citit/spec_cap1.md
+   Cum funcționează cap. 1 în prototip: hărți, mers, uși, blocaje.
+   Doar de citit, nu o pune în repo (docs/ e la Kevin).
+
+
+HĂRȚILE (assets/prototype/maps/)
+
+- <id>.png: harta întreagă, exact ca în prototip (16 px pe tile).
+- layers/<id>_ground.png și layers/<id>_objects.png: aceeași hartă pe două straturi
+  (doar tile-urile; doar obiectele, cu fundal transparent).
+- <id>.json: rândurile, grila „blocked” („#” = blocat), ușile, obiectele, oamenii și semnele.
+- Cap. 1 folosește: tokyo (60x44 tile-uri), terakoya (camera de lecție), world
+  (drumul spre altar, 128x96) și camerele de 12x9 (temple, sushi, book, shop_*,
+  station, house_a ... house_f, sento). Tabelul complet: spec_cap1.md, secțiunea 6.2.
+- În Godot: filtrul Nearest e deja implicit în proiect, fără mipmaps,
+  scalare doar cu numere întregi (camera cu zoom 2).
+
+
+PAȘII
+
+1. git switch main
+2. git pull
+3. git switch -c feat/assets-cap1
+4. Dezarhivezi zip-ul și copiezi folderele ninja_adventure și prototype
+   în assets/ din proiect (lângă assets/README.md).
+5. Deschizi proiectul în Godot o dată, ca să importe fișierele.
+   Verifici că nu apar erori.
+6. În CREDITS.md adaugi aceste două rânduri sub rândul cu DotGothic16
+   și ștergi comentariul cu exemplul:
+
+| Arta, hărțile, sunetele și muzica prototipului (exportate din kotoba-no-takara-play) | Echipa Kotoba no Takara | la fel ca proiectul (`LICENSE`) | https://github.com/kevingameit-tech/kotoba-no-takara-play | assets/prototype/ |
+| Ninja Adventure Asset Pack (tile-uri, personaje, UI, sunete) | Pixel-boy și AAA | CC0 1.0 (`assets/ninja_adventure/LICENSE.txt`) | https://pixel-boy.itch.io/ninja-adventure-asset-pack | assets/ninja_adventure/ |
+
+7. git add assets CREDITS.md
+8. git commit -m "feat(assets): Ninja Adventure (CC0) and the prototype art for chapter 1"
+9. git push -u origin feat/assets-cap1
+10. Deschizi PR-ul și scrii „Refs #13” în descriere.
+    Acum main cere o aprobare: alegi un coleg la „Reviewers”.

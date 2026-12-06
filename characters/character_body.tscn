@@ -1,0 +1,104 @@
+[gd_scene format=3 uid="uid://c0ud0ckxqp6l0"]
+
+[ext_resource type="Script" uid="uid://bhaxn6ygr5we4" path="res://caractere/character_body.gd" id="1_2tym1"]
+[ext_resource type="Texture2D" uid="uid://dmg7jha53tqa8" path="res://assets/assets/prototype/sprites/hero_variants/gear_gakuran/p_down_0.png" id="1_7lc58"]
+[ext_resource type="Texture2D" uid="uid://n76v6ke54p0p" path="res://assets/assets/prototype/sprites/hero_variants/gear_gakuran/p_down_1.png" id="2_2tym1"]
+[ext_resource type="Texture2D" uid="uid://2rs5ctmta8qa" path="res://assets/assets/prototype/sprites/hero_variants/gear_gakuran/p_down_2.png" id="3_2225c"]
+[ext_resource type="Texture2D" uid="uid://buk8jpj0l1r68" path="res://assets/assets/prototype/sprites/hero_variants/gear_gakuran/p_left_0.png" id="4_k3s6m"]
+[ext_resource type="Texture2D" uid="uid://mq8yndtiin8j" path="res://assets/assets/prototype/sprites/hero_variants/gear_gakuran/p_left_1.png" id="5_368h3"]
+[ext_resource type="Texture2D" uid="uid://hisg46we2gxe" path="res://assets/assets/prototype/sprites/hero_variants/gear_gakuran/p_left_2.png" id="6_ow4fh"]
+[ext_resource type="Texture2D" uid="uid://bxy2iqikh1bud" path="res://assets/assets/prototype/sprites/hero_variants/gear_gakuran/p_right_0.png" id="7_iu1mo"]
+[ext_resource type="Texture2D" uid="uid://bs10aw35gisea" path="res://assets/assets/prototype/sprites/hero_variants/gear_gakuran/p_right_1.png" id="8_tlcyx"]
+[ext_resource type="Texture2D" uid="uid://c6re2a131ahug" path="res://assets/assets/prototype/sprites/hero_variants/gear_gakuran/p_right_2.png" id="9_6mvkd"]
+[ext_resource type="Texture2D" uid="uid://n87w2ksnairc" path="res://assets/assets/prototype/sprites/hero_variants/gear_gakuran/p_up_0.png" id="10_53jr5"]
+[ext_resource type="Texture2D" uid="uid://ynivh1e57qqy" path="res://assets/assets/prototype/sprites/hero_variants/gear_gakuran/p_up_1.png" id="11_7e1ag"]
+[ext_resource type="Texture2D" uid="uid://cxcbcvy5j5ksf" path="res://assets/assets/prototype/sprites/hero_variants/gear_gakuran/p_up_2.png" id="12_3n8rs"]
+[ext_resource type="Texture2D" uid="uid://cgrbjk3fnmepr" path="res://icon.svg" id="14_2225c"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_edd3m"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_7lc58")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_2tym1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_2225c")
+}],
+"loop": 1,
+"name": &"DOWN",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_k3s6m")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_368h3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_ow4fh")
+}],
+"loop": 1,
+"name": &"LEFT",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("7_iu1mo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_tlcyx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_6mvkd")
+}],
+"loop": 1,
+"name": &"RIGHT",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("10_53jr5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_7e1ag")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_3n8rs")
+}],
+"loop": 1,
+"name": &"UP",
+"speed": 5.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_p84rs"]
+radius = 7.0
+height = 14.0
+
+[node name="CharacterBody" type="CharacterBody2D" unique_id=1734731444]
+script = ExtResource("1_2tym1")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=780093510]
+texture_filter = 1
+position = Vector2(0, -1)
+sprite_frames = SubResource("SpriteFrames_edd3m")
+animation = &"UP"
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=899757680]
+visible = false
+texture_filter = 1
+position = Vector2(0, -4.0000005)
+scale = Vector2(4.2704487, 5.3155746)
+texture = ExtResource("1_7lc58")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=745991670]
+shape = SubResource("CapsuleShape2D_p84rs")
+
+[node name="pfoa" type="Sprite2D" parent="." unique_id=950515264]
+modulate = Color(17.99419, 18.892157, 0, 1)
+position = Vector2(4.000001, -6)
+scale = Vector2(0.015625002, 0.04817709)
+texture = ExtResource("14_2225c")

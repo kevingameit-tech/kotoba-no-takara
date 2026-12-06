@@ -1,0 +1,309 @@
+{
+  "id": "fishing",
+  "chapter": 1,
+  "size_tiles": [
+    30,
+    20
+  ],
+  "tile_px": 16,
+  "size_px": [
+    480,
+    320
+  ],
+  "wrap": false,
+  "theme": "village",
+  "room_kind": null,
+  "png": "fishing.png",
+  "rows": [
+    "P.............==............P.",
+    ".P............==..........P...",
+    "..............==.............P",
+    "..............==..............",
+    "P.............==..............",
+    "..............==..............",
+    "..............==.............P",
+    "..............==..............",
+    "..............==..............",
+    "..==========================..",
+    "..............==..............",
+    "..............==..............",
+    "..............==..............",
+    "::::::::::::::==::::::::::::::",
+    "::::::::::::::==::::##::::::::",
+    "______________==____##________",
+    "~~~~~~~~~~~~~~~~~~~~##~~~~~~~~",
+    "~~~~~~~~~~~~~~~~~~~~##~~~~~~~~",
+    "~~~~~~~~~~~~~~~~~~~~##~~~~~~~~",
+    "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~"
+  ],
+  "blocked": [
+    "#...........................#.",
+    ".#........................#...",
+    ".............................#",
+    "..............................",
+    "#.............................",
+    "...####..####.....####.####...",
+    "...####..####.....####.####..#",
+    "...##.#..##.#.....##.#.####...",
+    "..............................",
+    "..............................",
+    "..............................",
+    "..............................",
+    "..............................",
+    "..............................",
+    "..............................",
+    "##############..####..########",
+    "####################..########",
+    "####################..########",
+    "####################..########",
+    "##############################"
+  ],
+  "doors": {
+    "5,7": "fish_house_a",
+    "11,7": "fish_house_b",
+    "20,7": "fish_shop"
+  },
+  "objects": [
+    {
+      "kind": "house",
+      "x": 3,
+      "y": 5,
+      "w": 4,
+      "h": 3,
+      "extra": {
+        "door": [
+          5,
+          7
+        ],
+        "room": "fish_house_a",
+        "color": 0
+      }
+    },
+    {
+      "kind": "house",
+      "x": 9,
+      "y": 5,
+      "w": 4,
+      "h": 3,
+      "extra": {
+        "door": [
+          11,
+          7
+        ],
+        "room": "fish_house_b",
+        "color": 1
+      }
+    },
+    {
+      "kind": "shop",
+      "x": 18,
+      "y": 5,
+      "w": 4,
+      "h": 3,
+      "extra": {
+        "sign": "さかなや",
+        "door": [
+          20,
+          7
+        ],
+        "room": "fish_shop",
+        "color": 7
+      }
+    },
+    {
+      "kind": "house",
+      "x": 23,
+      "y": 5,
+      "w": 4,
+      "h": 3,
+      "extra": {
+        "color": 0
+      }
+    },
+    {
+      "kind": "boat",
+      "x": 23,
+      "y": 16,
+      "w": 3,
+      "h": 2
+    },
+    {
+      "kind": "boat",
+      "x": 6,
+      "y": 17,
+      "w": 3,
+      "h": 2
+    }
+  ],
+  "places": [
+    {
+      "kind": "npc",
+      "x": 16,
+      "y": 12,
+      "sprite": "fisher",
+      "words": [
+        "umi",
+        "fune"
+      ],
+      "name": {
+        "ro": "Un pescar bătrân",
+        "en": "An old fisherman"
+      },
+      "line": {
+        "text": {
+          "ro": "Marea ne dă tot. Barca mea iese în larg în fiecare dimineață.",
+          "en": "The sea gives us everything. My boat goes out every morning."
+        },
+        "ja": "うみと ふね。",
+        "romaji": "Umi to fune."
+      },
+      "role": "fish",
+      "where": "sea",
+      "offer": {
+        "text": {
+          "ro": "Vrei să pescuiești? Ia undița mea. Ca să prinzi un pește, trebuie să-i citești numele!",
+          "en": "Want to fish? Take my rod. To land a fish, you have to read its name!"
+        },
+        "ja": "つりを する？",
+        "romaji": "Tsuri o suru?"
+      }
+    },
+    {
+      "kind": "npc",
+      "x": 8,
+      "y": 14,
+      "sprite": "taro",
+      "word": "kame",
+      "name": {
+        "ro": "Un copil pe plajă",
+        "en": "A kid on the beach"
+      },
+      "line": {
+        "text": {
+          "ro": "Am văzut o broască-țestoasă pe plajă!",
+          "en": "I saw a turtle on the beach!"
+        },
+        "ja": "かめが いた！",
+        "romaji": "Kame ga ita!"
+      }
+    },
+    {
+      "kind": "npc",
+      "x": 24,
+      "y": 12,
+      "sprite": "neko2",
+      "wander": 2,
+      "word": "neko",
+      "name": {
+        "ro": "Pisica portului",
+        "en": "The harbour cat"
+      },
+      "line": {
+        "text": {
+          "ro": "Miau... pește?",
+          "en": "Meow... fish?"
+        },
+        "ja": "にゃ…さかな？",
+        "romaji": "Nya... sakana?"
+      }
+    },
+    {
+      "kind": "sign",
+      "x": 12,
+      "y": 12,
+      "word": "umi"
+    },
+    {
+      "kind": "chest",
+      "id": "c_beach",
+      "x": 28,
+      "y": 14,
+      "reward": {
+        "omamori": 1
+      }
+    },
+    {
+      "kind": "npc",
+      "x": 15,
+      "y": 10,
+      "sprite": "inu",
+      "wander": 2,
+      "follow": 5,
+      "fast": true,
+      "bob": true,
+      "word": "inu",
+      "name": {
+        "ro": "Câinele pescarilor",
+        "en": "The fishermen's dog"
+      },
+      "line": {
+        "text": {
+          "ro": "Ham! Ham! Dă din coadă.",
+          "en": "Woof! Woof! It wags its tail."
+        },
+        "ja": "わん！わん！",
+        "romaji": "Wan! Wan!"
+      }
+    }
+  ],
+  "stations": [],
+  "rooms_exiting_here": [
+    {
+      "room": "fish_house_a",
+      "exit_to": {
+        "map": "fishing",
+        "x": 5,
+        "y": 8,
+        "dir": "down"
+      }
+    },
+    {
+      "room": "fish_house_b",
+      "exit_to": {
+        "map": "fishing",
+        "x": 11,
+        "y": 8,
+        "dir": "down"
+      }
+    },
+    {
+      "room": "fish_shop",
+      "exit_to": {
+        "map": "fishing",
+        "x": 20,
+        "y": 8,
+        "dir": "down"
+      }
+    }
+  ],
+  "room_exit": null,
+  "town_gates": null,
+  "town_exit": {
+    "x": 60,
+    "y": 78,
+    "dir": "down"
+  },
+  "crowd": null,
+  "birds": [
+    [
+      14,
+      9
+    ],
+    [
+      16,
+      9
+    ]
+  ],
+  "vending": [],
+  "signboards": [
+    {
+      "kind": "shop",
+      "x": 18,
+      "y": 5,
+      "w": 4,
+      "h": 3,
+      "sign": "さかなや",
+      "room": "fish_shop"
+    }
+  ]
+}

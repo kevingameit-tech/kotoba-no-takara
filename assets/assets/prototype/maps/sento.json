@@ -1,0 +1,101 @@
+{
+  "id": "sento",
+  "chapter": 1,
+  "size_tiles": [
+    12,
+    9
+  ],
+  "tile_px": 16,
+  "size_px": [
+    192,
+    144
+  ],
+  "wrap": false,
+  "theme": "room",
+  "room_kind": "sento",
+  "png": "sento.png",
+  "rows": [
+    "xWWWWWWWWWWx",
+    "xWWWWWWWWWWx",
+    "xbbbbbbbbbbx",
+    "xbbbbbbbbbbx",
+    "xbbbbbbbbbbx",
+    "xccccccccccx",
+    "xccccccccccx",
+    "xccccccccccx",
+    "xxxxxDDxxxxx"
+  ],
+  "blocked": [
+    "############",
+    "############",
+    "############",
+    "############",
+    "############",
+    "#..........#",
+    "#.#......#.#",
+    "#..........#",
+    "#####..#####"
+  ],
+  "doors": {},
+  "objects": [
+    {
+      "kind": "fuji_mural",
+      "x": 1,
+      "y": 0,
+      "w": 10,
+      "h": 2
+    },
+    {
+      "kind": "bucket",
+      "x": 2,
+      "y": 6,
+      "w": 1,
+      "h": 1
+    },
+    {
+      "kind": "bucket",
+      "x": 9,
+      "y": 6,
+      "w": 1,
+      "h": 1
+    }
+  ],
+  "places": [
+    {
+      "kind": "npc",
+      "x": 2,
+      "y": 7,
+      "sprite": "obaasan",
+      "words": [
+        "sentou",
+        "oyu"
+      ],
+      "name": {
+        "ro": "Paznica băii",
+        "en": "The bath keeper"
+      },
+      "line": {
+        "text": {
+          "ro": "O baie publică are pe perete muntele Fuji. Apa e fierbinte!",
+          "en": "A public bath has Mount Fuji on the wall. The water is hot!"
+        },
+        "ja": "おゆが あついよ。",
+        "romaji": "Oyu ga atsui yo."
+      }
+    }
+  ],
+  "stations": [],
+  "rooms_exiting_here": [],
+  "room_exit": {
+    "map": "tokyo",
+    "x": 49,
+    "y": 30,
+    "dir": "down"
+  },
+  "town_gates": null,
+  "town_exit": null,
+  "crowd": null,
+  "birds": null,
+  "vending": [],
+  "signboards": []
+}

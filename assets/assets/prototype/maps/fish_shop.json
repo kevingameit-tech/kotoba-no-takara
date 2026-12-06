@@ -1,0 +1,111 @@
+{
+  "id": "fish_shop",
+  "chapter": 1,
+  "size_tiles": [
+    12,
+    9
+  ],
+  "tile_px": 16,
+  "size_px": [
+    192,
+    144
+  ],
+  "wrap": false,
+  "theme": "room",
+  "room_kind": "shop",
+  "png": "fish_shop.png",
+  "rows": [
+    "xWWWWWWWWWWx",
+    "xWWWWWWWWWWx",
+    "xffffffffffx",
+    "xffffffffffx",
+    "xWWWWWWWWWWx",
+    "xffffffffffx",
+    "xffffffffffx",
+    "xffffffffffx",
+    "xxxxxDDxxxxx"
+  ],
+  "blocked": [
+    "############",
+    "############",
+    "#####..#####",
+    "#..........#",
+    "############",
+    "#..........#",
+    "#..........#",
+    "#..........#",
+    "#####..#####"
+  ],
+  "doors": {},
+  "objects": [
+    {
+      "kind": "shelf",
+      "x": 1,
+      "y": 2,
+      "w": 4,
+      "h": 1
+    },
+    {
+      "kind": "shelf",
+      "x": 7,
+      "y": 2,
+      "w": 4,
+      "h": 1
+    },
+    {
+      "kind": "counter",
+      "x": 2,
+      "y": 4,
+      "w": 3,
+      "h": 1
+    },
+    {
+      "kind": "counter",
+      "x": 6,
+      "y": 4,
+      "w": 4,
+      "h": 1
+    }
+  ],
+  "places": [
+    {
+      "kind": "npc",
+      "x": 5,
+      "y": 3,
+      "sprite": "fisher",
+      "role": "shop",
+      "shop": "fish",
+      "words": [
+        "sakana",
+        "tako",
+        "ika"
+      ],
+      "name": {
+        "ro": "Negustoreasa de pește",
+        "en": "The fish seller"
+      },
+      "line": {
+        "text": {
+          "ro": "Caracatiță, calmar, pește: totul e din marea noastră.",
+          "en": "Octopus, squid, fish: all from our sea."
+        },
+        "ja": "たこ、いか、さかな！",
+        "romaji": "Tako, ika, sakana!"
+      }
+    }
+  ],
+  "stations": [],
+  "rooms_exiting_here": [],
+  "room_exit": {
+    "map": "fishing",
+    "x": 20,
+    "y": 8,
+    "dir": "down"
+  },
+  "town_gates": null,
+  "town_exit": null,
+  "crowd": null,
+  "birds": null,
+  "vending": [],
+  "signboards": []
+}

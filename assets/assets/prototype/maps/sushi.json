@@ -1,0 +1,110 @@
+{
+  "id": "sushi",
+  "chapter": 1,
+  "size_tiles": [
+    12,
+    9
+  ],
+  "tile_px": 16,
+  "size_px": [
+    192,
+    144
+  ],
+  "wrap": false,
+  "theme": "room",
+  "room_kind": "sushi",
+  "png": "sushi.png",
+  "rows": [
+    "xWWWWWWWWWWx",
+    "xWWWWWWWWWWx",
+    "xffffffffffx",
+    "xffffffffffx",
+    "xWWWWWWWWWWx",
+    "xffffffffffx",
+    "xffffffffffx",
+    "xffffffffffx",
+    "xxxxxDDxxxxx"
+  ],
+  "blocked": [
+    "############",
+    "############",
+    "#..........#",
+    "#..........#",
+    "############",
+    "#..........#",
+    "#..........#",
+    "#..........#",
+    "#####..#####"
+  ],
+  "doors": {},
+  "objects": [
+    {
+      "kind": "sushibar",
+      "x": 1,
+      "y": 4,
+      "w": 10,
+      "h": 1
+    },
+    {
+      "kind": "window",
+      "x": 2,
+      "y": 0,
+      "w": 2,
+      "h": 1
+    },
+    {
+      "kind": "window",
+      "x": 8,
+      "y": 0,
+      "w": 2,
+      "h": 1
+    }
+  ],
+  "places": [
+    {
+      "kind": "npc",
+      "x": 5,
+      "y": 3,
+      "sprite": "chef",
+      "quest": "q_menu",
+      "words": [
+        "sushi",
+        "sakana"
+      ],
+      "name": {
+        "ro": "Bucătarul de sushi",
+        "en": "The sushi chef"
+      },
+      "line": {
+        "text": {
+          "ro": "Sushi înseamnă orez cu pește crud. Pofta bună!",
+          "en": "Sushi means rice with raw fish. Enjoy!"
+        },
+        "ja": "すし、どうぞ！",
+        "romaji": "Sushi, douzo!"
+      },
+      "before": {
+        "text": {
+          "ro": "Firma mea e goală și nu mai vine nimeni... Dacă literele s-ar întoarce!",
+          "en": "My sign is blank and nobody comes any more... If only the letters came back!"
+        },
+        "ja": "かんばんが まっしろ…",
+        "romaji": "Kanban ga masshiro..."
+      }
+    }
+  ],
+  "stations": [],
+  "rooms_exiting_here": [],
+  "room_exit": {
+    "map": "tokyo",
+    "x": 17,
+    "y": 5,
+    "dir": "down"
+  },
+  "town_gates": null,
+  "town_exit": null,
+  "crowd": null,
+  "birds": null,
+  "vending": [],
+  "signboards": []
+}

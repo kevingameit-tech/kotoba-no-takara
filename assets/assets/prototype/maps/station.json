@@ -1,0 +1,115 @@
+{
+  "id": "station",
+  "chapter": 1,
+  "size_tiles": [
+    12,
+    9
+  ],
+  "tile_px": 16,
+  "size_px": [
+    192,
+    144
+  ],
+  "wrap": false,
+  "theme": "room",
+  "room_kind": "station",
+  "png": "station.png",
+  "rows": [
+    "xWWWWWWWWWWx",
+    "xWWWWWWWWWWx",
+    "xccccccccccx",
+    "xccccccccccx",
+    "xWWcWWWWcWWx",
+    "xccccccccccx",
+    "xccccccccccx",
+    "xccccccccccx",
+    "xxxxxDDxxxxx"
+  ],
+  "blocked": [
+    "############",
+    "############",
+    "#..........#",
+    "#..........#",
+    "###.####.###",
+    "#..........#",
+    "#..........#",
+    "#..........#",
+    "#####..#####"
+  ],
+  "doors": {},
+  "objects": [
+    {
+      "kind": "timetable",
+      "x": 4,
+      "y": 0,
+      "w": 4,
+      "h": 2
+    },
+    {
+      "kind": "gate_in",
+      "x": 1,
+      "y": 4,
+      "w": 2,
+      "h": 1
+    },
+    {
+      "kind": "gate_in",
+      "x": 4,
+      "y": 4,
+      "w": 4,
+      "h": 1
+    },
+    {
+      "kind": "gate_in",
+      "x": 9,
+      "y": 4,
+      "w": 2,
+      "h": 1
+    }
+  ],
+  "places": [
+    {
+      "kind": "npc",
+      "x": 6,
+      "y": 6,
+      "sprite": "salaryman3",
+      "word": "eki",
+      "name": {
+        "ro": "Un angajat al gării",
+        "en": "A station worker"
+      },
+      "line": {
+        "text": {
+          "ro": "Trenul spre Kyoto pleacă în capitolul 2. Până atunci, explorează!",
+          "en": "The train to Kyoto leaves in chapter 2. Until then, explore!"
+        },
+        "ja": "きょうとへ いく でんしゃは まだです。",
+        "romaji": "Kyouto e iku densha wa mada desu."
+      },
+      "later": {
+        "line": {
+          "text": {
+            "ro": "Drumul spre Kyoto e deschis: ieși din oraș și mergi spre vest, la poarta mare.",
+            "en": "The road to Kyoto is open: leave the city and walk west, to the big gate."
+          },
+          "ja": "きょうとは にしだよ。",
+          "romaji": "Kyouto wa nishi da yo."
+        }
+      }
+    }
+  ],
+  "stations": [],
+  "rooms_exiting_here": [],
+  "room_exit": {
+    "map": "tokyo",
+    "x": 29,
+    "y": 16,
+    "dir": "down"
+  },
+  "town_gates": null,
+  "town_exit": null,
+  "crowd": null,
+  "birds": null,
+  "vending": [],
+  "signboards": []
+}

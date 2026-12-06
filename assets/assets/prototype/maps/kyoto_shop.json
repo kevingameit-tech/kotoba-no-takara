@@ -1,0 +1,107 @@
+{
+  "id": "kyoto_shop",
+  "chapter": 2,
+  "size_tiles": [
+    12,
+    9
+  ],
+  "tile_px": 16,
+  "size_px": [
+    192,
+    144
+  ],
+  "wrap": false,
+  "theme": "room",
+  "room_kind": "shop",
+  "png": "kyoto_shop.png",
+  "rows": [
+    "xWWWWWWWWWWx",
+    "xWWWWWWWWWWx",
+    "xffffffffffx",
+    "xffffffffffx",
+    "xWWWWWWWWWWx",
+    "xffffffffffx",
+    "xffffffffffx",
+    "xffffffffffx",
+    "xxxxxDDxxxxx"
+  ],
+  "blocked": [
+    "############",
+    "############",
+    "#####..#####",
+    "#..........#",
+    "############",
+    "#..........#",
+    "#..........#",
+    "#..........#",
+    "#####..#####"
+  ],
+  "doors": {},
+  "objects": [
+    {
+      "kind": "shelf",
+      "x": 1,
+      "y": 2,
+      "w": 4,
+      "h": 1
+    },
+    {
+      "kind": "shelf",
+      "x": 7,
+      "y": 2,
+      "w": 4,
+      "h": 1
+    },
+    {
+      "kind": "counter",
+      "x": 2,
+      "y": 4,
+      "w": 3,
+      "h": 1
+    },
+    {
+      "kind": "counter",
+      "x": 6,
+      "y": 4,
+      "w": 4,
+      "h": 1
+    }
+  ],
+  "places": [
+    {
+      "kind": "npc",
+      "x": 5,
+      "y": 3,
+      "sprite": "salaryman3",
+      "words": [
+        "kamera"
+      ],
+      "name": {
+        "ro": "Vânzătorul de aparate foto",
+        "en": "The camera seller"
+      },
+      "line": {
+        "text": {
+          "ro": "Un aparat foto pentru amintiri din Kyoto?",
+          "en": "A camera for your Kyoto memories?"
+        },
+        "ja": "カメラは いかが？",
+        "romaji": "Kamera wa ikaga?"
+      }
+    }
+  ],
+  "stations": [],
+  "rooms_exiting_here": [],
+  "room_exit": {
+    "map": "kyoto",
+    "x": 13,
+    "y": 27,
+    "dir": "down"
+  },
+  "town_gates": null,
+  "town_exit": null,
+  "crowd": null,
+  "birds": null,
+  "vending": [],
+  "signboards": []
+}

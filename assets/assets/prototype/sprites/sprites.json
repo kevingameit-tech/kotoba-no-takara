@@ -1,0 +1,3605 @@
+{
+  "_about": "Every SPRITES entry of the prototype. <name>.png = the map form (1 px per pixel, transparent, with the dark outline the game adds on the map: every empty pixel next to a solid non-dark colour gets that colour darkened by 58%; \"bubble\" gets none). raw/<name>.png = no outline. hd/<name>.png = the big form used in dialogues, battles and the title (Scale2x + light/shadow + outline, 32x32 for 16x16 sprites; tengu and kyuubi are hand-drawn 32x32 HD_ART). Shown at 4x in battles/dialogues (data-scale 8 -> HD grid x4). See docs/prototype/spec_cap1.md section \"Art\".",
+  "animation": {
+    "hero_walk": "frames p_<dir>_<f>, dir in up/down/left/right (right = left mirrored), f 0..2. Standing = frame 0. While a step is moving (STEP_MS = 140 ms per tile): first half of the step shows frame 1 + (steps % 2), second half frame 0. Down/up use HERO_LEGS.front, left/right HERO_LEGS.side.",
+    "npcs_and_foes": "single frame, no facing. Station foes (yokai on the map) bob 1 px: round(sin(now/300 + homeX)). NPCs with wander>0 step to a random walkable tile within `wander` tiles of home (slow ones take 2x STEP_MS per tile).",
+    "alert_bubble": "sprite \"bubble\" drawn at (x+3, y-26) over an entity with alert=true, bobbing round(sin(now/200)*1.5).",
+    "shadow": "every 16x16 sprite without rgba colours gets a soft shadow: rgba(14,16,30,0.3) rects (x+3,y+15,10,1) and (x+4,y+16,8,1).",
+    "pigeons": "hato pecks; flying uses hato_f; birds are ghosts (not blocking).",
+    "battle_and_dialogue": "HD form; CSS animations: idle-breathe (kenji, hero, NPCs), idle-float (tengu, kodama, kyuubi), idle-hop; in battle the foe is a puppet moved every frame (sway/bob, sidestep, lunge). See spec."
+  },
+  "hero_builder": {
+    "HERO_BASE": {
+      "down": [
+        "................",
+        ".....hhhhhh.....",
+        "....hhhhhhhh....",
+        "....hSSSSSSh....",
+        "....SkSSSSkS....",
+        "....SSSSSSSS....",
+        ".....SSSSSS.....",
+        "....RRRRRRRR....",
+        "...JJJJRRJJJJ...",
+        "..SJJJJJJJJJJS..",
+        "..SJJJJJJJJJJS..",
+        "....JJJJJJJJ....",
+        "....PPPPPPPP...."
+      ],
+      "up": [
+        "................",
+        ".....hhhhhh.....",
+        "....hhhhhhhh....",
+        "....hhhhhhhh....",
+        "....hhhhhhhh....",
+        "....hhhhhhhh....",
+        ".....hhhhhh.....",
+        "....RRRRRRRR....",
+        "...JJJJBBJJJJ...",
+        "..SJJJBBBBJJJS..",
+        "..SJJJBBBBJJJS..",
+        "....JJBBBBJJ....",
+        "....PPPPPPPP...."
+      ],
+      "left": [
+        "................",
+        ".....hhhhhh.....",
+        "....hhhhhhhh....",
+        "....SShhhhhh....",
+        "...SkSShhhhh....",
+        "....SSSShhhh....",
+        ".....SSSShh.....",
+        ".....RRRRRR.....",
+        ".....JJJJJBB....",
+        "....SJJJJJBBB...",
+        "....SJJJJJBBB...",
+        ".....JJJJJBB....",
+        ".....PPPPPP....."
+      ]
+    },
+    "HERO_LEGS": {
+      "front": [
+        [
+          "....PPP..PPP....",
+          "....PPP..PPP....",
+          "....bbb..bbb...."
+        ],
+        [
+          "....PPP..PPP....",
+          "....bbb..PPP....",
+          ".........bbb...."
+        ],
+        [
+          "....PPP..PPP....",
+          "....PPP..bbb....",
+          "....bbb........."
+        ]
+      ],
+      "side": [
+        [
+          ".....PP..PP.....",
+          ".....PP..PP.....",
+          "....bbb.bbb....."
+        ],
+        [
+          "....PP....PP....",
+          "...PP......PP...",
+          "...bb......bb..."
+        ],
+        [
+          ".....PP..PP.....",
+          ".....PP..PP.....",
+          "....bbb.bbb....."
+        ]
+      ]
+    },
+    "HERO_HAIR": {
+      "short": {
+        "down": {},
+        "up": {},
+        "left": {}
+      },
+      "long": {
+        "down": {
+          "3": "...hhSSSSSShh...",
+          "4": "...hSkSSSSkSh...",
+          "5": "...hSSSSSSSSh...",
+          "6": "...hhSSSSSShh...",
+          "7": "...hRRRRRRRRh..."
+        },
+        "up": {
+          "3": "...hhhhhhhhhh...",
+          "4": "...hhhhhhhhhh...",
+          "5": "...hhhhhhhhhh...",
+          "6": "...hhhhhhhhhh...",
+          "7": "...hhhhhhhhhh..."
+        },
+        "left": {
+          "3": "....SShhhhhhh...",
+          "4": "...SkSShhhhhh...",
+          "5": "....SSSShhhhh...",
+          "6": ".....SSSShhhh...",
+          "7": ".....RRRRRRhhh.."
+        }
+      },
+      "bun": {
+        "down": {
+          "0": ".......hh......."
+        },
+        "up": {
+          "0": "......hhhh......"
+        },
+        "left": {
+          "0": ".........hhh...."
+        }
+      },
+      "spiky": {
+        "down": {
+          "0": "....h..hh..h....",
+          "1": "....hhhhhhhh....",
+          "2": "...hhhhhhhhhh..."
+        },
+        "up": {
+          "0": "....h..hh..h....",
+          "1": "....hhhhhhhh....",
+          "2": "...hhhhhhhhhh...",
+          "3": "....hhhhhhhh...."
+        },
+        "left": {
+          "0": ".....h.h.h......",
+          "1": "....hhhhhhhh....",
+          "2": "....hhhhhhhhh..."
+        }
+      }
+    },
+    "HAIR_STYLES": [
+      "short",
+      "long",
+      "bun",
+      "spiky"
+    ],
+    "HAIR_COLORS": [
+      "#2a2230",
+      "#3a2a20",
+      "#6b3a1a",
+      "#d8b050",
+      "#b0482a",
+      "#3b4f92"
+    ],
+    "SKINS": [
+      "#f8dcc0",
+      "#f0c8a0",
+      "#d8a878",
+      "#b07850",
+      "#7a5030"
+    ],
+    "OUTFITS": [
+      {
+        "J": "#2f8a8a",
+        "R": "#e2573e",
+        "P": "#2a2230"
+      },
+      {
+        "J": "#3b6fb0",
+        "R": "#f0d060",
+        "P": "#4a3a2a"
+      },
+      {
+        "J": "#c0392b",
+        "R": "#efe6d2",
+        "P": "#1a1a24"
+      },
+      {
+        "J": "#4a8a3a",
+        "R": "#e08a3a",
+        "P": "#4a3a2a"
+      },
+      {
+        "J": "#6a4a8a",
+        "R": "#f2b4c6",
+        "P": "#2a2230"
+      },
+      {
+        "J": "#2a2a34",
+        "R": "#e6b450",
+        "P": "#1a1a24"
+      }
+    ],
+    "S_hero": {
+      "done": false,
+      "name": "",
+      "hair": "short",
+      "hairColor": 1,
+      "skin": 1,
+      "outfit": 0
+    }
+  },
+  "sprites": {
+    "kenji": {
+      "size": [
+        16,
+        16
+      ],
+      "hd_size": [
+        32,
+        32
+      ],
+      "hd_is_hand_drawn": false,
+      "outline_on_map": true,
+      "soft_shadow_on_map": true,
+      "chapter1": true,
+      "meaning": "Kenji-sensei (teacher, guide, follower after lesson 1)",
+      "palette": {
+        "k": "#2a2230",
+        "S": "#f0c8a0",
+        "g": "#4a5068",
+        "l": "#cfe3f0",
+        "e": "#1d1d2b",
+        "m": "#b0574a",
+        "B": "#3b4f92",
+        "W": "#efe6d2",
+        "t": "#e2573e"
+      },
+      "rows": [
+        "....kkkkkkkk....",
+        "...kkkkkkkkkk...",
+        "..kkkkkkkkkkkk..",
+        "..kkSSSSSSSSkk..",
+        "..kSSSSSSSSSSk..",
+        "..SggggSSggggS..",
+        "..SglegggglegS..",
+        "..SggggSSggggS..",
+        "..SSSSSSSSSSSS..",
+        "...SSSSmmSSSS...",
+        "....SSSSSSSS....",
+        ".....SSSSSS.....",
+        "...BBBWWWWBBB...",
+        "..BBBBWttWBBBB..",
+        "..BBBBBttBBBBB..",
+        "..BBBBBBBBBBBB.."
+      ]
+    },
+    "kappa": {
+      "size": [
+        16,
+        16
+      ],
+      "hd_size": [
+        32,
+        32
+      ],
+      "hd_is_hand_drawn": false,
+      "outline_on_map": true,
+      "soft_shadow_on_map": true,
+      "chapter1": true,
+      "meaning": "Kappa yokai (c1_kappa_1 river, c1_kappa_2 pond)",
+      "palette": {
+        "d": "#d8e6ee",
+        "b": "#4f8fd0",
+        "h": "#2f6b3a",
+        "G": "#6fb85a",
+        "k": "#101018",
+        "y": "#e6b450",
+        "s": "#8a5a2b",
+        "c": "#c8e0a0"
+      },
+      "rows": [
+        ".....dddddd.....",
+        "....dbbbbbbd....",
+        "...hhddddddhh...",
+        "..hGGGGGGGGGGh..",
+        "..GGkkGGGGkkGG..",
+        "..GGkkGGGGkkGG..",
+        "..GGGGyyyyGGGG..",
+        "...GGGGyyGGGG...",
+        "....GGGGGGGG....",
+        "..ssGGccccGGss..",
+        ".sssGccccccGsss.",
+        ".sssGccccccGsss.",
+        "..ssGGccccGGss..",
+        "....GGGGGGGG....",
+        "....GG....GG....",
+        "...yyy....yyy..."
+      ]
+    },
+    "kodama": {
+      "size": [
+        16,
+        16
+      ],
+      "hd_size": [
+        32,
+        32
+      ],
+      "hd_is_hand_drawn": false,
+      "outline_on_map": true,
+      "soft_shadow_on_map": true,
+      "chapter1": true,
+      "meaning": "Kodama yokai (c1_kodama_1 forest)",
+      "palette": {
+        "L": "#6fb85a",
+        "n": "#6b4a2b",
+        "w": "#e9efe6",
+        "k": "#101018",
+        "o": "#b7c4b3"
+      },
+      "rows": [
+        ".......LL.......",
+        "......LLLL......",
+        ".......nn.......",
+        ".....wwwwww.....",
+        "...wwwwwwwwww...",
+        "..wwwwwwwwwwww..",
+        "..wwkkwwwwkkww..",
+        "..wwkkwwwwkkww..",
+        "..wwwwwkkwwwww..",
+        "...wwwwkkwwww...",
+        "....owwwwwwo....",
+        ".....wwwwww.....",
+        "...ww.wwww.ww...",
+        ".....wwwwww.....",
+        ".....ww..ww.....",
+        "....www..www...."
+      ]
+    },
+    "tanuki": {
+      "size": [
+        16,
+        16
+      ],
+      "hd_size": [
+        32,
+        32
+      ],
+      "hd_is_hand_drawn": false,
+      "outline_on_map": true,
+      "soft_shadow_on_map": true,
+      "chapter1": true,
+      "meaning": "Tanuki yokai (c1_tanuki_1 field)",
+      "palette": {
+        "L": "#6fb85a",
+        "B": "#9a6a3a",
+        "k": "#2a2018",
+        "w": "#efe6d2",
+        "c": "#e6cfa0",
+        "n": "#101018"
+      },
+      "rows": [
+        "......LLL.......",
+        ".....LLL........",
+        "..kk........kk..",
+        ".kBBk......kBBk.",
+        ".BBBBBBBBBBBBBB.",
+        "BBkkkBBBBBBkkkBB",
+        "BkkwkkBBBBkkwkkB",
+        "BBkkkBBccBBkkkBB",
+        ".BBBBBcnncBBBBB.",
+        "..BBBBccccBBBB..",
+        "...BBBBBBBBBB...",
+        "..BBBccccccBBB..",
+        ".BBBccccccccBBB.",
+        ".BBBccccccccBBB.",
+        "..BBBccccccBBB..",
+        "..kkk......kkk.."
+      ]
+    },
+    "tengu": {
+      "size": [
+        16,
+        16
+      ],
+      "hd_size": [
+        32,
+        32
+      ],
+      "hd_is_hand_drawn": true,
+      "outline_on_map": true,
+      "soft_shadow_on_map": true,
+      "chapter1": true,
+      "meaning": "Tengu, chapter 1 boss (map form; battles use HD_ART 32x32)",
+      "palette": {
+        "k": "#101018",
+        "w": "#efe6d2",
+        "R": "#d8452f",
+        "O": "#3b4f92",
+        "p": "#e6b450"
+      },
+      "rows": [
+        "......kkk.......",
+        ".....kkkkk......",
+        "...wwwRRRRwww...",
+        "..wwRRRRRRRRww..",
+        "..wwwwRRRRwwww..",
+        "..wRwkRRRRkwRw..",
+        "..wRRRRRRRRRRw..",
+        "..wRRRRRRRRRRRRR",
+        "..wRRRRRRRRRRRR.",
+        "..wwRRRRRRRRww..",
+        "..wwwRRkkRRwww..",
+        "...wwwwwwwwww...",
+        "..OOwwwwwwwwOO..",
+        ".OOOOpOOOOpOOOO.",
+        ".OOOOOOOOOOOOOO.",
+        "..OOO......OOO.."
+      ]
+    },
+    "torii": {
+      "size": [
+        16,
+        11
+      ],
+      "hd_size": [
+        32,
+        22
+      ],
+      "hd_is_hand_drawn": false,
+      "outline_on_map": true,
+      "soft_shadow_on_map": false,
+      "chapter1": true,
+      "meaning": "torii gate prop (old art)",
+      "palette": {
+        "R": "#d8452f",
+        "k": "#101018"
+      },
+      "rows": [
+        "RRRRRRRRRRRRRRRR",
+        ".RRRRRRRRRRRRRR.",
+        "...RR......RR...",
+        "..RRRRRRRRRRRR..",
+        "...RR......RR...",
+        "...RR......RR...",
+        "...RR......RR...",
+        "...RR......RR...",
+        "...RR......RR...",
+        "...RR......RR...",
+        "..kRRk....kRRk.."
+      ]
+    },
+    "scroll": {
+      "size": [
+        16,
+        9
+      ],
+      "hd_size": [
+        32,
+        18
+      ],
+      "hd_is_hand_drawn": false,
+      "outline_on_map": true,
+      "soft_shadow_on_map": false,
+      "chapter1": true,
+      "meaning": "the hiragana scroll (treasure; also the marker of a beaten shrine station)",
+      "palette": {
+        "r": "#6b4a2b",
+        "g": "#e6b450",
+        "p": "#efe6d2",
+        "k": "#2a2230",
+        "s": "#e2573e"
+      },
+      "rows": [
+        "rr............rr",
+        "rgppppppppppppgr",
+        "rgpkkpkkkpkkppgr",
+        "rgppppppppppppgr",
+        "rgpkkkpkkpkkkpgr",
+        "rgppppppppppppgr",
+        "rgpkkpkkkkpsspgr",
+        "rgpppppppppsspgr",
+        "rr............rr"
+      ]
+    },
+    "heart": {
+      "size": [
+        7,
+        6
+      ],
+      "hd_size": [
+        14,
+        12
+      ],
+      "hd_is_hand_drawn": false,
+      "outline_on_map": true,
+      "soft_shadow_on_map": false,
+      "chapter1": true,
+      "meaning": "full heart (battle HUD)",
+      "palette": {
+        "h": "#e2573e",
+        "l": "#f4a08c"
+      },
+      "rows": [
+        ".hh.hh.",
+        "hlhhhhh",
+        "hhhhhhh",
+        ".hhhhh.",
+        "..hhh..",
+        "...h..."
+      ]
+    },
+    "heart_empty": {
+      "size": [
+        7,
+        6
+      ],
+      "hd_size": [
+        14,
+        12
+      ],
+      "hd_is_hand_drawn": false,
+      "outline_on_map": true,
+      "soft_shadow_on_map": false,
+      "chapter1": true,
+      "meaning": "empty heart (battle HUD)",
+      "palette": {
+        "o": "#6b6880"
+      },
+      "rows": [
+        ".oo.oo.",
+        "o..o..o",
+        "o.....o",
+        ".o...o.",
+        "..o.o..",
+        "...o..."
+      ]
+    },
+    "player": {
+      "size": [
+        16,
+        16
+      ],
+      "hd_size": [
+        32,
+        32
+      ],
+      "hd_is_hand_drawn": false,
+      "outline_on_map": true,
+      "soft_shadow_on_map": true,
+      "chapter1": true,
+      "meaning": "base hero rows (source of the hero frames)",
+      "palette": {
+        "h": "#3a2a20",
+        "S": "#f0c8a0",
+        "k": "#101018",
+        "R": "#e2573e",
+        "J": "#2f8a8a",
+        "P": "#2a2230",
+        "b": "#6b4a2b"
+      },
+      "rows": [
+        "................",
+        ".....hhhhhh.....",
+        "....hhhhhhhh....",
+        "....hSSSSSSh....",
+        "....SkSSSSkS....",
+        "....SSSSSSSS....",
+        ".....SSSSSS.....",
+        "....RRRRRRRR....",
+        "...JJJJRRJJJJ...",
+        "..SJJJJJJJJJJS..",
+        "..SJJJJJJJJJJS..",
+        "....JJJJJJJJ....",
+        "....PPPPPPPP....",
+        "....PPP..PPP....",
+        "....PPP..PPP....",
+        "....bbb..bbb...."
+      ]
+    },
+    "flag": {
+      "size": [
+        16,
+        16
+      ],
+      "hd_size": [
+        32,
+        32
+      ],
+      "hd_is_hand_drawn": false,
+      "outline_on_map": true,
+      "soft_shadow_on_map": false,
+      "chapter1": true,
+      "meaning": "flag left where a row-thief yokai was beaten",
+      "palette": {
+        "p": "#6b4a2b",
+        "g": "#8cc66b",
+        "w": "#efe6d2",
+        "s": "rgba(0,0,0,0.25)"
+      },
+      "rows": [
+        "......pp........",
+        "......pggggg....",
+        "......pgggggggg.",
+        "......pggwwggggg",
+        "......pggwwgggg.",
+        "......pgggggg...",
+        "......pgg.......",
+        "......p.........",
+        "......p.........",
+        "......p.........",
+        "......p.........",
+        "......p.........",
+        "......p.........",
+        ".....ppp........",
+        "....sssss.......",
+        "................"
+      ]
+    },
+    "obaasan": {
+      "size": [
+        16,
+        16
+      ],
+      "hd_size": [
+        32,
+        32
+      ],
+      "hd_is_hand_drawn": false,
+      "outline_on_map": true,
+      "soft_shadow_on_map": true,
+      "chapter1": true,
+      "meaning": "grandma NPC (shop keeper, crowd)",
+      "palette": {
+        "g": "#c8c4c0",
+        "S": "#f0c8a0",
+        "k": "#2a2230",
+        "m": "#b0574a",
+        "V": "#6a4a8a",
+        "W": "#efe6d2",
+        "A": "#e8dcc0"
+      },
+      "rows": [
+        ".......gg.......",
+        "......gggg......",
+        ".....gggggg.....",
+        "....gSSSSSSg....",
+        "....SkSSSSkS....",
+        "....SSSSSSSS....",
+        ".....SSmmSS.....",
+        "....VVVWWVVV....",
+        "...VVVVWWVVVV...",
+        "..SVVVAAAAVVVS..",
+        "..SVVVAAAAVVVS..",
+        "...VVVAAAAVVV...",
+        "...VVVVVVVVVV...",
+        "...VVVVVVVVVV...",
+        "....VVV..VVV....",
+        "....kkk..kkk...."
+      ]
+    },
+    "taro": {
+      "size": [
+        16,
+        16
+      ],
+      "hd_size": [
+        32,
+        32
+      ],
+      "hd_is_hand_drawn": false,
+      "outline_on_map": true,
+      "soft_shadow_on_map": true,
+      "chapter1": true,
+      "meaning": "Taro, kid NPC (reading quiz), crowd",
+      "palette": {
+        "R": "#e2573e",
+        "h": "#3a2a20",
+        "S": "#f0c8a0",
+        "k": "#101018",
+        "m": "#b0574a",
+        "Y": "#f0d060",
+        "B": "#3b6fb0",
+        "w": "#efe6d2"
+      },
+      "rows": [
+        "................",
+        "................",
+        ".....RRRRRR.....",
+        "....RRRRRRRRR...",
+        ".....hSSSSh.....",
+        ".....SkSSkS.....",
+        ".....SSSSSS.....",
+        "......SmmS......",
+        ".....YYYYYY.....",
+        "....SYYYYYYS....",
+        "....SYYYYYYS....",
+        ".....BBBBBB.....",
+        ".....BB..BB.....",
+        ".....SS..SS.....",
+        ".....ww..ww.....",
+        "................"
+      ]
+    },
+    "monk": {
+      "size": [
+        16,
+        16
+      ],
+      "hd_size": [
+        32,
+        32
+      ],
+      "hd_is_hand_drawn": false,
+      "outline_on_map": true,
+      "soft_shadow_on_map": true,
+      "chapter1": true,
+      "meaning": "monk NPC (temple, shrine monk)",
+      "palette": {
+        "S": "#f0c8a0",
+        "k": "#2a2230",
+        "m": "#b0574a",
+        "O": "#e08a3a",
+        "D": "#6b3a1a"
+      },
+      "rows": [
+        "................",
+        ".....SSSSSS.....",
+        "....SSSSSSSS....",
+        "....SSSSSSSS....",
+        "....SkSSSSkS....",
+        "....SSSSSSSS....",
+        ".....SSmmSS.....",
+        "....OOOOOOOO....",
+        "...OODDOOOOOO...",
+        "..SOOODDOOOOOS..",
+        "..SOOOODDOOOOS..",
+        "...OOOOODDOOO...",
+        "...OOOOOOODDO...",
+        "...OOOOOOOOOO...",
+        "....OOO..OOO....",
+        "....kkk..kkk...."
+      ]
+    },
+    "salaryman": {
+      "size": [
+        16,
+        16
+      ],
+      "hd_size": [
+        32,
+        32
+      ],
+      "hd_is_hand_drawn": false,
+      "outline_on_map": true,
+      "soft_shadow_on_map": true,
+      "chapter1": true,
+      "meaning": "crowd NPC",
+      "palette": {
+        "h": "#2a2230",
+        "S": "#f0c8a0",
+        "k": "#101018",
+        "m": "#b0574a",
+        "J": "#3a4250",
+        "W": "#f4f4f4",
+        "R": "#c83a3a",
+        "P": "#3a4250",
+        "B": "#5a3a22"
+      },
+      "rows": [
+        "................",
+        ".....hhhhhh.....",
+        "....hhhhhhhh....",
+        "....hSSSSSSh....",
+        "....SkSSSSkS....",
+        "....SSSSSSSS....",
+        ".....SSmmSS.....",
+        "....JJWRRWJJ....",
+        "...JJJWRRWJJJ...",
+        "..SJJJJRRJJJJS..",
+        "..SJJJJRRJJJJSB.",
+        "...JJJJJJJJJJBB.",
+        "....PPPPPPPP.BB.",
+        "....PPP..PPP....",
+        "....PPP..PPP....",
+        "....kkk..kkk...."
+      ]
+    },
+    "student": {
+      "size": [
+        16,
+        16
+      ],
+      "hd_size": [
+        32,
+        32
+      ],
+      "hd_is_hand_drawn": false,
+      "outline_on_map": true,
+      "soft_shadow_on_map": true,
+      "chapter1": true,
+      "meaning": "schoolgirl NPC",
+      "palette": {
+        "h": "#3a2a20",
+        "S": "#f0c8a0",
+        "k": "#101018",
+        "m": "#b0574a",
+        "N": "#2c3a70",
+        "W": "#ffffff",
+        "R": "#e2573e"
+      },
+      "rows": [
+        "................",
+        ".....hhhhhh.....",
+        "....hhhhhhhh....",
+        "...hhSSSSSShh...",
+        "...hSkSSSSkSh...",
+        "...hSSSSSSSSh...",
+        "...hhSSmmSShh...",
+        "....NWWRRWWN....",
+        "...NNNWRRWNNN...",
+        "..SNNNNNNNNNNS..",
+        "..SNNNNNNNNNNS..",
+        "....NNNNNNNN....",
+        "...NNNNNNNNNN...",
+        "...NNNNNNNNNN...",
+        ".....SS..SS.....",
+        ".....kk..kk....."
+      ]
+    },
+    "tourist": {
+      "size": [
+        16,
+        16
+      ],
+      "hd_size": [
+        32,
+        32
+      ],
+      "hd_is_hand_drawn": false,
+      "outline_on_map": true,
+      "soft_shadow_on_map": true,
+      "chapter1": true,
+      "meaning": "tourist NPC",
+      "palette": {
+        "Y": "#f0d060",
+        "h": "#6a4a2a",
+        "S": "#f0c8a0",
+        "k": "#101018",
+        "m": "#b0574a",
+        "F": "#2fb0a0",
+        "G": "#f0a0b8",
+        "C": "#1a1820",
+        "Q": "#e8d8a0",
+        "w": "#ffffff"
+      },
+      "rows": [
+        "................",
+        "...YYYYYYYYYY...",
+        ".....YYYYYY.....",
+        "....hSSSSSSh....",
+        "....SkSSSSkS....",
+        "....SSSSSSSS....",
+        ".....SSmmSS.....",
+        "....FFFFFFFF....",
+        "...FFGFFFFGFF...",
+        "..SFFFCCCFFFFS..",
+        "..SFFFCCCFFFFS..",
+        "....FFFFFFFF....",
+        "....QQQQQQQQ....",
+        "....QQQ..QQQ....",
+        "....SSS..SSS....",
+        "....www..www...."
+      ]
+    },
+    "neko": {
+      "size": [
+        16,
+        16
+      ],
+      "hd_size": [
+        32,
+        32
+      ],
+      "hd_is_hand_drawn": false,
+      "outline_on_map": true,
+      "soft_shadow_on_map": false,
+      "chapter1": true,
+      "meaning": "cat",
+      "palette": {
+        "o": "#e8a050",
+        "g": "#2a6a2a",
+        "P": "#f0a0b8",
+        "w": "#fff4e0",
+        "s": "rgba(0,0,0,0.2)"
+      },
+      "rows": [
+        "................",
+        "................",
+        "................",
+        "................",
+        "....o.....o.....",
+        "....oo...oo.....",
+        "....ooooooo.....",
+        "...oogooogoo....",
+        "...ooooPoooo....",
+        "....ooooooo.....",
+        "....ooooooo....o",
+        "...ooooooooo..o.",
+        "...ooooooooo.o..",
+        "...oowoooowoo...",
+        ".ssssssssssss...",
+        "................"
+      ]
+    },
+    "chef": {
+      "size": [
+        16,
+        16
+      ],
+      "hd_size": [
+        32,
+        32
+      ],
+      "hd_is_hand_drawn": false,
+      "outline_on_map": true,
+      "soft_shadow_on_map": true,
+      "chapter1": true,
+      "meaning": "sushi chef",
+      "palette": {
+        "W": "#f4f4f4",
+        "h": "#2a2230",
+        "S": "#f0c8a0",
+        "k": "#101018",
+        "m": "#b0574a",
+        "B": "#c8c4c0",
+        "P": "#3a3a44"
+      },
+      "rows": [
+        "................",
+        ".....WWWWWW.....",
+        "....WWWWWWWW....",
+        "....WWWWWWWW....",
+        "....hSSSSSSh....",
+        "....SkSSSSkS....",
+        ".....SSmmSS.....",
+        "....WWWWWWWW....",
+        "...WWWWBWWWWW...",
+        "..SWWWWWWWWWWS..",
+        "..SWWWWBWWWWWS..",
+        "....WWWWWWWW....",
+        "....PPPPPPPP....",
+        "....PPP..PPP....",
+        "....PPP..PPP....",
+        "....kkk..kkk...."
+      ]
+    },
+    "guard": {
+      "size": [
+        16,
+        16
+      ],
+      "hd_size": [
+        32,
+        32
+      ],
+      "hd_is_hand_drawn": false,
+      "outline_on_map": true,
+      "soft_shadow_on_map": true,
+      "chapter1": true,
+      "meaning": "gate guard (road to Kyoto)",
+      "palette": {
+        "k": "#1a1820",
+        "S": "#f0c8a0",
+        "m": "#b0574a",
+        "R": "#8a2a22",
+        "G": "#e6b450",
+        "P": "#2a2230",
+        "y": "#a8a8b0"
+      },
+      "rows": [
+        "................",
+        ".....kkkkkk.....",
+        "...kkkkkkkkkk...",
+        "....kSSSSSSk....",
+        "....SkSSSSkS....",
+        "....SSSSSSSS....",
+        ".....SSmmSS.....",
+        "....RRRRRRRR....",
+        "...RRGRRRRGRR...",
+        "..SRRRRRRRRRRS..",
+        "..SRRRRRRRRRRSy.",
+        "...RRRRRRRRRRy..",
+        "....PPPPPPPP.y..",
+        "....PPP..PPP.y..",
+        "....PPP..PPP.y..",
+        "....kkk..kkk.y.."
+      ]
+    },
+    "chochin": {
+      "size": [
+        16,
+        16
+      ],
+      "hd_size": [
+        32,
+        32
+      ],
+      "hd_is_hand_drawn": false,
+      "outline_on_map": true,
+      "soft_shadow_on_map": true,
+      "chapter1": true,
+      "meaning": "wild yokai Chochin-obake",
+      "palette": {
+        "k": "#1a1820",
+        "L": "#f08a3a",
+        "d": "#b0582a",
+        "w": "#ffffff",
+        "t": "#e2573e"
+      },
+      "rows": [
+        "......kkkk......",
+        ".....kkkkkk.....",
+        "....LLLLLLLL....",
+        "...LLLLLLLLLL...",
+        "..LLLLLLLLLLLL..",
+        "..dddddddddddd..",
+        "..LLLwwwwLLLLL..",
+        "..LLLwkkwLLLLL..",
+        "..LLLwwwwLLLLL..",
+        "..dddddddddddd..",
+        "..LLLLLLLLLLLL..",
+        "..LLLLkkkkLLLL..",
+        "...LLLLttLLLL...",
+        "....LLLttLLL....",
+        ".....kkttkk.....",
+        "......kttk......"
+      ]
+    },
+    "kasa": {
+      "size": [
+        16,
+        16
+      ],
+      "hd_size": [
+        32,
+        32
+      ],
+      "hd_is_hand_drawn": false,
+      "outline_on_map": true,
+      "soft_shadow_on_map": true,
+      "chapter1": true,
+      "meaning": "wild yokai Kasa-obake",
+      "palette": {
+        "k": "#1a1820",
+        "U": "#8a5ab8",
+        "u": "#6a3a98",
+        "w": "#ffffff",
+        "t": "#e2573e",
+        "S": "#f0c8a0"
+      },
+      "rows": [
+        ".......kk.......",
+        "......UUUU......",
+        ".....UUUUUU.....",
+        "....UUUUUUUU....",
+        "...UUUwwwUUUU...",
+        "..UUUUwkwUUUUU..",
+        ".UUUUUwwwUUUUUU.",
+        "UUUUUUUUUUUUUUUU",
+        "UuUuUUttUUUuUuUU",
+        ".......tt.......",
+        ".......kk.......",
+        ".......kk.......",
+        ".......kk.......",
+        "......SSS.......",
+        ".....SSSS.......",
+        "....kkkkk......."
+      ]
+    },
+    "kitsune": {
+      "size": [
+        16,
+        16
+      ],
+      "hd_size": [
+        32,
+        32
+      ],
+      "hd_is_hand_drawn": false,
+      "outline_on_map": true,
+      "soft_shadow_on_map": true,
+      "chapter1": true,
+      "meaning": "wild yokai Kitsune",
+      "palette": {
+        "o": "#f4f0e8",
+        "s": "#cfc6b4",
+        "r": "#e2573e",
+        "k": "#1a1820",
+        "y": "#e6b450"
+      },
+      "rows": [
+        "................",
+        "...o........o...",
+        "...oo......oo...",
+        "...oro....oro...",
+        "...oooooooooo...",
+        "..ooooorrooooo..",
+        "..orkooooookro..",
+        "..oooooooooooo..",
+        "...oooooooooo.rr",
+        "....oookkooo..or",
+        "....rrrrrrrr.ooo",
+        "...oorryyrroooo.",
+        "...ooorrrroooo..",
+        "...ooooooooooo..",
+        "...ooo.oo.ooo...",
+        "...ss..ss..ss..."
+      ]
+    },
+    "hitotsume": {
+      "size": [
+        16,
+        16
+      ],
+      "hd_size": [
+        32,
+        32
+      ],
+      "hd_is_hand_drawn": false,
+      "outline_on_map": true,
+      "soft_shadow_on_map": true,
+      "chapter1": true,
+      "meaning": "wild yokai Hitotsume-kozo",
+      "palette": {
+        "S": "#f0c8a0",
+        "w": "#ffffff",
+        "k": "#1a1820",
+        "h": "#ffffff",
+        "t": "#e2573e",
+        "B": "#3b6fb0",
+        "y": "#e6b450"
+      },
+      "rows": [
+        "................",
+        ".....SSSSSS.....",
+        "....SSSSSSSS....",
+        "...SSSSSSSSSS...",
+        "...SSwwwwwwSS...",
+        "...SwwwkkwwwS...",
+        "...SwwkkhkwwS...",
+        "...SSwwkkwwSS...",
+        "....SSSttSSS....",
+        ".....SSttSS.....",
+        "....BBBttBBB....",
+        "...BBBBttBBBB...",
+        "..SBBByyyyBBBS..",
+        "...BBBBBBBBBB...",
+        "....SS....SS....",
+        "....kk....kk...."
+      ]
+    },
+    "salaryman2": {
+      "size": [
+        16,
+        16
+      ],
+      "hd_size": [
+        32,
+        32
+      ],
+      "hd_is_hand_drawn": false,
+      "outline_on_map": true,
+      "soft_shadow_on_map": true,
+      "chapter1": true,
+      "meaning": "crowd NPC",
+      "palette": {
+        "h": "#5a4a3a",
+        "S": "#f0c8a0",
+        "k": "#101018",
+        "m": "#b0574a",
+        "J": "#2c3a70",
+        "W": "#f4f4f4",
+        "R": "#c83a3a",
+        "P": "#2c3a70",
+        "B": "#5a3a22"
+      },
+      "rows": [
+        "................",
+        ".....hhhhhh.....",
+        "....hhhhhhhh....",
+        "....hSSSSSSh....",
+        "....SkSSSSkS....",
+        "....SSSSSSSS....",
+        ".....SSmmSS.....",
+        "....JJWRRWJJ....",
+        "...JJJWRRWJJJ...",
+        "..SJJJJRRJJJJS..",
+        "..SJJJJRRJJJJSB.",
+        "...JJJJJJJJJJBB.",
+        "....PPPPPPPP.BB.",
+        "....PPP..PPP....",
+        "....PPP..PPP....",
+        "....kkk..kkk...."
+      ]
+    },
+    "salaryman3": {
+      "size": [
+        16,
+        16
+      ],
+      "hd_size": [
+        32,
+        32
+      ],
+      "hd_is_hand_drawn": false,
+      "outline_on_map": true,
+      "soft_shadow_on_map": true,
+      "chapter1": true,
+      "meaning": "crowd NPC / pharmacist / station worker",
+      "palette": {
+        "h": "#2a2230",
+        "S": "#f0c8a0",
+        "k": "#101018",
+        "m": "#b0574a",
+        "J": "#6a6a72",
+        "W": "#f4f4f4",
+        "R": "#2f6a8a",
+        "P": "#6a6a72",
+        "B": "#5a3a22"
+      },
+      "rows": [
+        "................",
+        ".....hhhhhh.....",
+        "....hhhhhhhh....",
+        "....hSSSSSSh....",
+        "....SkSSSSkS....",
+        "....SSSSSSSS....",
+        ".....SSmmSS.....",
+        "....JJWRRWJJ....",
+        "...JJJWRRWJJJ...",
+        "..SJJJJRRJJJJS..",
+        "..SJJJJRRJJJJSB.",
+        "...JJJJJJJJJJBB.",
+        "....PPPPPPPP.BB.",
+        "....PPP..PPP....",
+        "....PPP..PPP....",
+        "....kkk..kkk...."
+      ]
+    },
+    "student2": {
+      "size": [
+        16,
+        16
+      ],
+      "hd_size": [
+        32,
+        32
+      ],
+      "hd_is_hand_drawn": false,
+      "outline_on_map": true,
+      "soft_shadow_on_map": true,
+      "chapter1": true,
+      "meaning": "schoolgirl / bookseller",
+      "palette": {
+        "h": "#7a4a2a",
+        "S": "#f0c8a0",
+        "k": "#101018",
+        "m": "#b0574a",
+        "N": "#3a2a4a",
+        "W": "#ffffff",
+        "R": "#2f6a8a"
+      },
+      "rows": [
+        "................",
+        ".....hhhhhh.....",
+        "....hhhhhhhh....",
+        "...hhSSSSSShh...",
+        "...hSkSSSSkSh...",
+        "...hSSSSSSSSh...",
+        "...hhSSmmSShh...",
+        "....NWWRRWWN....",
+        "...NNNWRRWNNN...",
+        "..SNNNNNNNNNNS..",
+        "..SNNNNNNNNNNS..",
+        "....NNNNNNNN....",
+        "...NNNNNNNNNN...",
+        "...NNNNNNNNNN...",
+        ".....SS..SS.....",
+        ".....kk..kk....."
+      ]
+    },
+    "tourist2": {
+      "size": [
+        16,
+        16
+      ],
+      "hd_size": [
+        32,
+        32
+      ],
+      "hd_is_hand_drawn": false,
+      "outline_on_map": true,
+      "soft_shadow_on_map": true,
+      "chapter1": true,
+      "meaning": "tourist / lost tourist (quest q_station)",
+      "palette": {
+        "Y": "#e8e0d0",
+        "h": "#d8b060",
+        "S": "#f0c8a0",
+        "k": "#101018",
+        "m": "#b0574a",
+        "F": "#e2573e",
+        "G": "#ffffff",
+        "C": "#1a1820",
+        "Q": "#e8d8a0",
+        "w": "#ffffff"
+      },
+      "rows": [
+        "................",
+        "...YYYYYYYYYY...",
+        ".....YYYYYY.....",
+        "....hSSSSSSh....",
+        "....SkSSSSkS....",
+        "....SSSSSSSS....",
+        ".....SSmmSS.....",
+        "....FFFFFFFF....",
+        "...FFGFFFFGFF...",
+        "..SFFFCCCFFFFS..",
+        "..SFFFCCCFFFFS..",
+        "....FFFFFFFF....",
+        "....QQQQQQQQ....",
+        "....QQQ..QQQ....",
+        "....SSS..SSS....",
+        "....www..www...."
+      ]
+    },
+    "neko2": {
+      "size": [
+        16,
+        16
+      ],
+      "hd_size": [
+        32,
+        32
+      ],
+      "hd_is_hand_drawn": false,
+      "outline_on_map": true,
+      "soft_shadow_on_map": false,
+      "chapter1": true,
+      "meaning": "grey cat",
+      "palette": {
+        "o": "#9a9aa4",
+        "g": "#e6b450",
+        "P": "#f0a0b8",
+        "w": "#fff4e0",
+        "s": "rgba(0,0,0,0.2)"
+      },
+      "rows": [
+        "................",
+        "................",
+        "................",
+        "................",
+        "....o.....o.....",
+        "....oo...oo.....",
+        "....ooooooo.....",
+        "...oogooogoo....",
+        "...ooooPoooo....",
+        "....ooooooo.....",
+        "....ooooooo....o",
+        "...ooooooooo..o.",
+        "...ooooooooo.o..",
+        "...oowoooowoo...",
+        ".ssssssssssss...",
+        "................"
+      ]
+    },
+    "neko3": {
+      "size": [
+        16,
+        16
+      ],
+      "hd_size": [
+        32,
+        32
+      ],
+      "hd_is_hand_drawn": false,
+      "outline_on_map": true,
+      "soft_shadow_on_map": false,
+      "chapter1": true,
+      "meaning": "black cat",
+      "palette": {
+        "o": "#2a2a30",
+        "g": "#e6b450",
+        "P": "#f0a0b8",
+        "w": "#ffffff",
+        "s": "rgba(0,0,0,0.2)"
+      },
+      "rows": [
+        "................",
+        "................",
+        "................",
+        "................",
+        "....o.....o.....",
+        "....oo...oo.....",
+        "....ooooooo.....",
+        "...oogooogoo....",
+        "...ooooPoooo....",
+        "....ooooooo.....",
+        "....ooooooo....o",
+        "...ooooooooo..o.",
+        "...ooooooooo.o..",
+        "...oowoooowoo...",
+        ".ssssssssssss...",
+        "................"
+      ]
+    },
+    "saru": {
+      "size": [
+        16,
+        16
+      ],
+      "hd_size": [
+        32,
+        32
+      ],
+      "hd_is_hand_drawn": false,
+      "outline_on_map": true,
+      "soft_shadow_on_map": false,
+      "chapter1": true,
+      "meaning": "monkey (onsen village)",
+      "palette": {
+        "o": "#9a6a4a",
+        "g": "#1a1820",
+        "P": "#f0a0b8",
+        "w": "#f0a0a0",
+        "s": "rgba(0,0,0,0.2)"
+      },
+      "rows": [
+        "................",
+        "................",
+        "................",
+        "................",
+        "....o.....o.....",
+        "....oo...oo.....",
+        "....ooooooo.....",
+        "...oogooogoo....",
+        "...ooooPoooo....",
+        "....ooooooo.....",
+        "....ooooooo....o",
+        "...ooooooooo..o.",
+        "...ooooooooo.o..",
+        "...oowoooowoo...",
+        ".ssssssssssss...",
+        "................"
+      ]
+    },
+    "fisher": {
+      "size": [
+        16,
+        16
+      ],
+      "hd_size": [
+        32,
+        32
+      ],
+      "hd_is_hand_drawn": false,
+      "outline_on_map": true,
+      "soft_shadow_on_map": true,
+      "chapter1": true,
+      "meaning": "fisherman",
+      "palette": {
+        "g": "#3a2a20",
+        "S": "#f0c8a0",
+        "k": "#2a2230",
+        "m": "#b0574a",
+        "V": "#3b6fb0",
+        "W": "#efe6d2",
+        "A": "#e8dcc0"
+      },
+      "rows": [
+        ".......gg.......",
+        "......gggg......",
+        ".....gggggg.....",
+        "....gSSSSSSg....",
+        "....SkSSSSkS....",
+        "....SSSSSSSS....",
+        ".....SSmmSS.....",
+        "....VVVWWVVV....",
+        "...VVVVWWVVVV...",
+        "..SVVVAAAAVVVS..",
+        "..SVVVAAAAVVVS..",
+        "...VVVAAAAVVV...",
+        "...VVVVVVVVVV...",
+        "...VVVVVVVVVV...",
+        "....VVV..VVV....",
+        "....kkk..kkk...."
+      ]
+    },
+    "kid2": {
+      "size": [
+        16,
+        16
+      ],
+      "hd_size": [
+        32,
+        32
+      ],
+      "hd_is_hand_drawn": false,
+      "outline_on_map": true,
+      "soft_shadow_on_map": true,
+      "chapter1": true,
+      "meaning": "kid NPC",
+      "palette": {
+        "R": "#3b6fb0",
+        "h": "#3a2a20",
+        "S": "#f0c8a0",
+        "k": "#101018",
+        "m": "#b0574a",
+        "Y": "#e2573e",
+        "B": "#3b6fb0",
+        "w": "#efe6d2"
+      },
+      "rows": [
+        "................",
+        "................",
+        ".....RRRRRR.....",
+        "....RRRRRRRRR...",
+        ".....hSSSSh.....",
+        ".....SkSSkS.....",
+        ".....SSSSSS.....",
+        "......SmmS......",
+        ".....YYYYYY.....",
+        "....SYYYYYYS....",
+        "....SYYYYYYS....",
+        ".....BBBBBB.....",
+        ".....BB..BB.....",
+        ".....SS..SS.....",
+        ".....ww..ww.....",
+        "................"
+      ]
+    },
+    "farmer": {
+      "size": [
+        16,
+        16
+      ],
+      "hd_size": [
+        32,
+        32
+      ],
+      "hd_is_hand_drawn": false,
+      "outline_on_map": true,
+      "soft_shadow_on_map": true,
+      "chapter1": true,
+      "meaning": "farmer NPC",
+      "palette": {
+        "S": "#f0c8a0",
+        "k": "#2a2230",
+        "m": "#b0574a",
+        "O": "#6a8a4a",
+        "D": "#e8d8a0"
+      },
+      "rows": [
+        "................",
+        ".....SSSSSS.....",
+        "....SSSSSSSS....",
+        "....SSSSSSSS....",
+        "....SkSSSSkS....",
+        "....SSSSSSSS....",
+        ".....SSmmSS.....",
+        "....OOOOOOOO....",
+        "...OODDOOOOOO...",
+        "..SOOODDOOOOOS..",
+        "..SOOOODDOOOOS..",
+        "...OOOOODDOOO...",
+        "...OOOOOOODDO...",
+        "...OOOOOOOOOO...",
+        "....OOO..OOO....",
+        "....kkk..kkk...."
+      ]
+    },
+    "miko": {
+      "size": [
+        16,
+        16
+      ],
+      "hd_size": [
+        32,
+        32
+      ],
+      "hd_is_hand_drawn": false,
+      "outline_on_map": true,
+      "soft_shadow_on_map": true,
+      "chapter1": false,
+      "meaning": "ch2 shrine maiden",
+      "palette": {
+        "h": "#22202a",
+        "S": "#f0c8a0",
+        "k": "#101018",
+        "m": "#b0574a",
+        "W": "#f6f4ee",
+        "w": "#d4d2cc",
+        "R": "#d23a32",
+        "r": "#9a2622",
+        "A": "#e2573e"
+      },
+      "rows": [
+        "................",
+        ".....hhhhhh.....",
+        "....hhhhhhhh....",
+        "...hhSSSSSShh...",
+        "...hSkSSSSkSh...",
+        "...hSSSSSSSSh...",
+        "...hhSSmmSShh...",
+        "...hhhSSSShhh...",
+        "..hWWWWAAWWWWh..",
+        "..SWWWWWAWWWWS..",
+        "..SwWWWWWWWWwS..",
+        "...RRRRRRRRRR...",
+        "...RRRrRRrRRR...",
+        "...RRRrRRrRRR...",
+        "....RRR..RRR....",
+        "....www..www...."
+      ]
+    },
+    "maiko": {
+      "size": [
+        16,
+        16
+      ],
+      "hd_size": [
+        32,
+        32
+      ],
+      "hd_is_hand_drawn": false,
+      "outline_on_map": true,
+      "soft_shadow_on_map": true,
+      "chapter1": false,
+      "meaning": "ch2 maiko",
+      "palette": {
+        "h": "#1a1820",
+        "A": "#f08aa8",
+        "F": "#fbf6f0",
+        "k": "#101018",
+        "r": "#d23a32",
+        "P": "#7a4a9a",
+        "p": "#b07ad0",
+        "W": "#f6f4ee",
+        "G": "#e6b450",
+        "d": "#3a2a20"
+      },
+      "rows": [
+        "................",
+        "....hhhhhhhh....",
+        "...hhAhhhhAhh...",
+        "...hhhhhhhhhh...",
+        "....FFFFFFFF....",
+        "....FkFFFFkF....",
+        "....FFFFFFFF....",
+        ".....FFrrFF.....",
+        "....PPPWWPPP....",
+        "...PPPPWWPPPP...",
+        "..FPPPPPPPPPPF..",
+        "..FPPGGGGGGPPF..",
+        "...PPPPPPPPPP...",
+        "...PPpPPPPpPP...",
+        "....PPPPPPPP....",
+        "....dd....dd...."
+      ]
+    },
+    "nekomata": {
+      "size": [
+        16,
+        16
+      ],
+      "hd_size": [
+        32,
+        32
+      ],
+      "hd_is_hand_drawn": false,
+      "outline_on_map": true,
+      "soft_shadow_on_map": true,
+      "chapter1": false,
+      "meaning": "ch2 yokai",
+      "palette": {
+        "o": "#2e2a3a",
+        "O": "#46405a",
+        "y": "#f0d060",
+        "K": "#101018",
+        "p": "#f0a0b8",
+        "w": "#e8e4f0",
+        "f": "#b07ad0",
+        "F": "#e0b8f8"
+      },
+      "rows": [
+        "..........F..F..",
+        "..........f..f..",
+        "..o.....o.O..O..",
+        "..oo...oo.O..O..",
+        "..ooooooo..OO...",
+        ".ooooooooo.O....",
+        ".oyKoooyKo.O....",
+        ".ooooooooo.O....",
+        "..ooopooo.O.....",
+        "..ooooooo.O.....",
+        ".ooooooooOO.....",
+        ".ooowwwoooo.....",
+        ".oowwwwwooo.....",
+        ".ooowwwoooo.....",
+        ".oo.oo.oo.oo....",
+        "................"
+      ]
+    },
+    "rokurokubi": {
+      "size": [
+        16,
+        16
+      ],
+      "hd_size": [
+        32,
+        32
+      ],
+      "hd_is_hand_drawn": false,
+      "outline_on_map": true,
+      "soft_shadow_on_map": true,
+      "chapter1": false,
+      "meaning": "ch2 yokai",
+      "palette": {
+        "h": "#22202a",
+        "S": "#f2d2b0",
+        "k": "#101018",
+        "m": "#c84a4a",
+        "K": "#6a5ab0",
+        "W": "#f6f4ee",
+        "O": "#e6b450"
+      },
+      "rows": [
+        ".....hhhhhh.....",
+        "....hhhhhhhh....",
+        "....hSSSSSSh....",
+        "....SkSSSSkS....",
+        "....SSSSSSSS....",
+        ".....SSmmSS.....",
+        "......SSSS......",
+        ".......SS.......",
+        "........SS......",
+        "........SS......",
+        ".......SS.......",
+        ".....KKWWKK.....",
+        "....KKKWWKKK....",
+        "...SKKOOOOKKS...",
+        "...KKKKKKKKKK...",
+        "....kk....kk...."
+      ]
+    },
+    "kamaitachi": {
+      "size": [
+        16,
+        16
+      ],
+      "hd_size": [
+        32,
+        32
+      ],
+      "hd_is_hand_drawn": false,
+      "outline_on_map": true,
+      "soft_shadow_on_map": true,
+      "chapter1": false,
+      "meaning": "ch2 yokai",
+      "palette": {
+        "b": "#b07a48",
+        "B": "#8a5a30",
+        "k": "#101018",
+        "w": "#f4e8d4",
+        "M": "#d0d8e2",
+        "m": "#8a96a8",
+        "g": "#c8dcec"
+      },
+      "rows": [
+        "................",
+        "....b......b....",
+        "...bbb....bbb...",
+        "...bbbbbbbbbb...",
+        "..bbkbbbbbbkbb..",
+        "..bbbbbwwbbbbb..",
+        "...bbbbkkbbbb...",
+        "Mm..bbbbbbbb..mM",
+        ".Mm.bwwwwwwb.mM.",
+        "..MMbwwwwwwbMM..",
+        "....bwwwwwwb....",
+        "....bbbbbbbbBB..",
+        ".....bbbbbbBB...",
+        "...gg..gggg.....",
+        ".gggg.gg..gggg..",
+        "................"
+      ]
+    },
+    "oni": {
+      "size": [
+        16,
+        16
+      ],
+      "hd_size": [
+        32,
+        32
+      ],
+      "hd_is_hand_drawn": false,
+      "outline_on_map": true,
+      "soft_shadow_on_map": true,
+      "chapter1": false,
+      "meaning": "ch2 yokai",
+      "palette": {
+        "Y": "#f2ead0",
+        "R": "#d23a32",
+        "r": "#a02a24",
+        "k": "#101018",
+        "w": "#ffffff",
+        "T": "#e6b450",
+        "c": "#4a4d57",
+        "C": "#7a7d86"
+      },
+      "rows": [
+        "...Y........Y...",
+        "...YY......YY..c",
+        "....YRRRRRRY..cC",
+        "...RRRRRRRRRR.cc",
+        "...RkwRRRRwkR.cc",
+        "...RRRRRRRRRR.c.",
+        "...RRwRRRRwRR.c.",
+        "....RRRRRRRR..c.",
+        "..RRRRRRRRRRRRc.",
+        ".RRRRRRRRRRRRRR.",
+        ".RR.RRRRRRRR....",
+        "....TTTTTTTT....",
+        "....TkTTkTTk....",
+        "....RRR..RRR....",
+        "....RRR..RRR....",
+        "....kkk..kkk...."
+      ]
+    },
+    "kyuubi": {
+      "size": [
+        16,
+        16
+      ],
+      "hd_size": [
+        32,
+        32
+      ],
+      "hd_is_hand_drawn": true,
+      "outline_on_map": true,
+      "soft_shadow_on_map": true,
+      "chapter1": false,
+      "meaning": "ch2 boss (map form)",
+      "palette": {
+        "w": "#f8f4ea",
+        "W": "#d8cfbc",
+        "V": "#a89e88",
+        "g": "#f4c43c",
+        "G": "#e8702a",
+        "r": "#d8452f",
+        "k": "#141018",
+        "e": "#ffffff"
+      },
+      "rows": [
+        "................",
+        ".....VVVgVV.....",
+        ".....VggggV.....",
+        "...VVwVggVwVV...",
+        "..VggwrwwwrggV..",
+        "..VVwwwwwwwwVg..",
+        ".VVgwVkwwkwwggV.",
+        ".VVwwwkkkkwwwVg.",
+        ".VVwwwwkkwwwVwg.",
+        ".VVwVwweeewwwww.",
+        ".VwVwwwwwwwWVwV.",
+        "..VwwwwwwwwwwV..",
+        "...VwwwwwwwwV...",
+        "....wwwwwWww....",
+        ".....wwwwWw.....",
+        ".....wVwwVV....."
+      ]
+    },
+    "oogasa": {
+      "size": [
+        16,
+        16
+      ],
+      "hd_size": [
+        32,
+        32
+      ],
+      "hd_is_hand_drawn": false,
+      "outline_on_map": true,
+      "soft_shadow_on_map": true,
+      "chapter1": false,
+      "meaning": "ch2 yokai",
+      "palette": {
+        "R": "#d0453a",
+        "r": "#962c25",
+        "Y": "#e8c27a",
+        "w": "#ffffff",
+        "k": "#101018",
+        "p": "#ee6f8e",
+        "S": "#f2d2b0",
+        "g": "#6a4a2a"
+      },
+      "rows": [
+        "........k.......",
+        ".......RRk......",
+        "......RRrRR.....",
+        ".....RRRrRRR....",
+        ".....RwwwrRRR...",
+        "....RwwkkwrRRR..",
+        "....RwwkkwRrRR..",
+        "...RRRwwwRRRrRR.",
+        "...RRrRRRRRRRrR.",
+        "..RRRRkkkkRRRRR.",
+        "..RRRrkppkRRrRRR",
+        ".YYYYYYppYYYYYYY",
+        "......pp.S......",
+        ".......p.S......",
+        ".........S......",
+        "........ggg....."
+      ]
+    },
+    "oochochin": {
+      "size": [
+        16,
+        16
+      ],
+      "hd_size": [
+        32,
+        32
+      ],
+      "hd_is_hand_drawn": false,
+      "outline_on_map": true,
+      "soft_shadow_on_map": true,
+      "chapter1": false,
+      "meaning": "ch2 yokai",
+      "palette": {
+        "k": "#2a2420",
+        "W": "#f6e8c8",
+        "y": "#c89a50",
+        "e": "#101018",
+        "m": "#a8302a",
+        "p": "#ee6f8e",
+        "L": "#f8d880"
+      },
+      "rows": [
+        "......kkkk......",
+        ".....kkkkkk.....",
+        "....WWWWWWWW....",
+        "...WyyyyyyyyW...",
+        "...WWeeWWeeWW...",
+        "...WWeeWWeeWW...",
+        "...yyyyyyyyyy...",
+        "...WmmmmmmmmW...",
+        "...WmmmmmmmmW...",
+        "...yymppppmyy...",
+        "...WWWWppWWWW...",
+        "...WLWWppWWLW...",
+        "....WWWppWWW....",
+        ".....kkppkk.....",
+        "......kpkk......",
+        ".......p........"
+      ]
+    },
+    "shika": {
+      "size": [
+        16,
+        16
+      ],
+      "hd_size": [
+        32,
+        32
+      ],
+      "hd_is_hand_drawn": false,
+      "outline_on_map": true,
+      "soft_shadow_on_map": true,
+      "chapter1": false,
+      "meaning": "ch3 deer",
+      "palette": {
+        "b": "#a8683a",
+        "B": "#7a4a26",
+        "w": "#f4ead8",
+        "k": "#101018",
+        "a": "#d8c090",
+        "n": "#3a2a20"
+      },
+      "rows": [
+        "................",
+        "..a...a.........",
+        "..aa.aa.........",
+        "...bbbb.........",
+        "..bbkbbb........",
+        ".bbbbbbb........",
+        "kbbbbbb.........",
+        "...bbbb.........",
+        "...bbbbbbbbbbb..",
+        "...bbwbbbwbbbbw.",
+        "...bbbbwbbbbbbw.",
+        "...bwwwwwwwwbbb.",
+        "...bb.bb...bb.b.",
+        "...bb.bb...bb.b.",
+        "...BB.BB...BB.B.",
+        "...nn.nn...nn.n."
+      ]
+    },
+    "hyakume": {
+      "size": [
+        16,
+        16
+      ],
+      "hd_size": [
+        32,
+        32
+      ],
+      "hd_is_hand_drawn": false,
+      "outline_on_map": true,
+      "soft_shadow_on_map": true,
+      "chapter1": false,
+      "meaning": "ch3 yokai",
+      "palette": {
+        "P": "#c87aa8",
+        "p": "#a0588a",
+        "w": "#ffffff",
+        "k": "#101018"
+      },
+      "rows": [
+        "................",
+        ".....PPPPPP.....",
+        "...PPwkPPwkPP...",
+        "..PwkPPPwkPPPP..",
+        ".PPPPPwkPPPwkPP.",
+        ".PwkPPPPPwkPPPP.",
+        ".PPPPwkPPPPPwkP.",
+        ".PPwkPPPwkPPPPP.",
+        ".PPPPPPPPPPwkPP.",
+        ".PwkPPwkPPPPPPP.",
+        "..PPPPPPPwkPPP..",
+        "..pPPwkPPPPPPp..",
+        "...pPPPPPPPPp...",
+        "....pp....pp....",
+        "....pp....pp....",
+        "...kkk....kkk..."
+      ]
+    },
+    "yamabiko": {
+      "size": [
+        16,
+        16
+      ],
+      "hd_size": [
+        32,
+        32
+      ],
+      "hd_is_hand_drawn": false,
+      "outline_on_map": true,
+      "soft_shadow_on_map": true,
+      "chapter1": false,
+      "meaning": "ch3 yokai",
+      "palette": {
+        "f": "#8a6a4a",
+        "F": "#b08a62",
+        "k": "#101018",
+        "w": "#ffffff",
+        "m": "#c84a4a",
+        "t": "#f0e0c0"
+      },
+      "rows": [
+        "................",
+        "...ff......ff...",
+        "..fFff....ffFf..",
+        "..ffffffffffff..",
+        ".ffFFFFFFFFFFff.",
+        ".fFkwFFFFFFwkFf.",
+        ".fFFFFFFFFFFFFf.",
+        ".ffFFFmmmmFFFff.",
+        "..fFFFmmmmFFFf..",
+        "..ffFFFttFFFff..",
+        "...ffffffffff...",
+        "..ff.ffffff.ff..",
+        ".ff..ffffff..ff.",
+        ".....ff..ff.....",
+        ".....ff..ff.....",
+        "....fff..fff...."
+      ]
+    },
+    "nopperabo": {
+      "size": [
+        16,
+        16
+      ],
+      "hd_size": [
+        32,
+        32
+      ],
+      "hd_is_hand_drawn": false,
+      "outline_on_map": true,
+      "soft_shadow_on_map": true,
+      "chapter1": false,
+      "meaning": "ch3 yokai",
+      "palette": {
+        "h": "#22202a",
+        "S": "#f2d8c0",
+        "s": "#e0c0a0",
+        "K": "#3a4a6a",
+        "k": "#2a3450",
+        "W": "#e8e4f0",
+        "O": "#c8a050"
+      },
+      "rows": [
+        "................",
+        ".....hhhhhh.....",
+        "....hhhhhhhh....",
+        "....hSSSSSSh....",
+        "....SSSSSSSS....",
+        "....SSSSSSSS....",
+        "....SSSSSSSs....",
+        ".....SSSSSs.....",
+        "......SSSs......",
+        "....KKWWWKKK....",
+        "...KKKKWWKKKK...",
+        "..SKKKKKKKKKKS..",
+        "..SKKOOOOOOKKS..",
+        "...KKKKKKKKKK...",
+        "...KKkKKKKkKK...",
+        "....kk....kk...."
+      ]
+    },
+    "ryuu": {
+      "size": [
+        16,
+        16
+      ],
+      "hd_size": [
+        32,
+        32
+      ],
+      "hd_is_hand_drawn": false,
+      "outline_on_map": true,
+      "soft_shadow_on_map": true,
+      "chapter1": false,
+      "meaning": "ch3 boss dragon",
+      "palette": {
+        "y": "#e8d070",
+        "G": "#3a9a6a",
+        "g": "#2a6a4a",
+        "Y": "#e8d890",
+        "k": "#101018",
+        "w": "#ffffff",
+        "R": "#d23a32",
+        "m": "#c8e8d0",
+        "P": "#a8d8f8"
+      },
+      "rows": [
+        "..y..y..........",
+        "..yy.yy.........",
+        "..GGGGGG........",
+        ".GGkwGGGG.......",
+        "RRGGGGGGGm......",
+        ".gGGGGGGG.mm....",
+        "..GGYYGG...GGG..",
+        "...GYYG...GGgGG.",
+        "...GYYGGGGGg.GG.",
+        "..GGYYYGGGg..GG.",
+        ".GGgYYYYGG..GGg.",
+        ".GG.gGGGGGGGGg..",
+        "PPP..gGGGGGgg...",
+        "PwP.............",
+        "PPP.............",
+        "................"
+      ]
+    },
+    "kakashi": {
+      "size": [
+        16,
+        16
+      ],
+      "hd_size": [
+        32,
+        32
+      ],
+      "hd_is_hand_drawn": false,
+      "outline_on_map": true,
+      "soft_shadow_on_map": true,
+      "chapter1": true,
+      "meaning": "scarecrow (training battle after each lesson check)",
+      "palette": {
+        "Y": "#c8a040",
+        "y": "#e8c860",
+        "w": "#efe6d2",
+        "k": "#2a2230",
+        "r": "#c0392b",
+        "b": "#8a5a2a",
+        "B": "#5a3a1a",
+        "g": "#5a8a4a"
+      },
+      "rows": [
+        "................",
+        "......YYYY......",
+        "....YYyyyyYY....",
+        "..YYyyyyyyyyYY..",
+        ".....wwwwww.....",
+        ".....wkwwkw.....",
+        ".....wwrrww.....",
+        "......wwww......",
+        "y.bbbggggggbbb.y",
+        "yybbgggrrgggbbyy",
+        "y...ggggggggg..y",
+        ".....gggggg.....",
+        "......gbbg......",
+        ".......bb.......",
+        ".......bb.......",
+        "......BBBB......"
+      ]
+    },
+    "inu": {
+      "size": [
+        16,
+        16
+      ],
+      "hd_size": [
+        32,
+        32
+      ],
+      "hd_is_hand_drawn": false,
+      "outline_on_map": true,
+      "soft_shadow_on_map": false,
+      "chapter1": true,
+      "meaning": "dog (follows the player when near)",
+      "palette": {
+        "o": "#d9893a",
+        "w": "#fff1dc",
+        "K": "#1a1820",
+        "P": "#f08a8a",
+        "r": "#c0392b",
+        "s": "rgba(0,0,0,0.2)"
+      },
+      "rows": [
+        "................",
+        "................",
+        "....o......o....",
+        "....oo....oo....",
+        "....oooooooo....",
+        "...oooooooooo...",
+        "...ooKooooKoo...",
+        "...owwwwwwwwo...",
+        "....wwwKKwww....",
+        ".....wwPPww.....",
+        "....rrrrrrrr....",
+        "....oowwwwoo..o.",
+        "...ooowwwwooo.oo",
+        "...ooowwwwooo...",
+        "...ww.oooo.ww...",
+        "..ssssssssssss.."
+      ]
+    },
+    "inu2": {
+      "size": [
+        16,
+        16
+      ],
+      "hd_size": [
+        32,
+        32
+      ],
+      "hd_is_hand_drawn": false,
+      "outline_on_map": true,
+      "soft_shadow_on_map": false,
+      "chapter1": true,
+      "meaning": "white dog",
+      "palette": {
+        "o": "#e9e1d2",
+        "w": "#ffffff",
+        "K": "#1a1820",
+        "P": "#f08a8a",
+        "r": "#3b6fb0",
+        "s": "rgba(0,0,0,0.2)"
+      },
+      "rows": [
+        "................",
+        "................",
+        "....o......o....",
+        "....oo....oo....",
+        "....oooooooo....",
+        "...oooooooooo...",
+        "...ooKooooKoo...",
+        "...owwwwwwwwo...",
+        "....wwwKKwww....",
+        ".....wwPPww.....",
+        "....rrrrrrrr....",
+        "....oowwwwoo..o.",
+        "...ooowwwwooo.oo",
+        "...ooowwwwooo...",
+        "...ww.oooo.ww...",
+        "..ssssssssssss.."
+      ]
+    },
+    "hato": {
+      "size": [
+        16,
+        16
+      ],
+      "hd_size": [
+        32,
+        32
+      ],
+      "hd_is_hand_drawn": false,
+      "outline_on_map": true,
+      "soft_shadow_on_map": false,
+      "chapter1": true,
+      "meaning": "pigeon (Tokyo birds)",
+      "palette": {
+        "g": "#7a7f8f",
+        "e": "#f08a2a",
+        "b": "#2a2a30",
+        "n": "#4a8a7a",
+        "w": "#b8bcc8",
+        "W": "#8a8f9f",
+        "d": "#4a4e5a",
+        "y": "#e07a8a",
+        "s": "rgba(0,0,0,0.18)"
+      },
+      "rows": [
+        "................",
+        "................",
+        "................",
+        "................",
+        "................",
+        "................",
+        "..........gg....",
+        ".........ggeb...",
+        ".........gnn....",
+        ".....wwwwnnn....",
+        "...wwWWWWwnn....",
+        "..wwWWWWWWww....",
+        ".ddwWWWWWww.....",
+        "....wwwww.......",
+        ".....y..y.......",
+        "....ssssss......"
+      ]
+    },
+    "hato_f": {
+      "size": [
+        16,
+        16
+      ],
+      "hd_size": [
+        32,
+        32
+      ],
+      "hd_is_hand_drawn": false,
+      "outline_on_map": true,
+      "soft_shadow_on_map": false,
+      "chapter1": true,
+      "meaning": "pigeon flying frame",
+      "palette": {
+        "g": "#7a7f8f",
+        "e": "#f08a2a",
+        "b": "#2a2a30",
+        "n": "#4a8a7a",
+        "w": "#b8bcc8",
+        "W": "#8a8f9f",
+        "d": "#4a4e5a",
+        "y": "#e07a8a",
+        "s": "rgba(0,0,0,0.18)"
+      },
+      "rows": [
+        "................",
+        "................",
+        "...W......W.....",
+        "...WW....WW.....",
+        "....WW..WW.gg...",
+        ".....WWWW.ggeb..",
+        "......wwwwgnn...",
+        ".....wwwwwnnn...",
+        "....ddwwwwwn....",
+        "......wwww......",
+        "................",
+        "................",
+        "................",
+        "................",
+        "................",
+        "................"
+      ]
+    },
+    "f_koi": {
+      "size": [
+        16,
+        16
+      ],
+      "hd_size": [
+        32,
+        32
+      ],
+      "hd_is_hand_drawn": false,
+      "outline_on_map": true,
+      "soft_shadow_on_map": true,
+      "chapter1": false,
+      "meaning": "fishing minigame catch: koi",
+      "palette": {
+        "B": "#f08a2a",
+        "L": "#fff4e8",
+        "t": "#e2573e",
+        "K": "#101018",
+        "e": "#fff4e8"
+      },
+      "rows": [
+        "................",
+        "................",
+        "................",
+        "................",
+        "........BB......",
+        ".......BBBB.....",
+        "..t..BBBBBBBB...",
+        ".ttBBBBBBBBBBB..",
+        ".tttBBBBBBBBKBBe",
+        ".ttBLLLLLLLLLLe.",
+        "..t..LLLLLLLL...",
+        ".......LLLL.....",
+        "................",
+        "................",
+        "................",
+        "................"
+      ]
+    },
+    "f_funa": {
+      "size": [
+        16,
+        16
+      ],
+      "hd_size": [
+        32,
+        32
+      ],
+      "hd_is_hand_drawn": false,
+      "outline_on_map": true,
+      "soft_shadow_on_map": true,
+      "chapter1": false,
+      "meaning": "fishing minigame catch: funa",
+      "palette": {
+        "B": "#6a7a5a",
+        "L": "#c8c8a0",
+        "t": "#6a7a5a",
+        "K": "#101018",
+        "e": "#c8c8a0"
+      },
+      "rows": [
+        "................",
+        "................",
+        "................",
+        "................",
+        "........BB......",
+        ".......BBBB.....",
+        "..t..BBBBBBBB...",
+        ".ttBBBBBBBBBBB..",
+        ".tttBBBBBBBBKBBe",
+        ".ttBLLLLLLLLLLe.",
+        "..t..LLLLLLLL...",
+        ".......LLLL.....",
+        "................",
+        "................",
+        "................",
+        "................"
+      ]
+    },
+    "f_masu": {
+      "size": [
+        16,
+        16
+      ],
+      "hd_size": [
+        32,
+        32
+      ],
+      "hd_is_hand_drawn": false,
+      "outline_on_map": true,
+      "soft_shadow_on_map": true,
+      "chapter1": false,
+      "meaning": "fishing minigame catch: masu",
+      "palette": {
+        "B": "#5a7a6a",
+        "L": "#f0b0a0",
+        "t": "#4a6a5a",
+        "K": "#101018",
+        "e": "#f0b0a0"
+      },
+      "rows": [
+        "................",
+        "................",
+        "................",
+        "................",
+        "........BB......",
+        ".......BBBB.....",
+        "..t..BBBBBBBB...",
+        ".ttBBBBBBBBBBB..",
+        ".tttBBBBBBBBKBBe",
+        ".ttBLLLLLLLLLLe.",
+        "..t..LLLLLLLL...",
+        ".......LLLL.....",
+        "................",
+        "................",
+        "................",
+        "................"
+      ]
+    },
+    "f_ayu": {
+      "size": [
+        16,
+        16
+      ],
+      "hd_size": [
+        32,
+        32
+      ],
+      "hd_is_hand_drawn": false,
+      "outline_on_map": true,
+      "soft_shadow_on_map": true,
+      "chapter1": false,
+      "meaning": "fishing minigame catch: ayu",
+      "palette": {
+        "B": "#8a9a5a",
+        "L": "#f0e0a0",
+        "t": "#e6b450",
+        "K": "#101018",
+        "e": "#f0e0a0"
+      },
+      "rows": [
+        "................",
+        "................",
+        "................",
+        "................",
+        "........BB......",
+        ".......BBBB.....",
+        "..t..BBBBBBBB...",
+        ".ttBBBBBBBBBBB..",
+        ".tttBBBBBBBBKBBe",
+        ".ttBLLLLLLLLLLe.",
+        "..t..LLLLLLLL...",
+        ".......LLLL.....",
+        "................",
+        "................",
+        "................",
+        "................"
+      ]
+    },
+    "f_tai": {
+      "size": [
+        16,
+        16
+      ],
+      "hd_size": [
+        32,
+        32
+      ],
+      "hd_is_hand_drawn": false,
+      "outline_on_map": true,
+      "soft_shadow_on_map": true,
+      "chapter1": false,
+      "meaning": "fishing minigame catch: tai",
+      "palette": {
+        "B": "#e25a6a",
+        "L": "#f8c8c8",
+        "t": "#c0392b",
+        "K": "#101018",
+        "e": "#f8c8c8"
+      },
+      "rows": [
+        "................",
+        "................",
+        "................",
+        "................",
+        "........BB......",
+        ".......BBBB.....",
+        "..t..BBBBBBBB...",
+        ".ttBBBBBBBBBBB..",
+        ".tttBBBBBBBBKBBe",
+        ".ttBLLLLLLLLLLe.",
+        "..t..LLLLLLLL...",
+        ".......LLLL.....",
+        "................",
+        "................",
+        "................",
+        "................"
+      ]
+    },
+    "f_sake": {
+      "size": [
+        16,
+        16
+      ],
+      "hd_size": [
+        32,
+        32
+      ],
+      "hd_is_hand_drawn": false,
+      "outline_on_map": true,
+      "soft_shadow_on_map": true,
+      "chapter1": false,
+      "meaning": "fishing minigame catch: sake",
+      "palette": {
+        "B": "#8a9ab0",
+        "L": "#f0a080",
+        "t": "#6a7a90",
+        "K": "#101018",
+        "e": "#f0a080"
+      },
+      "rows": [
+        "................",
+        "................",
+        "................",
+        "................",
+        "........BB......",
+        ".......BBBB.....",
+        "..t..BBBBBBBB...",
+        ".ttBBBBBBBBBBB..",
+        ".tttBBBBBBBBKBBe",
+        ".ttBLLLLLLLLLLe.",
+        "..t..LLLLLLLL...",
+        ".......LLLL.....",
+        "................",
+        "................",
+        "................",
+        "................"
+      ]
+    },
+    "f_iwashi": {
+      "size": [
+        16,
+        16
+      ],
+      "hd_size": [
+        32,
+        32
+      ],
+      "hd_is_hand_drawn": false,
+      "outline_on_map": true,
+      "soft_shadow_on_map": true,
+      "chapter1": false,
+      "meaning": "fishing minigame catch: iwashi",
+      "palette": {
+        "B": "#4a6aa0",
+        "L": "#dce4f0",
+        "t": "#3a5a90",
+        "K": "#101018",
+        "e": "#dce4f0"
+      },
+      "rows": [
+        "................",
+        "................",
+        "................",
+        "................",
+        "........BB......",
+        ".......BBBB.....",
+        "..t..BBBBBBBB...",
+        ".ttBBBBBBBBBBB..",
+        ".tttBBBBBBBBKBBe",
+        ".ttBLLLLLLLLLLe.",
+        "..t..LLLLLLLL...",
+        ".......LLLL.....",
+        "................",
+        "................",
+        "................",
+        "................"
+      ]
+    },
+    "f_sanma": {
+      "size": [
+        16,
+        16
+      ],
+      "hd_size": [
+        32,
+        32
+      ],
+      "hd_is_hand_drawn": false,
+      "outline_on_map": true,
+      "soft_shadow_on_map": true,
+      "chapter1": false,
+      "meaning": "fishing minigame catch: sanma",
+      "palette": {
+        "B": "#3a4a7a",
+        "L": "#e8eef8",
+        "t": "#e6b450",
+        "K": "#101018",
+        "e": "#e8eef8"
+      },
+      "rows": [
+        "................",
+        "................",
+        "................",
+        "................",
+        "........BB......",
+        ".......BBBB.....",
+        "..t..BBBBBBBB...",
+        ".ttBBBBBBBBBBB..",
+        ".tttBBBBBBBBKBBe",
+        ".ttBLLLLLLLLLLe.",
+        "..t..LLLLLLLL...",
+        ".......LLLL.....",
+        "................",
+        "................",
+        "................",
+        "................"
+      ]
+    },
+    "f_kani": {
+      "size": [
+        16,
+        16
+      ],
+      "hd_size": [
+        32,
+        32
+      ],
+      "hd_is_hand_drawn": false,
+      "outline_on_map": true,
+      "soft_shadow_on_map": true,
+      "chapter1": false,
+      "meaning": "fishing minigame catch: kani",
+      "palette": {
+        "R": "#e2573e",
+        "r": "#b03a2a",
+        "k": "#101018",
+        "w": "#fff"
+      },
+      "rows": [
+        "................",
+        "................",
+        "................",
+        "..RR........RR..",
+        ".R..R......R..R.",
+        ".RR.R..kk..R.RR.",
+        "..RR..wkkw..RR..",
+        "....RRRRRRRR....",
+        "...RRRRRRRRRR...",
+        "..RRRrRRRRrRRR..",
+        "..RRRRRRRRRRRR..",
+        "...RRRRRRRRRR...",
+        "..R.R.R..R.R.R..",
+        ".R..R..R..R..R..",
+        "................",
+        "................"
+      ]
+    },
+    "f_tako": {
+      "size": [
+        16,
+        16
+      ],
+      "hd_size": [
+        32,
+        32
+      ],
+      "hd_is_hand_drawn": false,
+      "outline_on_map": true,
+      "soft_shadow_on_map": true,
+      "chapter1": false,
+      "meaning": "fishing minigame catch: tako",
+      "palette": {
+        "P": "#d0506a",
+        "p": "#a83a52",
+        "k": "#101018",
+        "w": "#fff"
+      },
+      "rows": [
+        "................",
+        ".....PPPPPP.....",
+        "....PPPPPPPP....",
+        "...PPPPPPPPPP...",
+        "...PPwkPPwkPP...",
+        "...PPPPPPPPPP...",
+        "....PPPPPPPP....",
+        "...PPPPPPPPPP...",
+        "..PP.PP.PP.PP...",
+        "..P..P..P..P.P..",
+        ".PP.PP.PP.PP.PP.",
+        ".P..P..P..P..P..",
+        "..P..P..P..P..P.",
+        "................",
+        "................",
+        "................"
+      ]
+    },
+    "f_ika": {
+      "size": [
+        16,
+        16
+      ],
+      "hd_size": [
+        32,
+        32
+      ],
+      "hd_is_hand_drawn": false,
+      "outline_on_map": true,
+      "soft_shadow_on_map": true,
+      "chapter1": false,
+      "meaning": "fishing minigame catch: ika",
+      "palette": {
+        "W": "#f0ece4",
+        "w": "#d8d0c4",
+        "k": "#101018",
+        "o": "#e8a050"
+      },
+      "rows": [
+        "................",
+        ".......WW.......",
+        "......WWWW......",
+        ".....WWWWWW.....",
+        ".....WWwwWW.....",
+        ".....WWWWWW.....",
+        ".....WWWWWW.....",
+        ".....WkWWkW.....",
+        ".....WWWWWW.....",
+        "....W.W..W.W....",
+        "....W.W..W.W....",
+        "...W..W..W..W...",
+        "...W.W....W.W...",
+        "..W..W....W..W..",
+        "................",
+        "................"
+      ]
+    },
+    "sign": {
+      "size": [
+        16,
+        16
+      ],
+      "hd_size": [
+        32,
+        32
+      ],
+      "hd_is_hand_drawn": false,
+      "outline_on_map": true,
+      "soft_shadow_on_map": false,
+      "chapter1": true,
+      "meaning": "wooden signpost entity (read with A)",
+      "palette": {
+        "w": "#8a5a2a",
+        "l": "#d8b47a",
+        "k": "#3a2a20",
+        "s": "rgba(0,0,0,0.22)"
+      },
+      "rows": [
+        "................",
+        "................",
+        "..wwwwwwwwwwww..",
+        ".wllllllllllllw.",
+        ".wlkkllkllkkllw.",
+        ".wllllllllllllw.",
+        ".wlkllkkllkllkw.",
+        ".wllllllllllllw.",
+        "..wwwwwwwwwwww..",
+        ".......ww.......",
+        ".......ww.......",
+        ".......ww.......",
+        ".......ww.......",
+        "......wwww......",
+        ".....ssssss.....",
+        "................"
+      ]
+    },
+    "chest": {
+      "size": [
+        16,
+        16
+      ],
+      "hd_size": [
+        32,
+        32
+      ],
+      "hd_is_hand_drawn": false,
+      "outline_on_map": true,
+      "soft_shadow_on_map": false,
+      "chapter1": true,
+      "meaning": "treasure chest (closed)",
+      "palette": {
+        "d": "#6b3a1a",
+        "b": "#b0642a",
+        "g": "#e6b450",
+        "y": "#fff2b0",
+        "s": "rgba(0,0,0,0.22)"
+      },
+      "rows": [
+        "................",
+        "................",
+        "................",
+        "................",
+        "...dddddddddd...",
+        "..dbbbbbbbbbbd..",
+        "..dbbbbbbbbbbd..",
+        "..dddddggddddd..",
+        "..dbbbbgybbbbd..",
+        "..dbbbbbbbbbbd..",
+        "..dbbbbbbbbbbd..",
+        "..dbbbbbbbbbbd..",
+        "..dddddddddddd..",
+        "...ssssssssss...",
+        "................",
+        "................"
+      ]
+    },
+    "chest_open": {
+      "size": [
+        16,
+        16
+      ],
+      "hd_size": [
+        32,
+        32
+      ],
+      "hd_is_hand_drawn": false,
+      "outline_on_map": true,
+      "soft_shadow_on_map": false,
+      "chapter1": true,
+      "meaning": "treasure chest (opened)",
+      "palette": {
+        "d": "#6b3a1a",
+        "b": "#b0642a",
+        "k": "#2a1a10",
+        "s": "rgba(0,0,0,0.22)"
+      },
+      "rows": [
+        "................",
+        "................",
+        "................",
+        "................",
+        "...dddddddddd...",
+        "..dkkkkkkkkkkd..",
+        "..dddddddddddd..",
+        "..dbbbbbbbbbbd..",
+        "..dbbbbbbbbbbd..",
+        "..dbbbbbbbbbbd..",
+        "..dbbbbbbbbbbd..",
+        "..dbbbbbbbbbbd..",
+        "..dddddddddddd..",
+        "...ssssssssss...",
+        "................",
+        "................"
+      ]
+    },
+    "bubble": {
+      "size": [
+        10,
+        9
+      ],
+      "hd_size": [
+        20,
+        18
+      ],
+      "hd_is_hand_drawn": false,
+      "outline_on_map": false,
+      "soft_shadow_on_map": false,
+      "chapter1": true,
+      "meaning": "red \"!\" alert bubble drawn over an NPC/foe whose step is now (10x9, no outline)",
+      "palette": {
+        "w": "#ffffff",
+        "k": "#e2573e",
+        "o": "#1a1820"
+      },
+      "rows": [
+        ".oooooooo.",
+        "owwwkkwwwo",
+        "owwwkkwwwo",
+        "owwwkkwwwo",
+        "owwwwwwwwo",
+        "owwwkkwwwo",
+        ".oooooooo.",
+        "...oo.....",
+        "...o......"
+      ]
+    },
+    "p_down_0": {
+      "size": [
+        16,
+        16
+      ],
+      "hd_size": [
+        32,
+        32
+      ],
+      "hd_is_hand_drawn": false,
+      "outline_on_map": true,
+      "soft_shadow_on_map": true,
+      "chapter1": true,
+      "meaning": "hero walking, facing down, frame 0 (0 = standing; 1/2 alternate legs)",
+      "palette": {
+        "h": "#3a2a20",
+        "S": "#f0c8a0",
+        "k": "#101018",
+        "b": "#6b4a2b",
+        "B": "#7a5232",
+        "w": "#f4f1ea",
+        "r": "#d23c2a",
+        "y": "#e8c860",
+        "o": "#c0392b",
+        "g": "#e6b450",
+        "J": "#2f8a8a",
+        "R": "#e2573e",
+        "P": "#2a2230"
+      },
+      "rows": [
+        "................",
+        ".....hhhhhh.....",
+        "....hhhhhhhh....",
+        "....hSSSSSSh....",
+        "....SkSSSSkS....",
+        "....SSSSSSSS....",
+        ".....SSSSSS.....",
+        "....RRRRRRRR....",
+        "...JJJJRRJJJJ...",
+        "..SJJJJJJJJJJS..",
+        "..SJJJJJJJJJJS..",
+        "....JJJJJJJJ....",
+        "....PPPPPPPP....",
+        "....PPP..PPP....",
+        "....PPP..PPP....",
+        "....bbb..bbb...."
+      ]
+    },
+    "p_up_0": {
+      "size": [
+        16,
+        16
+      ],
+      "hd_size": [
+        32,
+        32
+      ],
+      "hd_is_hand_drawn": false,
+      "outline_on_map": true,
+      "soft_shadow_on_map": true,
+      "chapter1": true,
+      "meaning": "hero walking, facing up, frame 0 (0 = standing; 1/2 alternate legs)",
+      "palette": {
+        "h": "#3a2a20",
+        "S": "#f0c8a0",
+        "k": "#101018",
+        "b": "#6b4a2b",
+        "B": "#7a5232",
+        "w": "#f4f1ea",
+        "r": "#d23c2a",
+        "y": "#e8c860",
+        "o": "#c0392b",
+        "g": "#e6b450",
+        "J": "#2f8a8a",
+        "R": "#e2573e",
+        "P": "#2a2230"
+      },
+      "rows": [
+        "................",
+        ".....hhhhhh.....",
+        "....hhhhhhhh....",
+        "....hhhhhhhh....",
+        "....hhhhhhhh....",
+        "....hhhhhhhh....",
+        ".....hhhhhh.....",
+        "....RRRRRRRR....",
+        "...JJJJBBJJJJ...",
+        "..SJJJBBBBJJJS..",
+        "..SJJJBBBBJJJS..",
+        "....JJBBBBJJ....",
+        "....PPPPPPPP....",
+        "....PPP..PPP....",
+        "....PPP..PPP....",
+        "....bbb..bbb...."
+      ]
+    },
+    "p_left_0": {
+      "size": [
+        16,
+        16
+      ],
+      "hd_size": [
+        32,
+        32
+      ],
+      "hd_is_hand_drawn": false,
+      "outline_on_map": true,
+      "soft_shadow_on_map": true,
+      "chapter1": true,
+      "meaning": "hero walking, facing left, frame 0 (0 = standing; 1/2 alternate legs)",
+      "palette": {
+        "h": "#3a2a20",
+        "S": "#f0c8a0",
+        "k": "#101018",
+        "b": "#6b4a2b",
+        "B": "#7a5232",
+        "w": "#f4f1ea",
+        "r": "#d23c2a",
+        "y": "#e8c860",
+        "o": "#c0392b",
+        "g": "#e6b450",
+        "J": "#2f8a8a",
+        "R": "#e2573e",
+        "P": "#2a2230"
+      },
+      "rows": [
+        "................",
+        ".....hhhhhh.....",
+        "....hhhhhhhh....",
+        "....SShhhhhh....",
+        "...SkSShhhhh....",
+        "....SSSShhhh....",
+        ".....SSSShh.....",
+        ".....RRRRRR.....",
+        ".....JJJJJBB....",
+        "....SJJJJJBBB...",
+        "....SJJJJJBBB...",
+        ".....JJJJJBB....",
+        ".....PPPPPP.....",
+        ".....PP..PP.....",
+        ".....PP..PP.....",
+        "....bbb.bbb....."
+      ]
+    },
+    "p_right_0": {
+      "size": [
+        16,
+        16
+      ],
+      "hd_size": [
+        32,
+        32
+      ],
+      "hd_is_hand_drawn": false,
+      "outline_on_map": true,
+      "soft_shadow_on_map": true,
+      "chapter1": true,
+      "meaning": "hero walking, facing right, frame 0 (0 = standing; 1/2 alternate legs)",
+      "palette": {
+        "h": "#3a2a20",
+        "S": "#f0c8a0",
+        "k": "#101018",
+        "b": "#6b4a2b",
+        "B": "#7a5232",
+        "w": "#f4f1ea",
+        "r": "#d23c2a",
+        "y": "#e8c860",
+        "o": "#c0392b",
+        "g": "#e6b450",
+        "J": "#2f8a8a",
+        "R": "#e2573e",
+        "P": "#2a2230"
+      },
+      "rows": [
+        "................",
+        ".....hhhhhh.....",
+        "....hhhhhhhh....",
+        "....hhhhhhSS....",
+        "....hhhhhSSkS...",
+        "....hhhhSSSS....",
+        ".....hhSSSS.....",
+        ".....RRRRRR.....",
+        "....BBJJJJJ.....",
+        "...BBBJJJJJS....",
+        "...BBBJJJJJS....",
+        "....BBJJJJJ.....",
+        ".....PPPPPP.....",
+        ".....PP..PP.....",
+        ".....PP..PP.....",
+        ".....bbb.bbb...."
+      ]
+    },
+    "p_down_1": {
+      "size": [
+        16,
+        16
+      ],
+      "hd_size": [
+        32,
+        32
+      ],
+      "hd_is_hand_drawn": false,
+      "outline_on_map": true,
+      "soft_shadow_on_map": true,
+      "chapter1": true,
+      "meaning": "hero walking, facing down, frame 1 (0 = standing; 1/2 alternate legs)",
+      "palette": {
+        "h": "#3a2a20",
+        "S": "#f0c8a0",
+        "k": "#101018",
+        "b": "#6b4a2b",
+        "B": "#7a5232",
+        "w": "#f4f1ea",
+        "r": "#d23c2a",
+        "y": "#e8c860",
+        "o": "#c0392b",
+        "g": "#e6b450",
+        "J": "#2f8a8a",
+        "R": "#e2573e",
+        "P": "#2a2230"
+      },
+      "rows": [
+        "................",
+        ".....hhhhhh.....",
+        "....hhhhhhhh....",
+        "....hSSSSSSh....",
+        "....SkSSSSkS....",
+        "....SSSSSSSS....",
+        ".....SSSSSS.....",
+        "....RRRRRRRR....",
+        "...JJJJRRJJJJ...",
+        "..SJJJJJJJJJJS..",
+        "..SJJJJJJJJJJS..",
+        "....JJJJJJJJ....",
+        "....PPPPPPPP....",
+        "....PPP..PPP....",
+        "....bbb..PPP....",
+        ".........bbb...."
+      ]
+    },
+    "p_up_1": {
+      "size": [
+        16,
+        16
+      ],
+      "hd_size": [
+        32,
+        32
+      ],
+      "hd_is_hand_drawn": false,
+      "outline_on_map": true,
+      "soft_shadow_on_map": true,
+      "chapter1": true,
+      "meaning": "hero walking, facing up, frame 1 (0 = standing; 1/2 alternate legs)",
+      "palette": {
+        "h": "#3a2a20",
+        "S": "#f0c8a0",
+        "k": "#101018",
+        "b": "#6b4a2b",
+        "B": "#7a5232",
+        "w": "#f4f1ea",
+        "r": "#d23c2a",
+        "y": "#e8c860",
+        "o": "#c0392b",
+        "g": "#e6b450",
+        "J": "#2f8a8a",
+        "R": "#e2573e",
+        "P": "#2a2230"
+      },
+      "rows": [
+        "................",
+        ".....hhhhhh.....",
+        "....hhhhhhhh....",
+        "....hhhhhhhh....",
+        "....hhhhhhhh....",
+        "....hhhhhhhh....",
+        ".....hhhhhh.....",
+        "....RRRRRRRR....",
+        "...JJJJBBJJJJ...",
+        "..SJJJBBBBJJJS..",
+        "..SJJJBBBBJJJS..",
+        "....JJBBBBJJ....",
+        "....PPPPPPPP....",
+        "....PPP..PPP....",
+        "....bbb..PPP....",
+        ".........bbb...."
+      ]
+    },
+    "p_left_1": {
+      "size": [
+        16,
+        16
+      ],
+      "hd_size": [
+        32,
+        32
+      ],
+      "hd_is_hand_drawn": false,
+      "outline_on_map": true,
+      "soft_shadow_on_map": true,
+      "chapter1": true,
+      "meaning": "hero walking, facing left, frame 1 (0 = standing; 1/2 alternate legs)",
+      "palette": {
+        "h": "#3a2a20",
+        "S": "#f0c8a0",
+        "k": "#101018",
+        "b": "#6b4a2b",
+        "B": "#7a5232",
+        "w": "#f4f1ea",
+        "r": "#d23c2a",
+        "y": "#e8c860",
+        "o": "#c0392b",
+        "g": "#e6b450",
+        "J": "#2f8a8a",
+        "R": "#e2573e",
+        "P": "#2a2230"
+      },
+      "rows": [
+        "................",
+        ".....hhhhhh.....",
+        "....hhhhhhhh....",
+        "....SShhhhhh....",
+        "...SkSShhhhh....",
+        "....SSSShhhh....",
+        ".....SSSShh.....",
+        ".....RRRRRR.....",
+        ".....JJJJJBB....",
+        "....SJJJJJBBB...",
+        "....SJJJJJBBB...",
+        ".....JJJJJBB....",
+        ".....PPPPPP.....",
+        "....PP....PP....",
+        "...PP......PP...",
+        "...bb......bb..."
+      ]
+    },
+    "p_right_1": {
+      "size": [
+        16,
+        16
+      ],
+      "hd_size": [
+        32,
+        32
+      ],
+      "hd_is_hand_drawn": false,
+      "outline_on_map": true,
+      "soft_shadow_on_map": true,
+      "chapter1": true,
+      "meaning": "hero walking, facing right, frame 1 (0 = standing; 1/2 alternate legs)",
+      "palette": {
+        "h": "#3a2a20",
+        "S": "#f0c8a0",
+        "k": "#101018",
+        "b": "#6b4a2b",
+        "B": "#7a5232",
+        "w": "#f4f1ea",
+        "r": "#d23c2a",
+        "y": "#e8c860",
+        "o": "#c0392b",
+        "g": "#e6b450",
+        "J": "#2f8a8a",
+        "R": "#e2573e",
+        "P": "#2a2230"
+      },
+      "rows": [
+        "................",
+        ".....hhhhhh.....",
+        "....hhhhhhhh....",
+        "....hhhhhhSS....",
+        "....hhhhhSSkS...",
+        "....hhhhSSSS....",
+        ".....hhSSSS.....",
+        ".....RRRRRR.....",
+        "....BBJJJJJ.....",
+        "...BBBJJJJJS....",
+        "...BBBJJJJJS....",
+        "....BBJJJJJ.....",
+        ".....PPPPPP.....",
+        "....PP....PP....",
+        "...PP......PP...",
+        "...bb......bb..."
+      ]
+    },
+    "p_down_2": {
+      "size": [
+        16,
+        16
+      ],
+      "hd_size": [
+        32,
+        32
+      ],
+      "hd_is_hand_drawn": false,
+      "outline_on_map": true,
+      "soft_shadow_on_map": true,
+      "chapter1": true,
+      "meaning": "hero walking, facing down, frame 2 (0 = standing; 1/2 alternate legs)",
+      "palette": {
+        "h": "#3a2a20",
+        "S": "#f0c8a0",
+        "k": "#101018",
+        "b": "#6b4a2b",
+        "B": "#7a5232",
+        "w": "#f4f1ea",
+        "r": "#d23c2a",
+        "y": "#e8c860",
+        "o": "#c0392b",
+        "g": "#e6b450",
+        "J": "#2f8a8a",
+        "R": "#e2573e",
+        "P": "#2a2230"
+      },
+      "rows": [
+        "................",
+        ".....hhhhhh.....",
+        "....hhhhhhhh....",
+        "....hSSSSSSh....",
+        "....SkSSSSkS....",
+        "....SSSSSSSS....",
+        ".....SSSSSS.....",
+        "....RRRRRRRR....",
+        "...JJJJRRJJJJ...",
+        "..SJJJJJJJJJJS..",
+        "..SJJJJJJJJJJS..",
+        "....JJJJJJJJ....",
+        "....PPPPPPPP....",
+        "....PPP..PPP....",
+        "....PPP..bbb....",
+        "....bbb........."
+      ]
+    },
+    "p_up_2": {
+      "size": [
+        16,
+        16
+      ],
+      "hd_size": [
+        32,
+        32
+      ],
+      "hd_is_hand_drawn": false,
+      "outline_on_map": true,
+      "soft_shadow_on_map": true,
+      "chapter1": true,
+      "meaning": "hero walking, facing up, frame 2 (0 = standing; 1/2 alternate legs)",
+      "palette": {
+        "h": "#3a2a20",
+        "S": "#f0c8a0",
+        "k": "#101018",
+        "b": "#6b4a2b",
+        "B": "#7a5232",
+        "w": "#f4f1ea",
+        "r": "#d23c2a",
+        "y": "#e8c860",
+        "o": "#c0392b",
+        "g": "#e6b450",
+        "J": "#2f8a8a",
+        "R": "#e2573e",
+        "P": "#2a2230"
+      },
+      "rows": [
+        "................",
+        ".....hhhhhh.....",
+        "....hhhhhhhh....",
+        "....hhhhhhhh....",
+        "....hhhhhhhh....",
+        "....hhhhhhhh....",
+        ".....hhhhhh.....",
+        "....RRRRRRRR....",
+        "...JJJJBBJJJJ...",
+        "..SJJJBBBBJJJS..",
+        "..SJJJBBBBJJJS..",
+        "....JJBBBBJJ....",
+        "....PPPPPPPP....",
+        "....PPP..PPP....",
+        "....PPP..bbb....",
+        "....bbb........."
+      ]
+    },
+    "p_left_2": {
+      "size": [
+        16,
+        16
+      ],
+      "hd_size": [
+        32,
+        32
+      ],
+      "hd_is_hand_drawn": false,
+      "outline_on_map": true,
+      "soft_shadow_on_map": true,
+      "chapter1": true,
+      "meaning": "hero walking, facing left, frame 2 (0 = standing; 1/2 alternate legs)",
+      "palette": {
+        "h": "#3a2a20",
+        "S": "#f0c8a0",
+        "k": "#101018",
+        "b": "#6b4a2b",
+        "B": "#7a5232",
+        "w": "#f4f1ea",
+        "r": "#d23c2a",
+        "y": "#e8c860",
+        "o": "#c0392b",
+        "g": "#e6b450",
+        "J": "#2f8a8a",
+        "R": "#e2573e",
+        "P": "#2a2230"
+      },
+      "rows": [
+        "................",
+        ".....hhhhhh.....",
+        "....hhhhhhhh....",
+        "....SShhhhhh....",
+        "...SkSShhhhh....",
+        "....SSSShhhh....",
+        ".....SSSShh.....",
+        ".....RRRRRR.....",
+        ".....JJJJJBB....",
+        "....SJJJJJBBB...",
+        "....SJJJJJBBB...",
+        ".....JJJJJBB....",
+        ".....PPPPPP.....",
+        ".....PP..PP.....",
+        ".....PP..PP.....",
+        "....bbb.bbb....."
+      ]
+    },
+    "p_right_2": {
+      "size": [
+        16,
+        16
+      ],
+      "hd_size": [
+        32,
+        32
+      ],
+      "hd_is_hand_drawn": false,
+      "outline_on_map": true,
+      "soft_shadow_on_map": true,
+      "chapter1": true,
+      "meaning": "hero walking, facing right, frame 2 (0 = standing; 1/2 alternate legs)",
+      "palette": {
+        "h": "#3a2a20",
+        "S": "#f0c8a0",
+        "k": "#101018",
+        "b": "#6b4a2b",
+        "B": "#7a5232",
+        "w": "#f4f1ea",
+        "r": "#d23c2a",
+        "y": "#e8c860",
+        "o": "#c0392b",
+        "g": "#e6b450",
+        "J": "#2f8a8a",
+        "R": "#e2573e",
+        "P": "#2a2230"
+      },
+      "rows": [
+        "................",
+        ".....hhhhhh.....",
+        "....hhhhhhhh....",
+        "....hhhhhhSS....",
+        "....hhhhhSSkS...",
+        "....hhhhSSSS....",
+        ".....hhSSSS.....",
+        ".....RRRRRR.....",
+        "....BBJJJJJ.....",
+        "...BBBJJJJJS....",
+        "...BBBJJJJJS....",
+        "....BBJJJJJ.....",
+        ".....PPPPPP.....",
+        ".....PP..PP.....",
+        ".....PP..PP.....",
+        ".....bbb.bbb...."
+      ]
+    },
+    "hero": {
+      "size": [
+        16,
+        16
+      ],
+      "hd_size": [
+        32,
+        32
+      ],
+      "hd_is_hand_drawn": false,
+      "outline_on_map": true,
+      "soft_shadow_on_map": true,
+      "chapter1": true,
+      "meaning": "hero, big picture (dialogues, battle party face)",
+      "palette": {
+        "h": "#3a2a20",
+        "S": "#f0c8a0",
+        "k": "#101018",
+        "b": "#6b4a2b",
+        "B": "#7a5232",
+        "w": "#f4f1ea",
+        "r": "#d23c2a",
+        "y": "#e8c860",
+        "o": "#c0392b",
+        "g": "#e6b450",
+        "J": "#2f8a8a",
+        "R": "#e2573e",
+        "P": "#2a2230"
+      },
+      "rows": [
+        "................",
+        ".....hhhhhh.....",
+        "....hhhhhhhh....",
+        "....hSSSSSSh....",
+        "....SkSSSSkS....",
+        "....SSSSSSSS....",
+        ".....SSSSSS.....",
+        "....RRRRRRRR....",
+        "...JJJJRRJJJJ...",
+        "..SJJJJJJJJJJS..",
+        "..SJJJJJJJJJJS..",
+        "....JJJJJJJJ....",
+        "....PPPPPPPP....",
+        "....PPP..PPP....",
+        "....PPP..PPP....",
+        "....bbb..bbb...."
+      ]
+    }
+  }
+}

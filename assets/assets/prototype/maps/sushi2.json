@@ -1,0 +1,102 @@
+{
+  "id": "sushi2",
+  "chapter": 1,
+  "size_tiles": [
+    12,
+    9
+  ],
+  "tile_px": 16,
+  "size_px": [
+    192,
+    144
+  ],
+  "wrap": false,
+  "theme": "room",
+  "room_kind": "sushi",
+  "png": "sushi2.png",
+  "rows": [
+    "xWWWWWWWWWWx",
+    "xWWWWWWWWWWx",
+    "xffffffffffx",
+    "xffffffffffx",
+    "xWWWWWWWWWWx",
+    "xffffffffffx",
+    "xffffffffffx",
+    "xffffffffffx",
+    "xxxxxDDxxxxx"
+  ],
+  "blocked": [
+    "############",
+    "############",
+    "#..........#",
+    "#..........#",
+    "############",
+    "#..........#",
+    "#..........#",
+    "#..........#",
+    "#####..#####"
+  ],
+  "doors": {},
+  "objects": [
+    {
+      "kind": "sushibar",
+      "x": 1,
+      "y": 4,
+      "w": 10,
+      "h": 1
+    },
+    {
+      "kind": "window",
+      "x": 2,
+      "y": 0,
+      "w": 2,
+      "h": 1
+    },
+    {
+      "kind": "window",
+      "x": 8,
+      "y": 0,
+      "w": 2,
+      "h": 1
+    }
+  ],
+  "places": [
+    {
+      "kind": "npc",
+      "x": 6,
+      "y": 3,
+      "sprite": "chef",
+      "words": [
+        "sushi",
+        "tako",
+        "ika"
+      ],
+      "name": {
+        "ro": "Bucătarul de lângă râu",
+        "en": "The chef by the river"
+      },
+      "line": {
+        "text": {
+          "ro": "Azi avem caracatiță și calmar.",
+          "en": "Today we have octopus and squid."
+        },
+        "ja": "たこと いか！",
+        "romaji": "Tako to ika!"
+      }
+    }
+  ],
+  "stations": [],
+  "rooms_exiting_here": [],
+  "room_exit": {
+    "map": "tokyo",
+    "x": 53,
+    "y": 34,
+    "dir": "down"
+  },
+  "town_gates": null,
+  "town_exit": null,
+  "crowd": null,
+  "birds": null,
+  "vending": [],
+  "signboards": []
+}
