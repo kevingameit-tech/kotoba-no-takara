@@ -5,11 +5,60 @@ const BattleSceneScript = preload("res://battle/battle_scene.gd")
 const FakeQuizEngineScript = preload("res://tests/fakes/fake_quiz_engine.gd")
 
 var _scene: BattleScene = null
+var _previous_locale: String
 
 
 func before_each() -> void:
+	_previous_locale = TranslationServer.get_locale()
+	TranslationServer.set_locale("ro")
 	_scene = BattleSceneScript.new()
 	add_child_autofree(_scene)
+
+
+func after_each() -> void:
+	TranslationServer.set_locale(_previous_locale)
+
+
+func test_router_setup_prevents_starting_the_demo() -> void:
+	var fake := FakeQuizEngineScript.new()
+	_scene.engine = fake
+	_scene.setup(QuestionBank.get_encounter("c1_boss_tengu"))
+	var question: Dictionary = _scene._current_question
+	await get_tree().process_frame
+	assert_eq(fake.pool_id, "c1_boss_tengu")
+	assert_eq(_scene._current_question, question)
+
+
+func test_setup_before_add_child_uses_requested_encounter() -> void:
+	var scene := BattleSceneScript.new()
+	scene.setup(QuestionBank.get_encounter("c1_boss_tengu"))
+	add_child_autofree(scene)
+	assert_eq(scene.enemy_battler.max_hp, 120)
+	assert_false(scene._current_question.is_empty())
+
+
+func test_flee_emits_once_and_freezes_the_battle() -> void:
+	_scene.engine = FakeQuizEngineScript.new()
+	_scene.setup(QuestionBank.get_encounter("c1_kappa_1"))
+	watch_signals(_scene)
+	_scene._on_flee_pressed()
+	_scene._on_flee_pressed()
+	_scene._on_choice_selected("a")
+	assert_eq(get_signal_emit_count(_scene, "battle_finished"), 1)
+	assert_eq(_scene.enemy_battler.current_hp, 50)
+	assert_eq(_scene.correct_count, 0)
+	assert_true(_scene._flee_button.disabled)
+
+
+func test_english_feedback_uses_english_explanation() -> void:
+	TranslationServer.set_locale("en")
+	var fake := FakeQuizEngineScript.new()
+	fake.script_submit_result("fake_q_0001", true, "a", {"en": "English hint", "ro": "Indiciu"})
+	_scene.engine = fake
+	_scene.setup(QuestionBank.get_encounter("c1_kappa_1"))
+	_scene._on_choice_selected("a")
+	assert_string_contains(_scene._feedback_label.text, "Correct: a")
+	assert_eq(_scene._explain_label.text, "English hint")
 
 
 func test_initial_setup_regular_enemy() -> void:
@@ -105,6 +154,7 @@ func test_wrong_answer_damages_player_and_shows_expected() -> void:
 
 
 func test_battle_win_signal_emission() -> void:
+	_scene.engine = FakeQuizEngineScript.new()
 	_scene.setup({
 		"id": "c1_kappa_1",
 		"pool_id": "c1_rows_a_k",
@@ -112,8 +162,8 @@ func test_battle_win_signal_emission() -> void:
 	})
 
 	watch_signals(_scene)
-	_scene.enemy_battler.take_damage(100) # Învingem inamicul direct
-	_scene._finish_battle("win")
+	_scene.enemy_battler.current_hp = 25
+	_scene._on_choice_selected("a")
 
 	assert_signal_emitted(_scene, "battle_finished")
 	var signal_args = get_signal_parameters(_scene, "battle_finished")
@@ -135,6 +185,20 @@ func test_battle_flee_signal_emission() -> void:
 	assert_signal_emitted(_scene, "battle_finished")
 	var signal_args = get_signal_parameters(_scene, "battle_finished")
 	assert_eq(signal_args[0]["outcome"], "flee", "Rezultatul luptei este flee")
+
+
+func test_wrong_answer_can_end_the_battle_once() -> void:
+	_scene.engine = FakeQuizEngineScript.new()
+	_scene.setup(QuestionBank.get_encounter("c1_kappa_1"))
+	_scene.player_battler.current_hp = 1
+	watch_signals(_scene)
+	_scene._on_choice_selected("i")
+	_scene._on_flee_pressed()
+	assert_eq(_scene.player_battler.current_hp, 0)
+	assert_eq(get_signal_emit_count(_scene, "battle_finished"), 1)
+	var result: Dictionary = get_signal_parameters(_scene, "battle_finished")[0]
+	assert_eq(result["outcome"], "lose")
+	assert_eq(result["wrong"], 1)
 
 
 func test_buttons_meet_48px_accessibility_constraint() -> void:

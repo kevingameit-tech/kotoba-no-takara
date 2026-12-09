@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://qjc4o4auc0r3"
+
+[deps]
+
+files=["res://battle/battle_ui.en.translation", "res://battle/battle_ui.ro.translation"]
+
+source_file="res://battle/battle_ui.csv"
+dest_files=["res://battle/battle_ui.en.translation", "res://battle/battle_ui.ro.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

@@ -104,6 +104,8 @@ Pentru a rula și verifica modulul de luptă pe telefon înainte de această int
 
 ## 6. Procedura de Raportare a Problemelor
 
+Pentru retestarea corecturilor locale, măsoară țintele după scalarea canvasului în browser. Valorile `custom_minimum_size` din Godot sunt unități de UI și nu confirmă singure pragul de 48 CSS px pe telefon. Notează commitul buildului, modelul telefonului, versiunile exacte și dimensiunea viewportului. Repetă testarea în ambele limbi și verifică dacă derularea verticală păstrează accesul la răspunsuri, continuare și fugă. Matricea de mai sus consemnează rezultatele raportate pentru versiunea anterioară.
+
 Dacă în timpul sesiunilor viitoare de playtest cu testeri externi sau pe alte modele de dispozitive se descoperă comportamente neașteptate:
 1. Se deschide un issue nou pe GitHub cu titlul: `[battle] playtest: <descriere scurtă a problemei>`.
 2. Se adaugă eticheta obligatorie: **`playtest`**.

@@ -4,6 +4,19 @@ extends GutTest
 const BattleModel = preload("res://battle/battle_model.gd")
 const Battler = preload("res://battle/battler.gd")
 
+
+func test_fake_rejects_repeated_answers_and_emits_the_scripted_item() -> void:
+	var fake := FakeQuizEngine.new()
+	fake.queue_question({"qid": "q_ki", "item_id": "h_ki"}, "ki")
+	fake.start("test_pool")
+	fake.next_question()
+	watch_signals(fake)
+	assert_true(fake.submit("q_ki", "ki", 25)["correct"])
+	assert_signal_emitted_with_parameters(fake, "answered", ["q_ki", "h_ki", true, 25])
+	assert_eq(fake.submit("q_ki", "ki", 25), {})
+	assert_push_error("already answered")
+	assert_eq(get_signal_emit_count(fake, "answered"), 1)
+
 func test_initial_state() -> void:
 	var battle_model = BattleModel.new()
 	assert_not_null(battle_model, "BattleModel trebuie să fie instanțiat")
@@ -53,16 +66,17 @@ func test_resolve_losing_battle() -> void:
 	assert_eq(battle_model.current_state, 5, "Jucătorul pierde lupta (LOSE = 5)")
 
 func test_battler_does_not_modify_source_data() -> void:
-	var mock_data = {
-		"max_hp": 80
-	}
+	var enemy_data: BossData = load("res://battle/data/enemies/tengu.tres")
 	
 	var battler = Battler.new()
-	battler.initialize_from_data(mock_data)
+	battler.initialize_from_data(enemy_data)
 	battler.take_damage(30)
 	
-	assert_eq(battler.current_hp, 50, "HP-ul curent al battler-ului a scăzut la 50")
-	assert_eq(mock_data["max_hp"], 80, "Datele originale din sursă rămân absolut nemodificate")
+	assert_eq(battler.current_hp, 90)
+	assert_eq(enemy_data.max_hp, 120)
+	assert_eq(enemy_data.attack, 15)
+	assert_eq(enemy_data.defense, 4)
+	assert_eq(enemy_data.phase2_hp_ratio, 0.5)
 
 # --- NOILE TESTE PENTRU SEED ȘI LIMITELE HP ---
 

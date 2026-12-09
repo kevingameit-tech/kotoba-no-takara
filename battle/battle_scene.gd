@@ -10,6 +10,7 @@ signal battle_finished(result: Dictionary)
 signal phase_changed(new_phase: int)
 
 const KANA_FONT: String = "res://fonts/dotgothic16_kana.ttf"
+const BATTLE_TRANSLATIONS: String = "res://battle/battle_ui.%s.translation"
 const COLOR_BG: Color = Color("14213d")
 const COLOR_BUTTON: Color = Color("25324d")
 const COLOR_RIGHT: Color = Color("2e8f5a")
@@ -44,6 +45,8 @@ var wrong_count: int = 0
 
 ## Stare internă.
 var _is_setup: bool = false
+var _battle_ended: bool = false
+var _model: BattleModel = BattleModel.new()
 var _current_question: Dictionary = {}
 var _asked_at_ms: int = 0
 var _answered: bool = false
@@ -65,30 +68,35 @@ var _flee_button: Button
 func _ready() -> void:
 	_build_ui()
 	setup_accessible_buttons()
+	if _is_setup:
+		_start_encounter()
+	else:
+		_start_demo_if_needed.call_deferred()
+
+
+func _start_demo_if_needed() -> void:
 	# Dacă scena este rulată independent (F6) și setup() nu a fost apelat din exterior,
 	# pornim o luptă demonstrativă implicită (conform contractului, secțiunea 9).
 	if not _is_setup:
-		setup({
-			"id": "c1_kappa_1",
-			"chapter": 1,
-			"pool_id": "c1_rows_a_k",
-			"is_boss": false,
-			"enemy": "res://battle/data/enemies/placeholder.tres"
-		})
+		setup(QuestionBank.get_encounter("c1_kappa_1"))
 
 
 ## Inițializează lupta pe baza dicționarului de întâlnire (din encounters.json).
 func setup(encounter: Dictionary) -> void:
 	encounter_data = encounter.duplicate(true)
 	_is_setup = true
+	_battle_ended = false
 	correct_count = 0
 	wrong_count = 0
 	_answered = false
+	if is_node_ready():
+		_start_encounter()
 
-	var enc_id: String = str(encounter.get("id", "c1_kappa_1"))
-	var pool_id: String = str(encounter.get("pool_id", "c1_rows_a_k"))
-	var is_boss: bool = bool(encounter.get("is_boss", false))
-	var enemy_path: String = str(encounter.get("enemy", "res://battle/data/enemies/placeholder.tres"))
+
+func _start_encounter() -> void:
+	var pool_id: String = str(encounter_data.get("pool_id", "c1_rows_a_k"))
+	var is_boss: bool = bool(encounter_data.get("is_boss", false))
+	var enemy_path: String = str(encounter_data.get("enemy", "res://battle/data/enemies/placeholder.tres"))
 
 	# 1. Încărcăm resursa de inamic (EnemyData sau BossData).
 	var enemy_resource: Resource = null
@@ -101,7 +109,7 @@ func setup(encounter: Dictionary) -> void:
 
 	# Inițializare parametri faza de boss
 	current_phase = 1
-	phase2_pool_id = str(encounter.get("phase2_pool_id", ""))
+	phase2_pool_id = str(encounter_data.get("phase2_pool_id", "")) if is_boss else ""
 	if enemy_resource != null and "phase2_hp_ratio" in enemy_resource:
 		phase2_hp_ratio = float(enemy_resource.phase2_hp_ratio)
 	else:
@@ -128,6 +136,7 @@ func setup(encounter: Dictionary) -> void:
 	if engine == null:
 		engine = QuizEngine.new(bank)
 	engine.start(pool_id, rng_seed)
+	_model.setup(engine, player_battler, enemy_battler)
 
 	# 4. Actualizăm interfața cu noile date.
 	_update_ui_state()
@@ -144,23 +153,28 @@ func setup_accessible_buttons() -> void:
 
 ## Încarcă următoarea întrebare din QuizEngine.
 func _show_next_question() -> void:
-	if engine == null:
+	if engine == null or _battle_ended:
 		return
 
 	_current_question = engine.next_question()
-	if _current_question.is_empty():
-		return
-
 	_answered = false
 	_kana_label.text = str(_current_question.get("prompt_text", ""))
 	_feedback_label.text = ""
 	_explain_label.text = ""
 	_next_button.visible = false
+	_flee_button.disabled = false
 
 	# Curățăm butoanele anterioare de opțiuni
 	for child in _choices_container.get_children():
 		_choices_container.remove_child(child)
 		child.free()
+
+	if _current_question.is_empty():
+		_feedback_label.text = _battle_text("BATTLE_NO_QUESTIONS")
+		_flee_button.grab_focus()
+		return
+
+	_model.choose_attack()
 
 	# Creăm cele 4 butoane de opțiuni (romaji)
 	var choices: Array = _current_question.get("choices", [])
@@ -178,7 +192,7 @@ func _show_next_question() -> void:
 
 ## Tratează selectarea unei variante de răspuns de către jucător.
 func _on_choice_selected(chosen: String) -> void:
-	if _current_question.is_empty() or _answered:
+	if _current_question.is_empty() or _answered or _battle_ended:
 		return
 
 	_answered = true
@@ -186,9 +200,13 @@ func _on_choice_selected(chosen: String) -> void:
 	var qid: String = str(_current_question.get("qid", ""))
 
 	# Trimitem răspunsul la QuizEngine
-	var result: Dictionary = engine.submit(qid, chosen, elapsed_ms)
+	var result: Dictionary = _model.submit_answer(qid, chosen, elapsed_ms)
+	if result.is_empty():
+		_show_next_question()
+		return
 	var expected: String = str(result.get("expected", ""))
 	var is_correct: bool = bool(result.get("correct", false))
+	_log_answer(qid, chosen, is_correct, elapsed_ms)
 
 	# Actualizăm butoanele vizual (dezactivare + culori)
 	for child in _choices_container.get_children():
@@ -202,29 +220,28 @@ func _on_choice_selected(chosen: String) -> void:
 	# Regula Definition of Done: Răspunsul corect e afișat clar, nu doar o culoare!
 	if is_correct:
 		correct_count += 1
-		_feedback_label.text = "○  Corect: " + expected
+		_feedback_label.text = _battle_text("BATTLE_CORRECT") % expected
 		_feedback_label.add_theme_color_override("font_color", COLOR_RIGHT.lightened(0.3))
-		# Jucătorul lovește inamicul
-		enemy_battler.take_damage(player_battler.attack_power)
 		_check_boss_phase_transition()
 	else:
 		wrong_count += 1
-		_feedback_label.text = "×  Ai ales: " + chosen + "  |  Răspuns corect: " + expected
+		_feedback_label.text = _battle_text("BATTLE_WRONG") % [chosen, expected]
 		_feedback_label.add_theme_color_override("font_color", COLOR_WRONG.lightened(0.3))
-		# Inamicul lovește jucătorul
-		player_battler.take_damage(enemy_battler.attack_power)
 
 	var explain_data: Dictionary = result.get("explain", {})
-	_explain_label.text = str(explain_data.get("ro", explain_data.get("en", "")))
+	var language: String = _battle_language()
+	_explain_label.text = str(explain_data.get(language, ""))
+	if _explain_label.text.is_empty():
+		_explain_label.text = str(explain_data.get("en" if language == "ro" else "ro", ""))
 
 	_update_ui_state()
 
 	# Verificăm condițiile de sfârșit de luptă
-	if not enemy_battler.is_alive():
-		_feedback_label.text += "  Victorie!"
+	if _model.current_state == BattleModel.State.WIN:
+		_feedback_label.text += "  " + _battle_text("BATTLE_WIN")
 		_finish_battle("win")
-	elif not player_battler.is_alive():
-		_feedback_label.text += "  Înfrângere!"
+	elif _model.current_state == BattleModel.State.LOSE:
+		_feedback_label.text += "  " + _battle_text("BATTLE_LOSE")
 		_finish_battle("lose")
 	else:
 		_next_button.visible = true
@@ -233,13 +250,36 @@ func _on_choice_selected(chosen: String) -> void:
 
 ## Jucătorul alege să fugă din luptă.
 func _on_flee_pressed() -> void:
-	if _answered:
+	_model.choose_flee()
+	if _model.current_state == BattleModel.State.FLEE:
+		_finish_battle("flee")
+
+
+func _log_answer(qid: String, chosen: String, correct: bool, elapsed_ms: int) -> void:
+	var telemetry := get_node_or_null("/root/Telemetry")
+	if telemetry == null:
 		return
-	_finish_battle("flee")
+	var mode: String = str(_current_question.get("mode", QuizEngine.MODE_CHOICE))
+	telemetry.call("log_event", "answer", {
+		"encounter_id": str(encounter_data.get("id", "c1_kappa_1")),
+		"qid": qid,
+		"item_id": str(_current_question.get("item_id", "")),
+		"mode": mode,
+		"correct": correct,
+		"elapsed_ms": elapsed_ms,
+		"chosen": chosen if mode == QuizEngine.MODE_CHOICE else "",
+	})
 
 
 ## Emite semnalul de final conform contractului din secțiunea 9.
 func _finish_battle(outcome: String) -> void:
+	if _battle_ended:
+		return
+	_battle_ended = true
+	_flee_button.disabled = true
+	_next_button.hide()
+	for button: Button in _choices_container.get_children():
+		button.disabled = true
 	var enc_id: String = str(encounter_data.get("id", "c1_kappa_1"))
 	var final_result: Dictionary = {
 		"encounter_id": enc_id,
@@ -256,14 +296,14 @@ func check_boss_phase_transition() -> bool:
 
 
 func _check_boss_phase_transition() -> bool:
-	if current_phase == 1 and phase2_pool_id != "" and enemy_battler != null and enemy_battler.is_alive():
-		var threshold_hp: int = int(round(enemy_battler.max_hp * phase2_hp_ratio))
+	if not _battle_ended and current_phase == 1 and phase2_pool_id != "" and enemy_battler != null and enemy_battler.is_alive():
+		var threshold_hp: float = enemy_battler.max_hp * phase2_hp_ratio
 		if enemy_battler.current_hp <= threshold_hp:
 			current_phase = 2
 			if engine != null:
 				engine.start(phase2_pool_id, rng_seed)
 			emit_signal("phase_changed", 2)
-			_feedback_label.text += "  FAZA 2!"
+			_feedback_label.text += "  " + _battle_text("BATTLE_PHASE_2_NOTICE")
 			_update_ui_state()
 			return true
 	return false
@@ -274,16 +314,20 @@ func _update_ui_state() -> void:
 	if enemy_battler != null:
 		var boss_tag: String = ""
 		if current_phase == 2:
-			boss_tag = " [FAZA 2]"
+			boss_tag = " [%s]" % _battle_text("BATTLE_PHASE_2")
 		elif encounter_data.get("is_boss", false):
 			boss_tag = " [BOSS]"
-		var enemy_name: String = str(encounter_data.get("id", "Inamic")) + boss_tag
+		var enemy_name := _battle_text("BATTLE_ENEMY_PLACEHOLDER")
+		var source := enemy_battler.source_data as EnemyData
+		if source != null and not source.name_key.is_empty():
+			enemy_name = _battle_text(source.name_key)
+		enemy_name += boss_tag
 		_enemy_info_label.text = "%s: %d / %d HP" % [enemy_name, enemy_battler.current_hp, enemy_battler.max_hp]
 		_enemy_hp_bar.max_value = enemy_battler.max_hp
 		_enemy_hp_bar.value = enemy_battler.current_hp
 
 	if player_battler != null:
-		_player_info_label.text = "Player: %d / %d HP" % [player_battler.current_hp, player_battler.max_hp]
+		_player_info_label.text = "%s: %d / %d HP" % [_battle_text("BATTLE_PLAYER"), player_battler.current_hp, player_battler.max_hp]
 		_player_hp_bar.max_value = player_battler.max_hp
 		_player_hp_bar.value = player_battler.current_hp
 
@@ -303,17 +347,26 @@ func _build_ui() -> void:
 	bg.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	add_child(bg)
 
+	var scroll: ScrollContainer = ScrollContainer.new()
+	scroll.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+	scroll.horizontal_scroll_mode = ScrollContainer.SCROLL_MODE_DISABLED
+	scroll.follow_focus = true
+	add_child(scroll)
+
+	var margin: MarginContainer = MarginContainer.new()
+	margin.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	margin.add_theme_constant_override("margin_top", 6)
+	margin.add_theme_constant_override("margin_bottom", 6)
+	margin.add_theme_constant_override("margin_left", 12)
+	margin.add_theme_constant_override("margin_right", 12)
+	scroll.add_child(margin)
+
 	var main_vbox: VBoxContainer = VBoxContainer.new()
-	main_vbox.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
-	main_vbox.offset_top = 20
-	main_vbox.offset_bottom = -20
-	main_vbox.offset_left = 30
-	main_vbox.offset_right = -30
-	main_vbox.add_theme_constant_override("separation", 10)
-	add_child(main_vbox)
+	main_vbox.add_theme_constant_override("separation", 4)
+	margin.add_child(main_vbox)
 
 	# Zona Inamic (Sus)
-	_enemy_info_label = _create_label("EnemyInfo", "Inamic: 50 / 50 HP", 16, COLOR_TEXT)
+	_enemy_info_label = _create_label("EnemyInfo", "", 16, COLOR_TEXT)
 	main_vbox.add_child(_enemy_info_label)
 
 	_enemy_hp_bar = ProgressBar.new()
@@ -326,6 +379,7 @@ func _build_ui() -> void:
 	main_vbox.add_child(_kana_label)
 
 	_feedback_label = _create_label("Feedback", "", 18, COLOR_TEXT)
+	_feedback_label.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	main_vbox.add_child(_feedback_label)
 
 	_explain_label = _create_label("Explain", "", 14, COLOR_MUTED)
@@ -338,15 +392,8 @@ func _build_ui() -> void:
 	_choices_container.add_theme_constant_override("separation", 12)
 	main_vbox.add_child(_choices_container)
 
-	# Buton de continuare (Next)
-	_next_button = _create_styled_button("Următoarea întrebare →")
-	_next_button.visible = false
-	_next_button.size_flags_horizontal = Control.SIZE_SHRINK_CENTER
-	_next_button.pressed.connect(_show_next_question)
-	main_vbox.add_child(_next_button)
-
 	# Zona Jucător (Jos)
-	_player_info_label = _create_label("PlayerInfo", "Player: 100 / 100 HP", 16, COLOR_TEXT)
+	_player_info_label = _create_label("PlayerInfo", "", 16, COLOR_TEXT)
 	main_vbox.add_child(_player_info_label)
 
 	_player_hp_bar = ProgressBar.new()
@@ -357,11 +404,30 @@ func _build_ui() -> void:
 	# Butoane de acțiune secundare (ex: Fugi)
 	_actions_container = HBoxContainer.new()
 	_actions_container.alignment = BoxContainer.ALIGNMENT_CENTER
+	_actions_container.add_theme_constant_override("separation", 12)
 	main_vbox.add_child(_actions_container)
 
-	_flee_button = _create_styled_button("Fugi din luptă")
+	_next_button = _create_styled_button(_battle_text("BATTLE_NEXT"))
+	_next_button.visible = false
+	_next_button.pressed.connect(_show_next_question)
+	_actions_container.add_child(_next_button)
+
+	_flee_button = _create_styled_button(_battle_text("BATTLE_FLEE"))
 	_flee_button.pressed.connect(_on_flee_pressed)
 	_actions_container.add_child(_flee_button)
+
+
+func _battle_language() -> String:
+	return "ro" if TranslationServer.get_locale().get_slice("_", 0) == "ro" else "en"
+
+
+func _battle_text(key: String) -> String:
+	var shared_text: String = tr(key)
+	if shared_text != key:
+		return shared_text
+	var translation := load(BATTLE_TRANSLATIONS % _battle_language()) as Translation
+	var message: String = translation.get_message(key)
+	return key if message.is_empty() else message
 
 
 func _create_label(p_name: String, p_text: String, p_size: int, p_color: Color) -> Label:
@@ -381,9 +447,13 @@ func _create_styled_button(p_text: String) -> Button:
 	btn.add_theme_font_size_override("font_size", 18)
 	btn.add_theme_color_override("font_color", COLOR_TEXT)
 	btn.add_theme_color_override("font_disabled_color", COLOR_TEXT)
-	for state in ["normal", "hover", "pressed", "focus", "disabled"]:
+	for state in ["normal", "pressed", "disabled"]:
 		btn.add_theme_stylebox_override(state, _make_flat_box(COLOR_BUTTON))
 	btn.add_theme_stylebox_override("hover", _make_flat_box(COLOR_BUTTON.lightened(0.15)))
+	var focus_box := _make_flat_box(Color.TRANSPARENT)
+	focus_box.border_color = COLOR_TEXT
+	focus_box.set_border_width_all(2)
+	btn.add_theme_stylebox_override("focus", focus_box)
 	return btn
 
 
