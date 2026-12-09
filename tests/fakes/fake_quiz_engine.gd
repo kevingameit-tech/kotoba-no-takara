@@ -12,6 +12,7 @@ var is_started: bool = false
 var questions_queue: Array[Dictionary] = []
 var expected_answers: Dictionary = {}
 var custom_answers: Dictionary = {}
+var open_questions: Dictionary = {}
 var default_expected: String = "a"
 var auto_generate_fallback: bool = true
 var question_counter: int = 1
@@ -27,7 +28,7 @@ func start(p_pool_id: String, rng_seed: int = -1) -> void:
 	pool_id = p_pool_id
 	last_rng_seed = rng_seed
 	is_started = true
-	question_counter = 1
+	open_questions.clear()
 
 
 ## Adaugă o întrebare scriptată în coadă, ce va fi returnată de next_question().
@@ -49,8 +50,13 @@ func script_submit_result(qid: String, correct: bool, expected: String, explain:
 
 ## Returnează următoarea întrebare scriptată sau o întrebare mock implicită.
 func next_question() -> Dictionary:
+	if not is_started:
+		push_error("FakeQuizEngine: call start() before next_question()")
+		return {}
 	if not questions_queue.is_empty():
-		return questions_queue.pop_front()
+		var scripted_question: Dictionary = questions_queue.pop_front()
+		open_questions[scripted_question["qid"]] = scripted_question["item_id"]
+		return scripted_question
 	
 	if not auto_generate_fallback:
 		return {}
@@ -67,11 +73,17 @@ func next_question() -> Dictionary:
 		"choices": ["a", "i", "u", "e"],
 	}
 	expected_answers[qid] = default_expected
+	open_questions[qid] = q["item_id"]
 	return q
 
 
 ## Trimite un răspuns, emite semnalul answered și returnează dicționarul cerut de contract.
 func submit(qid: String, answer: String, elapsed_ms: int) -> Dictionary:
+	if not open_questions.has(qid):
+		push_error("FakeQuizEngine: unknown or already answered qid \"%s\"" % qid)
+		return {}
+	var item_id: String = open_questions[qid]
+	open_questions.erase(qid)
 	var result: Dictionary
 	if custom_answers.has(qid):
 		result = custom_answers[qid]
@@ -84,7 +96,6 @@ func submit(qid: String, answer: String, elapsed_ms: int) -> Dictionary:
 			"explain": {"ro": "", "en": ""}
 		}
 	
-	var item_id: String = "h_a"
 	answered.emit(qid, item_id, result.get("correct", false), elapsed_ms)
 	return result
 

@@ -11,11 +11,18 @@ const FakeQuizEngineScript = preload("res://tests/fakes/fake_quiz_engine.gd")
 const BossDataScript = preload("res://battle/data/boss_data.gd")
 
 var _scene: BattleScene = null
+var _previous_locale: String
 
 
 func before_each() -> void:
+	_previous_locale = TranslationServer.get_locale()
+	TranslationServer.set_locale("ro")
 	_scene = BattleSceneScript.new()
 	add_child_autofree(_scene)
+
+
+func after_each() -> void:
+	TranslationServer.set_locale(_previous_locale)
 
 
 func test_boss_starts_in_phase_1() -> void:
@@ -166,3 +173,15 @@ func test_choice_selection_triggers_phase_2_when_crossing_threshold() -> void:
 	assert_signal_emitted(_scene, "phase_changed")
 	assert_eq(fake_engine.pool_id, "c1_boss_tengu_phase2", "Pool-ul este comutat la c1_boss_tengu_phase2 direct din fluxul de luptă")
 	assert_true("FAZA 2" in _scene._feedback_label.text, "Feedback-ul vizual anunță intrarea în FAZA 2!")
+
+
+func test_real_tengu_asks_a_question_from_the_second_pool_after_transition() -> void:
+	_scene.rng_seed = 42
+	_scene.setup(QuestionBank.get_encounter("c1_boss_tengu"))
+	_scene.enemy_battler.current_hp = 70
+	var item_id: String = _scene._current_question["item_id"]
+	_scene._on_choice_selected(str(QuestionBank.get_item(item_id)["romaji"]))
+	assert_eq(_scene.current_phase, 2)
+	_scene._next_button.pressed.emit()
+	var next_item: String = _scene._current_question["item_id"]
+	assert_true(next_item in QuestionBank.get_pool("c1_boss_tengu_phase2"))

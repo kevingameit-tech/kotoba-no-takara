@@ -1,0 +1,13 @@
+keys,en,ro
+BATTLE_FLEE,Flee,Fugi
+BATTLE_NEXT,Next question,Următoarea întrebare
+BATTLE_CORRECT,○  Correct: %s,○  Corect: %s
+BATTLE_WRONG,×  You chose: %s  |  Correct answer: %s,×  Ai ales: %s  |  Răspuns corect: %s
+BATTLE_WIN,Victory!,Victorie!
+BATTLE_LOSE,Defeat!,Înfrângere!
+BATTLE_PHASE_2,PHASE 2,FAZA 2
+BATTLE_PHASE_2_NOTICE,PHASE 2!,FAZA 2!
+BATTLE_NO_QUESTIONS,No questions available.,Nu sunt întrebări disponibile.
+BATTLE_PLAYER,Player,Jucător
+BATTLE_ENEMY_PLACEHOLDER,Enemy,Inamic
+BATTLE_ENEMY_TENGU,Tengu,Tengu
