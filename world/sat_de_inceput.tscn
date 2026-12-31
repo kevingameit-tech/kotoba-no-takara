@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://dspl0uctbyr6v"]
 
 [ext_resource type="Texture2D" uid="uid://cgrbjk3fnmepr" path="res://icon.svg" id="1_hc5vy"]
-[ext_resource type="PackedScene" uid="uid://c0ahuhx10h4cm" path="res://caractere/player.tscn" id="2_lcito"]
+[ext_resource type="PackedScene" uid="uid://c0ahuhx10h4cm" path="res://caractere/player0_1.tscn" id="2_lcito"]
 [ext_resource type="PackedScene" uid="uid://d3rj2ia07t6v4" path="res://mecanici/schimbare_scene.tscn" id="3_uhwk6"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_g4v7s"]

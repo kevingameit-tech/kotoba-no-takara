@@ -3,6 +3,8 @@ extends Area2D
 # Poți alege calea scenei direct din Inspector prin export:
 @export_file("*.tscn") var next_scene_path: String
 @export var player: Player
+@export var has_spawn_pos: bool = false
+@export var spawn_pos: Vector2 = Vector2.ZERO
 
 
 var change_lvl : bool = false
@@ -23,9 +25,12 @@ func _on_body_entered(body: Node2D) -> void:
 
 func change_level() -> void:
 	print("ar trebui sa schimb scena")
-	# Schimbă scena curentă cu următoarea
+	# Schimbă scena curentă cu următoarea (cu fade și poziție de spawn prin SceneRouter)
 	if next_scene_path != "":
-		get_tree().change_scene_to_file(next_scene_path)
+		if has_spawn_pos:
+			SceneRouter.goto_map_pos(next_scene_path, spawn_pos)
+		else:
+			SceneRouter.goto_map(next_scene_path)
 	else:
 		print("Eroare: Nu ai setat calea către următoarea scenă în Inspector!")
 

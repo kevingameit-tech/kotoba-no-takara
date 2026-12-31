@@ -12,6 +12,7 @@ var actionabil :bool = false
 var current_speed :int = SPEED
 
 func _ready() -> void:
+	add_to_group("player")
 	pfoa.visible = false
 	actionabil = false
 func _physics_process(_delta):
