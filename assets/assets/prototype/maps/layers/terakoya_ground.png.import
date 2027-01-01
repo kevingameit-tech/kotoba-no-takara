@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://4hcqi1vbuko6"
-path="res://.godot/imported/terakoya_ground.png-b3e534d405d2c8533f282537ed967f8e.ctex"
+path="res://.godot/imported/terakoya_ground.png-400a2892e9080d9874192709474b2ee1.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/prototype/maps/layers/terakoya_ground.png"
-dest_files=["res://.godot/imported/terakoya_ground.png-b3e534d405d2c8533f282537ed967f8e.ctex"]
+source_file="res://assets/assets/prototype/maps/layers/terakoya_ground.png"
+dest_files=["res://.godot/imported/terakoya_ground.png-400a2892e9080d9874192709474b2ee1.ctex"]
 
 [params]
 

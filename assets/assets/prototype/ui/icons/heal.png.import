@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://ipr5o7pqdt11"
-path="res://.godot/imported/heal.png-a346d3735303261ea77af6277f60259a.ctex"
+path="res://.godot/imported/heal.png-c6011919378486f64b8e176f16b46d81.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/prototype/ui/icons/heal.png"
-dest_files=["res://.godot/imported/heal.png-a346d3735303261ea77af6277f60259a.ctex"]
+source_file="res://assets/assets/prototype/ui/icons/heal.png"
+dest_files=["res://.godot/imported/heal.png-c6011919378486f64b8e176f16b46d81.ctex"]
 
 [params]
 

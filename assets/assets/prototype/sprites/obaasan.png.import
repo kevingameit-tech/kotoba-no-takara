@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://be8pekiwuu0kk"
-path="res://.godot/imported/obaasan.png-fdb6ad133f8cb7f406e0268da843d073.ctex"
+path="res://.godot/imported/obaasan.png-25255f9eb461c5aec8cc17a505999870.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/prototype/sprites/obaasan.png"
-dest_files=["res://.godot/imported/obaasan.png-fdb6ad133f8cb7f406e0268da843d073.ctex"]
+source_file="res://assets/assets/prototype/sprites/obaasan.png"
+dest_files=["res://.godot/imported/obaasan.png-25255f9eb461c5aec8cc17a505999870.ctex"]
 
 [params]
 

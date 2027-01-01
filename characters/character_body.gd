@@ -1,7 +1,7 @@
 extends CharacterBody2D
 class_name Player
 
-@onready var pfoa: Sprite2D = $pfoa
+#@onready var pfoa: Sprite2D = $pfoa
 @onready var animated_sprite_2d: AnimatedSprite2D = $AnimatedSprite2D
 
 # Viteza de deplasare a caracterului
@@ -13,7 +13,7 @@ var current_speed :int = SPEED
 
 func _ready() -> void:
 	add_to_group("player")
-	pfoa.visible = false
+	#pfoa.visible = false
 	actionabil = false
 func _physics_process(_delta):
 	current_speed = SPEED
@@ -40,5 +40,5 @@ func _physics_process(_delta):
 	move_and_slide()
 
 func intentie() -> void:
-	pfoa.visible = actionabil
-	
+	#pfoa.visible = actionabil
+	pass

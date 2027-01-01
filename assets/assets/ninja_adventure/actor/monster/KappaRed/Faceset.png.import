@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dh0tv8v2yjeii"
-path="res://.godot/imported/Faceset.png-5bdfd06f55106459aadce3e4b4be3926.ctex"
+path="res://.godot/imported/Faceset.png-1283338dfc142f190c535d2ec0d584c2.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/ninja_adventure/actor/monster/KappaRed/Faceset.png"
-dest_files=["res://.godot/imported/Faceset.png-5bdfd06f55106459aadce3e4b4be3926.ctex"]
+source_file="res://assets/assets/ninja_adventure/actor/monster/KappaRed/Faceset.png"
+dest_files=["res://.godot/imported/Faceset.png-1283338dfc142f190c535d2ec0d584c2.ctex"]
 
 [params]
 

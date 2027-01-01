@@ -7,8 +7,9 @@
 [ext_resource type="Texture2D" uid="uid://bo61d2nxmssap" path="res://assets/assets/prototype/maps/layers/tokyo_objects.png" id="4_gdq6d"]
 [ext_resource type="Texture2D" uid="uid://bobe2jelgyii" path="res://assets/assets/ninja_adventure/tilesets/TilesetHouse.png" id="5_tiqm4"]
 [ext_resource type="Texture2D" uid="uid://b8f7o0b0jgiku" path="res://assets/assets/ninja_adventure/tilesets/TilesetNature.png" id="6_o76ia"]
-[ext_resource type="PackedScene" uid="uid://c0ud0ckxqp6l0" path="res://caractere/character_body.tscn" id="7_sxsp2"]
+[ext_resource type="PackedScene" uid="uid://c0ud0ckxqp6l0" path="res://characters/character_body.tscn" id="7_sxsp2"]
 [ext_resource type="PackedScene" uid="uid://d3rj2ia07t6v4" path="res://mecanici/schimbare_scene.tscn" id="8_063jp"]
+[ext_resource type="Script" uid="uid://bgtfoxh8jp1" path="res://maps/iesire_sat.gd" id="10_gdq6d"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_063jp"]
 texture = ExtResource("1_fwcsg")
@@ -5742,192 +5743,238 @@ position_smoothing_speed = 3.5
 
 [node name="schimbare world" type="Node" parent="schimbare scena" unique_id=1027660353]
 
-[node name="schimbare_scene" parent="schimbare scena/schimbare world" unique_id=1078778212 node_paths=PackedStringArray("player") instance=ExtResource("8_063jp")]
+[node name="schimbare_scene" type="Area2D" parent="schimbare scena/schimbare world" unique_id=1078778212 node_paths=PackedStringArray("player") instance=ExtResource("8_063jp")]
+z_index = 1
 position = Vector2(-1.9999962, 357)
 scale = Vector2(2.8720436, 0.20557661)
+script = ExtResource("10_gdq6d")
 next_scene_path = "uid://dta5s8mypnejk"
-player = NodePath("../../../CharacterBody")
 has_spawn_pos = true
 spawn_pos = Vector2(24, 8)
+player = NodePath("../../../CharacterBody")
 
-[node name="schimbare_scene4" parent="schimbare scena/schimbare world" unique_id=1056234363 node_paths=PackedStringArray("player") instance=ExtResource("8_063jp")]
+[node name="schimbare_scene4" type="Area2D" parent="schimbare scena/schimbare world" unique_id=1056234363 node_paths=PackedStringArray("player") instance=ExtResource("8_063jp")]
+z_index = 1
 position = Vector2(11.999999, -360)
 scale = Vector2(2.8720436, 0.20557661)
+script = ExtResource("10_gdq6d")
 next_scene_path = "uid://dta5s8mypnejk"
-player = NodePath("../../../CharacterBody")
 has_spawn_pos = true
 spawn_pos = Vector2(24, 8)
+player = NodePath("../../../CharacterBody")
 
-[node name="schimbare_scene2" parent="schimbare scena/schimbare world" unique_id=650338019 node_paths=PackedStringArray("player") instance=ExtResource("8_063jp")]
+[node name="schimbare_scene2" type="Area2D" parent="schimbare scena/schimbare world" unique_id=650338019 node_paths=PackedStringArray("player") instance=ExtResource("8_063jp")]
+z_index = 1
 position = Vector2(-489.00003, 5)
 rotation = -1.5710355
 scale = Vector2(2.072082, 0.20557663)
+script = ExtResource("10_gdq6d")
 next_scene_path = "uid://dta5s8mypnejk"
-player = NodePath("../../../CharacterBody")
 has_spawn_pos = true
 spawn_pos = Vector2(24, 8)
+player = NodePath("../../../CharacterBody")
 
-[node name="schimbare_scene3" parent="schimbare scena/schimbare world" unique_id=1585806012 node_paths=PackedStringArray("player") instance=ExtResource("8_063jp")]
+[node name="schimbare_scene3" type="Area2D" parent="schimbare scena/schimbare world" unique_id=1585806012 node_paths=PackedStringArray("player") instance=ExtResource("8_063jp")]
+z_index = 1
 position = Vector2(473.00006, -4)
 rotation = -1.5710355
 scale = Vector2(2.072082, 0.20557663)
+script = ExtResource("10_gdq6d")
 next_scene_path = "uid://dta5s8mypnejk"
-player = NodePath("../../../CharacterBody")
 has_spawn_pos = true
 spawn_pos = Vector2(24, 8)
+player = NodePath("../../../CharacterBody")
 
 [node name="schimbare scoala" type="Node" parent="schimbare scena" unique_id=391786155]
 
-[node name="schimbare_scene" parent="schimbare scena/schimbare scoala" unique_id=1836919711 node_paths=PackedStringArray("player") instance=ExtResource("8_063jp")]
+[node name="schimbare_scene" type="Area2D" parent="schimbare scena/schimbare scoala" unique_id=1836919711 node_paths=PackedStringArray("player") instance=ExtResource("8_063jp")]
+z_index = 1
 position = Vector2(-168, 120)
 scale = Vector2(0.055866, 0.08)
+script = ExtResource("10_gdq6d")
 next_scene_path = "res://maps/terakoya.tscn"
-player = NodePath("../../../CharacterBody")
 has_spawn_pos = true
 spawn_pos = Vector2(88, 120)
+player = NodePath("../../../CharacterBody")
 
-[node name="Doors" type="Node" parent="schimbare scena"]
+[node name="Doors" type="Node" parent="schimbare scena" unique_id=624671399]
 
-[node name="door_sushi" parent="schimbare scena/Doors" node_paths=PackedStringArray("player") instance=ExtResource("8_063jp")]
+[node name="door_sushi" type="Area2D" parent="schimbare scena/Doors" unique_id=657705911 node_paths=PackedStringArray("player") instance=ExtResource("8_063jp")]
+z_index = 1
 position = Vector2(-200, -280)
 scale = Vector2(0.055866, 0.08)
+script = ExtResource("10_gdq6d")
 next_scene_path = "res://maps/sushi.tscn"
-player = NodePath("../../../CharacterBody")
 has_spawn_pos = true
 spawn_pos = Vector2(88, 120)
+player = NodePath("../../../CharacterBody")
 
-[node name="door_shop_sweets" parent="schimbare scena/Doors" node_paths=PackedStringArray("player") instance=ExtResource("8_063jp")]
+[node name="door_shop_sweets" type="Area2D" parent="schimbare scena/Doors" unique_id=1882322697 node_paths=PackedStringArray("player") instance=ExtResource("8_063jp")]
+z_index = 1
 position = Vector2(-200, -216)
 scale = Vector2(0.055866, 0.08)
+script = ExtResource("10_gdq6d")
 next_scene_path = "res://maps/shop_sweets.tscn"
-player = NodePath("../../../CharacterBody")
 has_spawn_pos = true
 spawn_pos = Vector2(88, 120)
+player = NodePath("../../../CharacterBody")
 
-[node name="door_house_e" parent="schimbare scena/Doors" node_paths=PackedStringArray("player") instance=ExtResource("8_063jp")]
+[node name="door_house_e" type="Area2D" parent="schimbare scena/Doors" unique_id=1115130780 node_paths=PackedStringArray("player") instance=ExtResource("8_063jp")]
+z_index = 1
 position = Vector2(-184, 184)
 scale = Vector2(0.055866, 0.08)
+script = ExtResource("10_gdq6d")
 next_scene_path = "res://maps/house_e.tscn"
-player = NodePath("../../../CharacterBody")
 has_spawn_pos = true
 spawn_pos = Vector2(88, 120)
+player = NodePath("../../../CharacterBody")
 
-[node name="door_book" parent="schimbare scena/Doors" node_paths=PackedStringArray("player") instance=ExtResource("8_063jp")]
+[node name="door_book" type="Area2D" parent="schimbare scena/Doors" unique_id=2065960389 node_paths=PackedStringArray("player") instance=ExtResource("8_063jp")]
+z_index = 1
 position = Vector2(-136, -280)
 scale = Vector2(0.055866, 0.08)
+script = ExtResource("10_gdq6d")
 next_scene_path = "res://maps/book.tscn"
-player = NodePath("../../../CharacterBody")
 has_spawn_pos = true
 spawn_pos = Vector2(88, 120)
+player = NodePath("../../../CharacterBody")
 
-[node name="door_shop_drug" parent="schimbare scena/Doors" node_paths=PackedStringArray("player") instance=ExtResource("8_063jp")]
+[node name="door_shop_drug" type="Area2D" parent="schimbare scena/Doors" unique_id=740790906 node_paths=PackedStringArray("player") instance=ExtResource("8_063jp")]
+z_index = 1
 position = Vector2(-136, -216)
 scale = Vector2(0.055866, 0.08)
+script = ExtResource("10_gdq6d")
 next_scene_path = "res://maps/shop_drug.tscn"
-player = NodePath("../../../CharacterBody")
 has_spawn_pos = true
 spawn_pos = Vector2(88, 120)
+player = NodePath("../../../CharacterBody")
 
-[node name="door_house_f" parent="schimbare scena/Doors" node_paths=PackedStringArray("player") instance=ExtResource("8_063jp")]
+[node name="door_house_f" type="Area2D" parent="schimbare scena/Doors" unique_id=282394406 node_paths=PackedStringArray("player") instance=ExtResource("8_063jp")]
+z_index = 1
 position = Vector2(-88, 184)
 scale = Vector2(0.055866, 0.08)
+script = ExtResource("10_gdq6d")
 next_scene_path = "res://maps/house_f.tscn"
-player = NodePath("../../../CharacterBody")
 has_spawn_pos = true
 spawn_pos = Vector2(88, 120)
+player = NodePath("../../../CharacterBody")
 
-[node name="door_shop_obaa" parent="schimbare scena/Doors" node_paths=PackedStringArray("player") instance=ExtResource("8_063jp")]
+[node name="door_shop_obaa" type="Area2D" parent="schimbare scena/Doors" unique_id=1835738174 node_paths=PackedStringArray("player") instance=ExtResource("8_063jp")]
+z_index = 1
 position = Vector2(-72, 104)
 scale = Vector2(0.055866, 0.08)
+script = ExtResource("10_gdq6d")
 next_scene_path = "res://maps/shop_obaa.tscn"
-player = NodePath("../../../CharacterBody")
 has_spawn_pos = true
 spawn_pos = Vector2(88, 120)
+player = NodePath("../../../CharacterBody")
 
-[node name="door_shop_flower" parent="schimbare scena/Doors" node_paths=PackedStringArray("player") instance=ExtResource("8_063jp")]
+[node name="door_shop_flower" type="Area2D" parent="schimbare scena/Doors" unique_id=533164870 node_paths=PackedStringArray("player") instance=ExtResource("8_063jp")]
+z_index = 1
 position = Vector2(-72, -280)
 scale = Vector2(0.055866, 0.08)
+script = ExtResource("10_gdq6d")
 next_scene_path = "res://maps/shop_flower.tscn"
-player = NodePath("../../../CharacterBody")
 has_spawn_pos = true
 spawn_pos = Vector2(88, 120)
+player = NodePath("../../../CharacterBody")
 
-[node name="door_shop_veg" parent="schimbare scena/Doors" node_paths=PackedStringArray("player") instance=ExtResource("8_063jp")]
+[node name="door_shop_veg" type="Area2D" parent="schimbare scena/Doors" unique_id=2005338627 node_paths=PackedStringArray("player") instance=ExtResource("8_063jp")]
+z_index = 1
 position = Vector2(-72, -216)
 scale = Vector2(0.055866, 0.08)
+script = ExtResource("10_gdq6d")
 next_scene_path = "res://maps/shop_veg.tscn"
-player = NodePath("../../../CharacterBody")
 has_spawn_pos = true
 spawn_pos = Vector2(88, 120)
+player = NodePath("../../../CharacterBody")
 
-[node name="door_station" parent="schimbare scena/Doors" node_paths=PackedStringArray("player") instance=ExtResource("8_063jp")]
+[node name="door_station" type="Area2D" parent="schimbare scena/Doors" unique_id=99120337 node_paths=PackedStringArray("player") instance=ExtResource("8_063jp")]
+z_index = 1
 position = Vector2(-8, -104)
 scale = Vector2(0.055866, 0.08)
+script = ExtResource("10_gdq6d")
 next_scene_path = "res://maps/station.tscn"
-player = NodePath("../../../CharacterBody")
 has_spawn_pos = true
 spawn_pos = Vector2(88, 120)
+player = NodePath("../../../CharacterBody")
 
-[node name="door_house_a" parent="schimbare scena/Doors" node_paths=PackedStringArray("player") instance=ExtResource("8_063jp")]
+[node name="door_house_a" type="Area2D" parent="schimbare scena/Doors" unique_id=69999536 node_paths=PackedStringArray("player") instance=ExtResource("8_063jp")]
+z_index = 1
 position = Vector2(-424, 104)
 scale = Vector2(0.055866, 0.08)
+script = ExtResource("10_gdq6d")
 next_scene_path = "res://maps/house_a.tscn"
-player = NodePath("../../../CharacterBody")
 has_spawn_pos = true
 spawn_pos = Vector2(88, 120)
+player = NodePath("../../../CharacterBody")
 
-[node name="door_house_c" parent="schimbare scena/Doors" node_paths=PackedStringArray("player") instance=ExtResource("8_063jp")]
+[node name="door_house_c" type="Area2D" parent="schimbare scena/Doors" unique_id=230595263 node_paths=PackedStringArray("player") instance=ExtResource("8_063jp")]
+z_index = 1
 position = Vector2(-424, 168)
 scale = Vector2(0.055866, 0.08)
+script = ExtResource("10_gdq6d")
 next_scene_path = "res://maps/house_c.tscn"
-player = NodePath("../../../CharacterBody")
 has_spawn_pos = true
 spawn_pos = Vector2(88, 120)
+player = NodePath("../../../CharacterBody")
 
-[node name="door_sento" parent="schimbare scena/Doors" node_paths=PackedStringArray("player") instance=ExtResource("8_063jp")]
+[node name="door_sento" type="Area2D" parent="schimbare scena/Doors" unique_id=1107227047 node_paths=PackedStringArray("player") instance=ExtResource("8_063jp")]
+z_index = 1
 position = Vector2(312, 120)
 scale = Vector2(0.055866, 0.08)
+script = ExtResource("10_gdq6d")
 next_scene_path = "res://maps/sento.tscn"
-player = NodePath("../../../CharacterBody")
 has_spawn_pos = true
 spawn_pos = Vector2(88, 120)
+player = NodePath("../../../CharacterBody")
 
-[node name="door_shop_fish" parent="schimbare scena/Doors" node_paths=PackedStringArray("player") instance=ExtResource("8_063jp")]
+[node name="door_shop_fish" type="Area2D" parent="schimbare scena/Doors" unique_id=1648487848 node_paths=PackedStringArray("player") instance=ExtResource("8_063jp")]
+z_index = 1
 position = Vector2(312, 184)
 scale = Vector2(0.055866, 0.08)
+script = ExtResource("10_gdq6d")
 next_scene_path = "res://maps/shop_fish.tscn"
-player = NodePath("../../../CharacterBody")
 has_spawn_pos = true
 spawn_pos = Vector2(88, 120)
+player = NodePath("../../../CharacterBody")
 
-[node name="door_temple" parent="schimbare scena/Doors" node_paths=PackedStringArray("player") instance=ExtResource("8_063jp")]
+[node name="door_temple" type="Area2D" parent="schimbare scena/Doors" unique_id=1987144254 node_paths=PackedStringArray("player") instance=ExtResource("8_063jp")]
+z_index = 1
 position = Vector2(-392, -280)
 scale = Vector2(0.055866, 0.08)
+script = ExtResource("10_gdq6d")
 next_scene_path = "res://maps/temple.tscn"
-player = NodePath("../../../CharacterBody")
 has_spawn_pos = true
 spawn_pos = Vector2(88, 120)
+player = NodePath("../../../CharacterBody")
 
-[node name="door_sushi2" parent="schimbare scena/Doors" node_paths=PackedStringArray("player") instance=ExtResource("8_063jp")]
+[node name="door_sushi2" type="Area2D" parent="schimbare scena/Doors" unique_id=594821953 node_paths=PackedStringArray("player") instance=ExtResource("8_063jp")]
+z_index = 1
 position = Vector2(376, 184)
 scale = Vector2(0.055866, 0.08)
+script = ExtResource("10_gdq6d")
 next_scene_path = "res://maps/sushi2.tscn"
-player = NodePath("../../../CharacterBody")
 has_spawn_pos = true
 spawn_pos = Vector2(88, 120)
+player = NodePath("../../../CharacterBody")
 
-[node name="door_house_b" parent="schimbare scena/Doors" node_paths=PackedStringArray("player") instance=ExtResource("8_063jp")]
+[node name="door_house_b" type="Area2D" parent="schimbare scena/Doors" unique_id=1337631706 node_paths=PackedStringArray("player") instance=ExtResource("8_063jp")]
+z_index = 1
 position = Vector2(-344, 104)
 scale = Vector2(0.055866, 0.08)
+script = ExtResource("10_gdq6d")
 next_scene_path = "res://maps/house_b.tscn"
-player = NodePath("../../../CharacterBody")
 has_spawn_pos = true
 spawn_pos = Vector2(88, 120)
+player = NodePath("../../../CharacterBody")
 
-[node name="door_house_d" parent="schimbare scena/Doors" node_paths=PackedStringArray("player") instance=ExtResource("8_063jp")]
+[node name="door_house_d" type="Area2D" parent="schimbare scena/Doors" unique_id=1826759088 node_paths=PackedStringArray("player") instance=ExtResource("8_063jp")]
+z_index = 1
 position = Vector2(-344, 168)
 scale = Vector2(0.055866, 0.08)
+script = ExtResource("10_gdq6d")
 next_scene_path = "res://maps/house_d.tscn"
-player = NodePath("../../../CharacterBody")
 has_spawn_pos = true
 spawn_pos = Vector2(88, 120)
+player = NodePath("../../../CharacterBody")

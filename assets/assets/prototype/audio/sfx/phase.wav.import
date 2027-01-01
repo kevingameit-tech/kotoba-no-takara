@@ -3,12 +3,12 @@
 importer="wav"
 type="AudioStreamWAV"
 uid="uid://b5gc0idrvlna4"
-path="res://.godot/imported/phase.wav-7b486d430828dc81f56d6bf6f88b4c64.sample"
+path="res://.godot/imported/phase.wav-5d06566a07a950daece39a920cd85e7b.sample"
 
 [deps]
 
-source_file="res://assets/prototype/audio/sfx/phase.wav"
-dest_files=["res://.godot/imported/phase.wav-7b486d430828dc81f56d6bf6f88b4c64.sample"]
+source_file="res://assets/assets/prototype/audio/sfx/phase.wav"
+dest_files=["res://.godot/imported/phase.wav-5d06566a07a950daece39a920cd85e7b.sample"]
 
 [params]
 

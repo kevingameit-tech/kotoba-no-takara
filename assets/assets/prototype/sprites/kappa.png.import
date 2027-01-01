@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bmllthcvbw4r8"
-path="res://.godot/imported/kappa.png-596df86e6fa6354dd98475427c58e3e5.ctex"
+path="res://.godot/imported/kappa.png-c6efb8550c8927fbddd7aa16676d0946.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/prototype/sprites/kappa.png"
-dest_files=["res://.godot/imported/kappa.png-596df86e6fa6354dd98475427c58e3e5.ctex"]
+source_file="res://assets/assets/prototype/sprites/kappa.png"
+dest_files=["res://.godot/imported/kappa.png-c6efb8550c8927fbddd7aa16676d0946.ctex"]
 
 [params]
 

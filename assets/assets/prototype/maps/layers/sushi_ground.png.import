@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bfcg3rhc6ys3d"
-path="res://.godot/imported/sushi_ground.png-628acf83bb4ea0924bba5e2bc7fca631.ctex"
+path="res://.godot/imported/sushi_ground.png-eed54b905025a86959d692a80ea7b5a6.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/prototype/maps/layers/sushi_ground.png"
-dest_files=["res://.godot/imported/sushi_ground.png-628acf83bb4ea0924bba5e2bc7fca631.ctex"]
+source_file="res://assets/assets/prototype/maps/layers/sushi_ground.png"
+dest_files=["res://.godot/imported/sushi_ground.png-eed54b905025a86959d692a80ea7b5a6.ctex"]
 
 [params]
 

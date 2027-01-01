@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bxvqjr5e8wxag"
-path="res://.godot/imported/TilesetLogic.png-c6d68cb9992780c536a66b74d962f76f.ctex"
+path="res://.godot/imported/TilesetLogic.png-06a98683fa49394f75f75114e5246633.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/ninja_adventure/tilesets/TilesetLogic.png"
-dest_files=["res://.godot/imported/TilesetLogic.png-c6d68cb9992780c536a66b74d962f76f.ctex"]
+source_file="res://assets/assets/ninja_adventure/tilesets/TilesetLogic.png"
+dest_files=["res://.godot/imported/TilesetLogic.png-06a98683fa49394f75f75114e5246633.ctex"]
 
 [params]
 

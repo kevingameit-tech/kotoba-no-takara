@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bt2o4jhye1csm"
-path="res://.godot/imported/radio_unchecked.png-a84168b71f1f018e908b326ccf2c2f74.ctex"
+path="res://.godot/imported/radio_unchecked.png-142a44e734afee48431fa0f0db5857e2.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/ninja_adventure/ui/theme_wood/radio_unchecked.png"
-dest_files=["res://.godot/imported/radio_unchecked.png-a84168b71f1f018e908b326ccf2c2f74.ctex"]
+source_file="res://assets/assets/ninja_adventure/ui/theme_wood/radio_unchecked.png"
+dest_files=["res://.godot/imported/radio_unchecked.png-142a44e734afee48431fa0f0db5857e2.ctex"]
 
 [params]
 

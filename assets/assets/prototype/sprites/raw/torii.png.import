@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cabnksfsrr48g"
-path="res://.godot/imported/torii.png-e2dc65ccda3d8bee31d79d25a07e8b51.ctex"
+path="res://.godot/imported/torii.png-beb8b45f083177387ae394cbe65d7b77.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/prototype/sprites/raw/torii.png"
-dest_files=["res://.godot/imported/torii.png-e2dc65ccda3d8bee31d79d25a07e8b51.ctex"]
+source_file="res://assets/assets/prototype/sprites/raw/torii.png"
+dest_files=["res://.godot/imported/torii.png-beb8b45f083177387ae394cbe65d7b77.ctex"]
 
 [params]
 

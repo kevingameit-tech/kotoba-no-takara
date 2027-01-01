@@ -3,12 +3,12 @@
 importer="wav"
 type="AudioStreamWAV"
 uid="uid://bwybyctnydgxv"
-path="res://.godot/imported/lose.wav-fbc3cbdfc13e69dfb075d6a6138c7219.sample"
+path="res://.godot/imported/lose.wav-41c9581175d09dded08f75c3896d3012.sample"
 
 [deps]
 
-source_file="res://assets/prototype/audio/sfx/lose.wav"
-dest_files=["res://.godot/imported/lose.wav-fbc3cbdfc13e69dfb075d6a6138c7219.sample"]
+source_file="res://assets/assets/prototype/audio/sfx/lose.wav"
+dest_files=["res://.godot/imported/lose.wav-41c9581175d09dded08f75c3896d3012.sample"]
 
 [params]
 

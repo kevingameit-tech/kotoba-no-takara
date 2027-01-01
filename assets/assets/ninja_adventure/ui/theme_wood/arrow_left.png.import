@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://5q5vvr3m1xb7"
-path="res://.godot/imported/arrow_left.png-c6c49fed1f1c18ee08db0d47fcce547f.ctex"
+path="res://.godot/imported/arrow_left.png-c2e3795bab29897d2b5b19c33c2e3cc0.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/ninja_adventure/ui/theme_wood/arrow_left.png"
-dest_files=["res://.godot/imported/arrow_left.png-c6c49fed1f1c18ee08db0d47fcce547f.ctex"]
+source_file="res://assets/assets/ninja_adventure/ui/theme_wood/arrow_left.png"
+dest_files=["res://.godot/imported/arrow_left.png-c2e3795bab29897d2b5b19c33c2e3cc0.ctex"]
 
 [params]
 

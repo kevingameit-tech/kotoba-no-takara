@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://e2syyoqnvlvj"
-path="res://.godot/imported/river.png-3eaf91b5355d78414805b73f2489e8bf.ctex"
+path="res://.godot/imported/river.png-73bbb39ff53a38cac5c173f29de7a4c8.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/prototype/scenes/river.png"
-dest_files=["res://.godot/imported/river.png-3eaf91b5355d78414805b73f2489e8bf.ctex"]
+source_file="res://assets/assets/prototype/scenes/river.png"
+dest_files=["res://.godot/imported/river.png-73bbb39ff53a38cac5c173f29de7a4c8.ctex"]
 
 [params]
 

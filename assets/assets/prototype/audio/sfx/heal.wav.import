@@ -3,12 +3,12 @@
 importer="wav"
 type="AudioStreamWAV"
 uid="uid://3eb7523ai56b"
-path="res://.godot/imported/heal.wav-b6915cc691442205ef9fd3a55bcafca1.sample"
+path="res://.godot/imported/heal.wav-79b0fccd97ca197666db2db17041df4d.sample"
 
 [deps]
 
-source_file="res://assets/prototype/audio/sfx/heal.wav"
-dest_files=["res://.godot/imported/heal.wav-b6915cc691442205ef9fd3a55bcafca1.sample"]
+source_file="res://assets/assets/prototype/audio/sfx/heal.wav"
+dest_files=["res://.godot/imported/heal.wav-79b0fccd97ca197666db2db17041df4d.sample"]
 
 [params]
 

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://o2avpudpdmea"
-path="res://.godot/imported/TilesetVillageAbandoned.png-f8a4219f48f27c3b7c68005184636404.ctex"
+path="res://.godot/imported/TilesetVillageAbandoned.png-51039999fdfd04fefb5667ebf6273b68.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/ninja_adventure/tilesets/TilesetVillageAbandoned.png"
-dest_files=["res://.godot/imported/TilesetVillageAbandoned.png-f8a4219f48f27c3b7c68005184636404.ctex"]
+source_file="res://assets/assets/ninja_adventure/tilesets/TilesetVillageAbandoned.png"
+dest_files=["res://.godot/imported/TilesetVillageAbandoned.png-51039999fdfd04fefb5667ebf6273b68.ctex"]
 
 [params]
 

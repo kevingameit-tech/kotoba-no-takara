@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dtcw3jghismh4"
-path="res://.godot/imported/nara_objects.png-8083bdb910a35b7ae45955022f0bc6c6.ctex"
+path="res://.godot/imported/nara_objects.png-528262f5cdf03a14be89287f52a19ef0.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/prototype/maps/layers/nara_objects.png"
-dest_files=["res://.godot/imported/nara_objects.png-8083bdb910a35b7ae45955022f0bc6c6.ctex"]
+source_file="res://assets/assets/prototype/maps/layers/nara_objects.png"
+dest_files=["res://.godot/imported/nara_objects.png-528262f5cdf03a14be89287f52a19ef0.ctex"]
 
 [params]
 

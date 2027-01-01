@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cp4juay5uxu7a"
-path="res://.godot/imported/kenji.png-5683e2d06c5378f91e8f5bc3a0aecc3c.ctex"
+path="res://.godot/imported/kenji.png-20bd01f3b956c15514d0459fdd2e9948.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/prototype/sprites/hd/kenji.png"
-dest_files=["res://.godot/imported/kenji.png-5683e2d06c5378f91e8f5bc3a0aecc3c.ctex"]
+source_file="res://assets/assets/prototype/sprites/hd/kenji.png"
+dest_files=["res://.godot/imported/kenji.png-20bd01f3b956c15514d0459fdd2e9948.ctex"]
 
 [params]
 

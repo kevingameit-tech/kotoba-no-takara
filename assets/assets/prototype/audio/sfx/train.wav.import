@@ -3,12 +3,12 @@
 importer="wav"
 type="AudioStreamWAV"
 uid="uid://bwuo528traom1"
-path="res://.godot/imported/train.wav-5d033e0bad271191b014c443aef93302.sample"
+path="res://.godot/imported/train.wav-6bb0014ec9d95652739cab56e2842f9c.sample"
 
 [deps]
 
-source_file="res://assets/prototype/audio/sfx/train.wav"
-dest_files=["res://.godot/imported/train.wav-5d033e0bad271191b014c443aef93302.sample"]
+source_file="res://assets/assets/prototype/audio/sfx/train.wav"
+dest_files=["res://.godot/imported/train.wav-6bb0014ec9d95652739cab56e2842f9c.sample"]
 
 [params]
 

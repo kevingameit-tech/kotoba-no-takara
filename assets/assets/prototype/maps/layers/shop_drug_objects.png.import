@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://4p1ckhym8n6u"
-path="res://.godot/imported/shop_drug_objects.png-2266b733bc479087599b69d4faac686c.ctex"
+path="res://.godot/imported/shop_drug_objects.png-b2dd47fab84962d1deb9f7750764db96.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/prototype/maps/layers/shop_drug_objects.png"
-dest_files=["res://.godot/imported/shop_drug_objects.png-2266b733bc479087599b69d4faac686c.ctex"]
+source_file="res://assets/assets/prototype/maps/layers/shop_drug_objects.png"
+dest_files=["res://.godot/imported/shop_drug_objects.png-b2dd47fab84962d1deb9f7750764db96.ctex"]
 
 [params]
 

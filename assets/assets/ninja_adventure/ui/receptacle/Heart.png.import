@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bf4lt8u416rwx"
-path="res://.godot/imported/Heart.png-57c54fe6e72f574c652b89f3dddeca6e.ctex"
+path="res://.godot/imported/Heart.png-9449b754a507de178330e88c1c47b8ec.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/ninja_adventure/ui/receptacle/Heart.png"
-dest_files=["res://.godot/imported/Heart.png-57c54fe6e72f574c652b89f3dddeca6e.ctex"]
+source_file="res://assets/assets/ninja_adventure/ui/receptacle/Heart.png"
+dest_files=["res://.godot/imported/Heart.png-9449b754a507de178330e88c1c47b8ec.ctex"]
 
 [params]
 

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://c6m3vgki7mu47"
-path="res://.godot/imported/sento_ground.png-21d5f51585f0fc86878ac1de387fcf2b.ctex"
+path="res://.godot/imported/sento_ground.png-221441236432e6c962fdb62803bb198f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/prototype/maps/layers/sento_ground.png"
-dest_files=["res://.godot/imported/sento_ground.png-21d5f51585f0fc86878ac1de387fcf2b.ctex"]
+source_file="res://assets/assets/prototype/maps/layers/sento_ground.png"
+dest_files=["res://.godot/imported/sento_ground.png-221441236432e6c962fdb62803bb198f.ctex"]
 
 [params]
 

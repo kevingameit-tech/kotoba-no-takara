@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bsc36blab1inl"
-path="res://.godot/imported/tokyo_crossings_open.png-a3dbd5f68e80b4ac1e266bb9e77ca7fc.ctex"
+path="res://.godot/imported/tokyo_crossings_open.png-88b849a2480fc2feb1dfa3bb44557eab.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/prototype/maps/layers/tokyo_crossings_open.png"
-dest_files=["res://.godot/imported/tokyo_crossings_open.png-a3dbd5f68e80b4ac1e266bb9e77ca7fc.ctex"]
+source_file="res://assets/assets/prototype/maps/layers/tokyo_crossings_open.png"
+dest_files=["res://.godot/imported/tokyo_crossings_open.png-88b849a2480fc2feb1dfa3bb44557eab.ctex"]
 
 [params]
 

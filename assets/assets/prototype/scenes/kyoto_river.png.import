@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://da0opanyj5gim"
-path="res://.godot/imported/kyoto_river.png-c4b3285bf58cfa940b41ef31d25198f5.ctex"
+path="res://.godot/imported/kyoto_river.png-258d8a6351c84da5481c62ea4d8b88a7.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/prototype/scenes/kyoto_river.png"
-dest_files=["res://.godot/imported/kyoto_river.png-c4b3285bf58cfa940b41ef31d25198f5.ctex"]
+source_file="res://assets/assets/prototype/scenes/kyoto_river.png"
+dest_files=["res://.godot/imported/kyoto_river.png-258d8a6351c84da5481c62ea4d8b88a7.ctex"]
 
 [params]
 

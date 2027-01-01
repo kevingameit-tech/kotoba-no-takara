@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cwuijeftu538x"
-path="res://.godot/imported/bamboo.png-2caa9ac0aa9534b22ebb6a862b38f171.ctex"
+path="res://.godot/imported/bamboo.png-debdfd2302cf7c0f67b06379cbd30d74.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/prototype/scenes/x4/bamboo.png"
-dest_files=["res://.godot/imported/bamboo.png-2caa9ac0aa9534b22ebb6a862b38f171.ctex"]
+source_file="res://assets/assets/prototype/scenes/x4/bamboo.png"
+dest_files=["res://.godot/imported/bamboo.png-debdfd2302cf7c0f67b06379cbd30d74.ctex"]
 
 [params]
 

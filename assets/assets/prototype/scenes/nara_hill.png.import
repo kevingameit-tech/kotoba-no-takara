@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://c44blvmpt714r"
-path="res://.godot/imported/nara_hill.png-7a5bb62fdc7facf89f310a4cf20fd97f.ctex"
+path="res://.godot/imported/nara_hill.png-396aba28da52eb43de1029911dee9786.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/prototype/scenes/nara_hill.png"
-dest_files=["res://.godot/imported/nara_hill.png-7a5bb62fdc7facf89f310a4cf20fd97f.ctex"]
+source_file="res://assets/assets/prototype/scenes/nara_hill.png"
+dest_files=["res://.godot/imported/nara_hill.png-396aba28da52eb43de1029911dee9786.ctex"]
 
 [params]
 

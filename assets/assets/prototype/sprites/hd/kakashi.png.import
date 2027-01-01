@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dlu638j4igdix"
-path="res://.godot/imported/kakashi.png-399979efc10ae87657ea117ed5d82868.ctex"
+path="res://.godot/imported/kakashi.png-dfd48e95f68b25bcecd9c1b2654ff596.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/prototype/sprites/hd/kakashi.png"
-dest_files=["res://.godot/imported/kakashi.png-399979efc10ae87657ea117ed5d82868.ctex"]
+source_file="res://assets/assets/prototype/sprites/hd/kakashi.png"
+dest_files=["res://.godot/imported/kakashi.png-dfd48e95f68b25bcecd9c1b2654ff596.ctex"]
 
 [params]
 

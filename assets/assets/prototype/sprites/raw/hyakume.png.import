@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dnhuigbsaq2wt"
-path="res://.godot/imported/hyakume.png-f20ef862dda3c0646e61cd2f9f1bb7de.ctex"
+path="res://.godot/imported/hyakume.png-873cec3238552b21ed1795efd88f0fd8.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/prototype/sprites/raw/hyakume.png"
-dest_files=["res://.godot/imported/hyakume.png-f20ef862dda3c0646e61cd2f9f1bb7de.ctex"]
+source_file="res://assets/assets/prototype/sprites/raw/hyakume.png"
+dest_files=["res://.godot/imported/hyakume.png-873cec3238552b21ed1795efd88f0fd8.ctex"]
 
 [params]
 

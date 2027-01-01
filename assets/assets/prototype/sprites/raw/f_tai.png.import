@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cw37hs5h2u5i0"
-path="res://.godot/imported/f_tai.png-32043dd5ce157bbbe371af68867b6ee9.ctex"
+path="res://.godot/imported/f_tai.png-1ba55dc086992099f21bf7659e24d3b7.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/prototype/sprites/raw/f_tai.png"
-dest_files=["res://.godot/imported/f_tai.png-32043dd5ce157bbbe371af68867b6ee9.ctex"]
+source_file="res://assets/assets/prototype/sprites/raw/f_tai.png"
+dest_files=["res://.godot/imported/f_tai.png-1ba55dc086992099f21bf7659e24d3b7.ctex"]
 
 [params]
 

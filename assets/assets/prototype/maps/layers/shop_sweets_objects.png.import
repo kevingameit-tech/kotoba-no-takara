@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dusav6m1xkcxe"
-path="res://.godot/imported/shop_sweets_objects.png-446a5dc2b7eac93c3e641d97a8417fc7.ctex"
+path="res://.godot/imported/shop_sweets_objects.png-40db7e7f76aa90449e96d4413de5e495.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/prototype/maps/layers/shop_sweets_objects.png"
-dest_files=["res://.godot/imported/shop_sweets_objects.png-446a5dc2b7eac93c3e641d97a8417fc7.ctex"]
+source_file="res://assets/assets/prototype/maps/layers/shop_sweets_objects.png"
+dest_files=["res://.godot/imported/shop_sweets_objects.png-40db7e7f76aa90449e96d4413de5e495.ctex"]
 
 [params]
 

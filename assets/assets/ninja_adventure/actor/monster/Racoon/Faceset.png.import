@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cvpi8gp5yhodb"
-path="res://.godot/imported/Faceset.png-2fea40e3843c1119dbb20f98853c6414.ctex"
+path="res://.godot/imported/Faceset.png-02e15d7324ab90a161870d35ca215b3a.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/ninja_adventure/actor/monster/Racoon/Faceset.png"
-dest_files=["res://.godot/imported/Faceset.png-2fea40e3843c1119dbb20f98853c6414.ctex"]
+source_file="res://assets/assets/ninja_adventure/actor/monster/Racoon/Faceset.png"
+dest_files=["res://.godot/imported/Faceset.png-02e15d7324ab90a161870d35ca215b3a.ctex"]
 
 [params]
 

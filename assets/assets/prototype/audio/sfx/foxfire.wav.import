@@ -3,12 +3,12 @@
 importer="wav"
 type="AudioStreamWAV"
 uid="uid://cd14ua373umue"
-path="res://.godot/imported/foxfire.wav-bffae815f7c86647c830cf103d59edb1.sample"
+path="res://.godot/imported/foxfire.wav-fb2a25e97e07f65bd90e13ed622ed7f2.sample"
 
 [deps]
 
-source_file="res://assets/prototype/audio/sfx/foxfire.wav"
-dest_files=["res://.godot/imported/foxfire.wav-bffae815f7c86647c830cf103d59edb1.sample"]
+source_file="res://assets/assets/prototype/audio/sfx/foxfire.wav"
+dest_files=["res://.godot/imported/foxfire.wav-fb2a25e97e07f65bd90e13ed622ed7f2.sample"]
 
 [params]
 

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://chythm3kejagf"
-path="res://.godot/imported/bubble.png-cd9367b6a31d7c3c6f5ea16c359a8aee.ctex"
+path="res://.godot/imported/bubble.png-3bbac4381249c18a515bd8e622562020.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/prototype/sprites/bubble.png"
-dest_files=["res://.godot/imported/bubble.png-cd9367b6a31d7c3c6f5ea16c359a8aee.ctex"]
+source_file="res://assets/assets/prototype/sprites/bubble.png"
+dest_files=["res://.godot/imported/bubble.png-3bbac4381249c18a515bd8e622562020.ctex"]
 
 [params]
 

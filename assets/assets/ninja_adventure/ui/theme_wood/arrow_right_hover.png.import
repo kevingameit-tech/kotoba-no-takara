@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://b1tpyh42r70gb"
-path="res://.godot/imported/arrow_right_hover.png-f7d4b855d2c691e207d0152b4a18d9a3.ctex"
+path="res://.godot/imported/arrow_right_hover.png-60a2996189d2046b9a1657607caf4300.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/ninja_adventure/ui/theme_wood/arrow_right_hover.png"
-dest_files=["res://.godot/imported/arrow_right_hover.png-f7d4b855d2c691e207d0152b4a18d9a3.ctex"]
+source_file="res://assets/assets/ninja_adventure/ui/theme_wood/arrow_right_hover.png"
+dest_files=["res://.godot/imported/arrow_right_hover.png-60a2996189d2046b9a1657607caf4300.ctex"]
 
 [params]
 

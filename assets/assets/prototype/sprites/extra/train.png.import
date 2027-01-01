@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://drekpkfan7ui8"
-path="res://.godot/imported/train.png-f8f6f46cf7bd0a1f95553fdf83375c7e.ctex"
+path="res://.godot/imported/train.png-c680485f21ee434564c99686018e1ed4.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/prototype/sprites/extra/train.png"
-dest_files=["res://.godot/imported/train.png-f8f6f46cf7bd0a1f95553fdf83375c7e.ctex"]
+source_file="res://assets/assets/prototype/sprites/extra/train.png"
+dest_files=["res://.godot/imported/train.png-c680485f21ee434564c99686018e1ed4.ctex"]
 
 [params]
 

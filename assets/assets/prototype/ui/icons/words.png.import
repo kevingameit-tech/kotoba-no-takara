@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://b83ils73d0eeh"
-path="res://.godot/imported/words.png-19a67982908eab91c270da8fed4d3af7.ctex"
+path="res://.godot/imported/words.png-246b596c41eb26726fe20fcc7004ed40.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/prototype/ui/icons/words.png"
-dest_files=["res://.godot/imported/words.png-19a67982908eab91c270da8fed4d3af7.ctex"]
+source_file="res://assets/assets/prototype/ui/icons/words.png"
+dest_files=["res://.godot/imported/words.png-246b596c41eb26726fe20fcc7004ed40.ctex"]
 
 [params]
 

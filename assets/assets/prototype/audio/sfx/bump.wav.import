@@ -3,12 +3,12 @@
 importer="wav"
 type="AudioStreamWAV"
 uid="uid://d1weaj6goy516"
-path="res://.godot/imported/bump.wav-3e94dcc4d321f5fe022b1f41b48f70c7.sample"
+path="res://.godot/imported/bump.wav-976861852d086257ba1f5efa0bd193cd.sample"
 
 [deps]
 
-source_file="res://assets/prototype/audio/sfx/bump.wav"
-dest_files=["res://.godot/imported/bump.wav-3e94dcc4d321f5fe022b1f41b48f70c7.sample"]
+source_file="res://assets/assets/prototype/audio/sfx/bump.wav"
+dest_files=["res://.godot/imported/bump.wav-976861852d086257ba1f5efa0bd193cd.sample"]
 
 [params]
 

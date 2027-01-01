@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cewe3i67dee5k"
-path="res://.godot/imported/fish_shop.png-fa1a6d2340f0044e85a3e66bf96dc9db.ctex"
+path="res://.godot/imported/fish_shop.png-51ed0b5afc972e314225d432ba536cce.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/prototype/maps/fish_shop.png"
-dest_files=["res://.godot/imported/fish_shop.png-fa1a6d2340f0044e85a3e66bf96dc9db.ctex"]
+source_file="res://assets/assets/prototype/maps/fish_shop.png"
+dest_files=["res://.godot/imported/fish_shop.png-51ed0b5afc972e314225d432ba536cce.ctex"]
 
 [params]
 

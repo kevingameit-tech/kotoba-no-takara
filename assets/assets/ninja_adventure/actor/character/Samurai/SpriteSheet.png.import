@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://yejs4s6tcmvt"
-path="res://.godot/imported/SpriteSheet.png-99e90cf6432dbbedc4b4a3969003b6ce.ctex"
+path="res://.godot/imported/SpriteSheet.png-aee7f4e5442bc352adbbf353cc28ad5a.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/ninja_adventure/actor/character/Samurai/SpriteSheet.png"
-dest_files=["res://.godot/imported/SpriteSheet.png-99e90cf6432dbbedc4b4a3969003b6ce.ctex"]
+source_file="res://assets/assets/ninja_adventure/actor/character/Samurai/SpriteSheet.png"
+dest_files=["res://.godot/imported/SpriteSheet.png-aee7f4e5442bc352adbbf353cc28ad5a.ctex"]
 
 [params]
 

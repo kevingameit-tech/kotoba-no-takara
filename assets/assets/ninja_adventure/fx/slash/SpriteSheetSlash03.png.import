@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dd2ov858ik8g"
-path="res://.godot/imported/SpriteSheetSlash03.png-d640be4c45d4785fc7326984a18b4081.ctex"
+path="res://.godot/imported/SpriteSheetSlash03.png-89509612f84554cc4bb5bb6f689625ec.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/ninja_adventure/fx/slash/SpriteSheetSlash03.png"
-dest_files=["res://.godot/imported/SpriteSheetSlash03.png-d640be4c45d4785fc7326984a18b4081.ctex"]
+source_file="res://assets/assets/ninja_adventure/fx/slash/SpriteSheetSlash03.png"
+dest_files=["res://.godot/imported/SpriteSheetSlash03.png-89509612f84554cc4bb5bb6f689625ec.ctex"]
 
 [params]
 

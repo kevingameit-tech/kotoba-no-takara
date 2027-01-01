@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dljmffr1el2ob"
-path="res://.godot/imported/SpriteSheet.png-6df3c0c6e041a735098b1a319b8fb4b5.ctex"
+path="res://.godot/imported/SpriteSheet.png-5fe78410c4d612f4d41dacd8ef561fdc.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/ninja_adventure/actor/monster/Bamboo/SpriteSheet.png"
-dest_files=["res://.godot/imported/SpriteSheet.png-6df3c0c6e041a735098b1a319b8fb4b5.ctex"]
+source_file="res://assets/assets/ninja_adventure/actor/monster/Bamboo/SpriteSheet.png"
+dest_files=["res://.godot/imported/SpriteSheet.png-5fe78410c4d612f4d41dacd8ef561fdc.ctex"]
 
 [params]
 

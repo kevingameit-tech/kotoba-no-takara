@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cqnicl3mqlmh1"
-path="res://.godot/imported/kyoto_town.png-61ee24c90ee9c71809da4e1cafa99959.ctex"
+path="res://.godot/imported/kyoto_town.png-2c777394e65cf77d90a9ca7a0f6a8ec6.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/prototype/scenes/kyoto_town.png"
-dest_files=["res://.godot/imported/kyoto_town.png-61ee24c90ee9c71809da4e1cafa99959.ctex"]
+source_file="res://assets/assets/prototype/scenes/kyoto_town.png"
+dest_files=["res://.godot/imported/kyoto_town.png-2c777394e65cf77d90a9ca7a0f6a8ec6.ctex"]
 
 [params]
 

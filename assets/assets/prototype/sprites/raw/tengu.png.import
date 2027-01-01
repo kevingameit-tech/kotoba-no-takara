@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://d18x4d7cj0xkq"
-path="res://.godot/imported/tengu.png-846644e030f39b4eb8adabf12f879bce.ctex"
+path="res://.godot/imported/tengu.png-07ab6b83bcb22ace4accb781f4c476da.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/prototype/sprites/raw/tengu.png"
-dest_files=["res://.godot/imported/tengu.png-846644e030f39b4eb8adabf12f879bce.ctex"]
+source_file="res://assets/assets/prototype/sprites/raw/tengu.png"
+dest_files=["res://.godot/imported/tengu.png-07ab6b83bcb22ace4accb781f4c476da.ctex"]
 
 [params]
 

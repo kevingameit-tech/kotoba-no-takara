@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://ddnwej1mkv25i"
-path="res://.godot/imported/f_funa.png-17207019ccfc10602e9f8267558a401c.ctex"
+path="res://.godot/imported/f_funa.png-b4d5ba2be037bd88cbc59068518a30c1.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/prototype/sprites/hd/f_funa.png"
-dest_files=["res://.godot/imported/f_funa.png-17207019ccfc10602e9f8267558a401c.ctex"]
+source_file="res://assets/assets/prototype/sprites/hd/f_funa.png"
+dest_files=["res://.godot/imported/f_funa.png-b4d5ba2be037bd88cbc59068518a30c1.ctex"]
 
 [params]
 

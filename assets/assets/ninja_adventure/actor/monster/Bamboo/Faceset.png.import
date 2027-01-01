@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://t7y74flf8ng7"
-path="res://.godot/imported/Faceset.png-3c4f776348a7e77be49ffa15707ae783.ctex"
+path="res://.godot/imported/Faceset.png-48482bad179a5bd8bafae90acb17cca8.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/ninja_adventure/actor/monster/Bamboo/Faceset.png"
-dest_files=["res://.godot/imported/Faceset.png-3c4f776348a7e77be49ffa15707ae783.ctex"]
+source_file="res://assets/assets/ninja_adventure/actor/monster/Bamboo/Faceset.png"
+dest_files=["res://.godot/imported/Faceset.png-48482bad179a5bd8bafae90acb17cca8.ctex"]
 
 [params]
 

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://c0l7ui08yx8i7"
-path="res://.godot/imported/LifeBarMiniUnder.png-bf7ac41cb236a5891cf8b8a51fc82717.ctex"
+path="res://.godot/imported/LifeBarMiniUnder.png-f9ecd031e1aee285fdeff32ccf95230f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/ninja_adventure/ui/receptacle/LifeBarMiniUnder.png"
-dest_files=["res://.godot/imported/LifeBarMiniUnder.png-bf7ac41cb236a5891cf8b8a51fc82717.ctex"]
+source_file="res://assets/assets/ninja_adventure/ui/receptacle/LifeBarMiniUnder.png"
+dest_files=["res://.godot/imported/LifeBarMiniUnder.png-f9ecd031e1aee285fdeff32ccf95230f.ctex"]
 
 [params]
 

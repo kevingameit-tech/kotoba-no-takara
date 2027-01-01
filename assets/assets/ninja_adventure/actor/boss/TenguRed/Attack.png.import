@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://d1fnen1vni37w"
-path="res://.godot/imported/Attack.png-3595a4e315e114af546655b5a9dd01a1.ctex"
+path="res://.godot/imported/Attack.png-ee9f45a3075b104f3a7a91c62ec8259b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/ninja_adventure/actor/boss/TenguRed/Attack.png"
-dest_files=["res://.godot/imported/Attack.png-3595a4e315e114af546655b5a9dd01a1.ctex"]
+source_file="res://assets/assets/ninja_adventure/actor/boss/TenguRed/Attack.png"
+dest_files=["res://.godot/imported/Attack.png-ee9f45a3075b104f3a7a91c62ec8259b.ctex"]
 
 [params]
 

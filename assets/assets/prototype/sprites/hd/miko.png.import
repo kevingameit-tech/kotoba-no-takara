@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bw0325imoj3fv"
-path="res://.godot/imported/miko.png-5f07857b7bf64b9af52a5f87b1b5b6f5.ctex"
+path="res://.godot/imported/miko.png-942176f4fc0984967eef9dbdb3b715cd.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/prototype/sprites/hd/miko.png"
-dest_files=["res://.godot/imported/miko.png-5f07857b7bf64b9af52a5f87b1b5b6f5.ctex"]
+source_file="res://assets/assets/prototype/sprites/hd/miko.png"
+dest_files=["res://.godot/imported/miko.png-942176f4fc0984967eef9dbdb3b715cd.ctex"]
 
 [params]
 

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cq1kvbrn0u1gy"
-path="res://.godot/imported/nara_pond.png-e0fd7b671f4c355c77a5726006c2b126.ctex"
+path="res://.godot/imported/nara_pond.png-373f85294e980bf0a4664a0795561978.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/prototype/scenes/nara_pond.png"
-dest_files=["res://.godot/imported/nara_pond.png-e0fd7b671f4c355c77a5726006c2b126.ctex"]
+source_file="res://assets/assets/prototype/scenes/nara_pond.png"
+dest_files=["res://.godot/imported/nara_pond.png-373f85294e980bf0a4664a0795561978.ctex"]
 
 [params]
 

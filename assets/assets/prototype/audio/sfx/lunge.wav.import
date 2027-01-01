@@ -3,12 +3,12 @@
 importer="wav"
 type="AudioStreamWAV"
 uid="uid://bbmwjkjiyg0hg"
-path="res://.godot/imported/lunge.wav-57e824e560b020eab7be9c71274da950.sample"
+path="res://.godot/imported/lunge.wav-9b7cb7e9f60943ba51255cdb7069441a.sample"
 
 [deps]
 
-source_file="res://assets/prototype/audio/sfx/lunge.wav"
-dest_files=["res://.godot/imported/lunge.wav-57e824e560b020eab7be9c71274da950.sample"]
+source_file="res://assets/assets/prototype/audio/sfx/lunge.wav"
+dest_files=["res://.godot/imported/lunge.wav-9b7cb7e9f60943ba51255cdb7069441a.sample"]
 
 [params]
 

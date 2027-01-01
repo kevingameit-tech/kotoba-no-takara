@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://coxb1bcy43hgs"
-path="res://.godot/imported/Leaf.png-a78fad05745dabc1e11bfae0e54e422b.ctex"
+path="res://.godot/imported/Leaf.png-f44f93bbabf2c3bf02bfd4c868e21926.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/ninja_adventure/fx/Leaf.png"
-dest_files=["res://.godot/imported/Leaf.png-a78fad05745dabc1e11bfae0e54e422b.ctex"]
+source_file="res://assets/assets/ninja_adventure/fx/Leaf.png"
+dest_files=["res://.godot/imported/Leaf.png-f44f93bbabf2c3bf02bfd4c868e21926.ctex"]
 
 [params]
 

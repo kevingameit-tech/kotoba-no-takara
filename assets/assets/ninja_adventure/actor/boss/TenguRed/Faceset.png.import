@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://ynqwu16vot0g"
-path="res://.godot/imported/Faceset.png-619c79fd7d8fdbb94b7d31d09aab50d1.ctex"
+path="res://.godot/imported/Faceset.png-1e6447f34337b14d1951be85c51cbad4.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/ninja_adventure/actor/boss/TenguRed/Faceset.png"
-dest_files=["res://.godot/imported/Faceset.png-619c79fd7d8fdbb94b7d31d09aab50d1.ctex"]
+source_file="res://assets/assets/ninja_adventure/actor/boss/TenguRed/Faceset.png"
+dest_files=["res://.godot/imported/Faceset.png-1e6447f34337b14d1951be85c51cbad4.ctex"]
 
 [params]
 

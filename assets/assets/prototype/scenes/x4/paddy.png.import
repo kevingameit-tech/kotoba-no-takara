@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dop3y4l1sjxa5"
-path="res://.godot/imported/paddy.png-e26a28918093e6b7f72f6596284dad25.ctex"
+path="res://.godot/imported/paddy.png-14f85781a929c5938e0140e27bbcd194.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/prototype/scenes/x4/paddy.png"
-dest_files=["res://.godot/imported/paddy.png-e26a28918093e6b7f72f6596284dad25.ctex"]
+source_file="res://assets/assets/prototype/scenes/x4/paddy.png"
+dest_files=["res://.godot/imported/paddy.png-14f85781a929c5938e0140e27bbcd194.ctex"]
 
 [params]
 

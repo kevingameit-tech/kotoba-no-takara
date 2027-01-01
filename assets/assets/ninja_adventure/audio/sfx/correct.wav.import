@@ -3,12 +3,12 @@
 importer="wav"
 type="AudioStreamWAV"
 uid="uid://2xqejblfhoiu"
-path="res://.godot/imported/correct.wav-ace96335f7647a65793cb0021dd84cd6.sample"
+path="res://.godot/imported/correct.wav-969b0a6baeb8d2437724e96ca99388a4.sample"
 
 [deps]
 
-source_file="res://assets/ninja_adventure/audio/sfx/correct.wav"
-dest_files=["res://.godot/imported/correct.wav-ace96335f7647a65793cb0021dd84cd6.sample"]
+source_file="res://assets/assets/ninja_adventure/audio/sfx/correct.wav"
+dest_files=["res://.godot/imported/correct.wav-969b0a6baeb8d2437724e96ca99388a4.sample"]
 
 [params]
 

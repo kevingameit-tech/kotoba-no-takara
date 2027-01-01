@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://be0ccvicn7on6"
-path="res://.godot/imported/guard.png-46c4dcbbe3385a97852c26735dfbbe51.ctex"
+path="res://.godot/imported/guard.png-3446dff3b5a06ae8fffc8baaf7716cf2.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/prototype/sprites/hd/guard.png"
-dest_files=["res://.godot/imported/guard.png-46c4dcbbe3385a97852c26735dfbbe51.ctex"]
+source_file="res://assets/assets/prototype/sprites/hd/guard.png"
+dest_files=["res://.godot/imported/guard.png-3446dff3b5a06ae8fffc8baaf7716cf2.ctex"]
 
 [params]
 

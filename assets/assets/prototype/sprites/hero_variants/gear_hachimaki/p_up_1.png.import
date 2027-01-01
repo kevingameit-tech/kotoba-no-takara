@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cnnqygn38myox"
-path="res://.godot/imported/p_up_1.png-eba9ad50e89fabd1980a23a35923726e.ctex"
+path="res://.godot/imported/p_up_1.png-182c88f84f0d645406535ba46a4e340b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/prototype/sprites/hero_variants/gear_hachimaki/p_up_1.png"
-dest_files=["res://.godot/imported/p_up_1.png-eba9ad50e89fabd1980a23a35923726e.ctex"]
+source_file="res://assets/assets/prototype/sprites/hero_variants/gear_hachimaki/p_up_1.png"
+dest_files=["res://.godot/imported/p_up_1.png-182c88f84f0d645406535ba46a4e340b.ctex"]
 
 [params]
 

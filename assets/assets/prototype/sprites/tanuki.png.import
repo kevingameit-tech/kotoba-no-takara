@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://b2y27sbsgms7j"
-path="res://.godot/imported/tanuki.png-04e095988264b6c107e20c6d9feded9f.ctex"
+path="res://.godot/imported/tanuki.png-5be4fc373964b0733b493558e35a4c9c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/prototype/sprites/tanuki.png"
-dest_files=["res://.godot/imported/tanuki.png-04e095988264b6c107e20c6d9feded9f.ctex"]
+source_file="res://assets/assets/prototype/sprites/tanuki.png"
+dest_files=["res://.godot/imported/tanuki.png-5be4fc373964b0733b493558e35a4c9c.ctex"]
 
 [params]
 

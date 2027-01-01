@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://qc4pnyo4pact"
-path="res://.godot/imported/nara_town.png-5a1653c07af1d39d69bd09f09c8299e4.ctex"
+path="res://.godot/imported/nara_town.png-516bfd0a2802c9d2de8b793a6bb9e354.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/prototype/scenes/x4/nara_town.png"
-dest_files=["res://.godot/imported/nara_town.png-5a1653c07af1d39d69bd09f09c8299e4.ctex"]
+source_file="res://assets/assets/prototype/scenes/x4/nara_town.png"
+dest_files=["res://.godot/imported/nara_town.png-516bfd0a2802c9d2de8b793a6bb9e354.ctex"]
 
 [params]
 

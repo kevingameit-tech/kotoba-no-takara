@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://c2jvru3jxw7ep"
-path="res://.godot/imported/SpriteSheet.png-1dca2e1ed2a0336e670c0f90bc3fdcf2.ctex"
+path="res://.godot/imported/SpriteSheet.png-c30be5a7723f6daefc852cb5e67386d3.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/ninja_adventure/actor/monster/KappaGreen/SpriteSheet.png"
-dest_files=["res://.godot/imported/SpriteSheet.png-1dca2e1ed2a0336e670c0f90bc3fdcf2.ctex"]
+source_file="res://assets/assets/ninja_adventure/actor/monster/KappaGreen/SpriteSheet.png"
+dest_files=["res://.godot/imported/SpriteSheet.png-c30be5a7723f6daefc852cb5e67386d3.ctex"]
 
 [params]
 

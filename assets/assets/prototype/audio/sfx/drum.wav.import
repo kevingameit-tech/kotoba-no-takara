@@ -3,12 +3,12 @@
 importer="wav"
 type="AudioStreamWAV"
 uid="uid://bbm74dlt1qvir"
-path="res://.godot/imported/drum.wav-0ed8d96b5e5e94aef6c98b614add5256.sample"
+path="res://.godot/imported/drum.wav-d00fb73a60dce3da2878273371341931.sample"
 
 [deps]
 
-source_file="res://assets/prototype/audio/sfx/drum.wav"
-dest_files=["res://.godot/imported/drum.wav-0ed8d96b5e5e94aef6c98b614add5256.sample"]
+source_file="res://assets/assets/prototype/audio/sfx/drum.wav"
+dest_files=["res://.godot/imported/drum.wav-d00fb73a60dce3da2878273371341931.sample"]
 
 [params]
 

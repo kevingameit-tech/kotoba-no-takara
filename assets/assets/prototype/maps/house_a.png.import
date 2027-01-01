@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://drtnocx60f85h"
-path="res://.godot/imported/house_a.png-5c8c4b542f74fbed64e72e6ff89021a4.ctex"
+path="res://.godot/imported/house_a.png-31166c83049ccbc46d7e60057b2b2575.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/prototype/maps/house_a.png"
-dest_files=["res://.godot/imported/house_a.png-5c8c4b542f74fbed64e72e6ff89021a4.ctex"]
+source_file="res://assets/assets/prototype/maps/house_a.png"
+dest_files=["res://.godot/imported/house_a.png-31166c83049ccbc46d7e60057b2b2575.ctex"]
 
 [params]
 

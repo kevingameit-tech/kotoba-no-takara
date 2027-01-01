@@ -3,12 +3,12 @@
 importer="wav"
 type="AudioStreamWAV"
 uid="uid://odhpvg1jchjo"
-path="res://.godot/imported/kenji.wav-d595b378a036f829579429e26aa692cb.sample"
+path="res://.godot/imported/kenji.wav-c3264df58850c4e487318ec6bb42dfb9.sample"
 
 [deps]
 
-source_file="res://assets/prototype/audio/sfx/kenji.wav"
-dest_files=["res://.godot/imported/kenji.wav-d595b378a036f829579429e26aa692cb.sample"]
+source_file="res://assets/assets/prototype/audio/sfx/kenji.wav"
+dest_files=["res://.godot/imported/kenji.wav-c3264df58850c4e487318ec6bb42dfb9.sample"]
 
 [params]
 

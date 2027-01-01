@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cpdybxs5ayrmx"
-path="res://.godot/imported/monk.png-5a8dddb72c82048744ad41eae26d84c2.ctex"
+path="res://.godot/imported/monk.png-8b31573409c322ec54844b5fee3d37f7.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/prototype/sprites/hd/monk.png"
-dest_files=["res://.godot/imported/monk.png-5a8dddb72c82048744ad41eae26d84c2.ctex"]
+source_file="res://assets/assets/prototype/sprites/hd/monk.png"
+dest_files=["res://.godot/imported/monk.png-8b31573409c322ec54844b5fee3d37f7.ctex"]
 
 [params]
 

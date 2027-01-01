@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://o5oxgl8vrg44"
-path="res://.godot/imported/p_down_1.png-c8caeaad0a83a5727211bfc360f29616.ctex"
+path="res://.godot/imported/p_down_1.png-bc54000b61e9b27a01665e140f798cf5.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/prototype/sprites/hero_variants/hair_spiky/p_down_1.png"
-dest_files=["res://.godot/imported/p_down_1.png-c8caeaad0a83a5727211bfc360f29616.ctex"]
+source_file="res://assets/assets/prototype/sprites/hero_variants/hair_spiky/p_down_1.png"
+dest_files=["res://.godot/imported/p_down_1.png-bc54000b61e9b27a01665e140f798cf5.ctex"]
 
 [params]
 

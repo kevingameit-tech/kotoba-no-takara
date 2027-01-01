@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://d2e0myqtipm6f"
-path="res://.godot/imported/nopperabo.png-b21bb0ea72f5f2c57de0f2ac14dd90b6.ctex"
+path="res://.godot/imported/nopperabo.png-6d8705d2893150bfffcb507e618b8386.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/prototype/sprites/hd/nopperabo.png"
-dest_files=["res://.godot/imported/nopperabo.png-b21bb0ea72f5f2c57de0f2ac14dd90b6.ctex"]
+source_file="res://assets/assets/prototype/sprites/hd/nopperabo.png"
+dest_files=["res://.godot/imported/nopperabo.png-6d8705d2893150bfffcb507e618b8386.ctex"]
 
 [params]
 

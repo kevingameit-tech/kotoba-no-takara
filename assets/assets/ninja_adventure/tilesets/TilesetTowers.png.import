@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cy0se7togh0c4"
-path="res://.godot/imported/TilesetTowers.png-61672e1b8391d2b71a1c9439082a0166.ctex"
+path="res://.godot/imported/TilesetTowers.png-7a87f9cadd90c4b7c6a6b3313344982e.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/ninja_adventure/tilesets/TilesetTowers.png"
-dest_files=["res://.godot/imported/TilesetTowers.png-61672e1b8391d2b71a1c9439082a0166.ctex"]
+source_file="res://assets/assets/ninja_adventure/tilesets/TilesetTowers.png"
+dest_files=["res://.godot/imported/TilesetTowers.png-7a87f9cadd90c4b7c6a6b3313344982e.ctex"]
 
 [params]
 

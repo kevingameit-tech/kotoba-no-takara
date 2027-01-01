@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://k22bj1wvfgmc"
-path="res://.godot/imported/inventory_cell.png-a90f5cf731f19f285235ac1f4cd90c0a.ctex"
+path="res://.godot/imported/inventory_cell.png-d11f7777b16c442e1aa0417a5167e38f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/ninja_adventure/ui/theme_wood/inventory_cell.png"
-dest_files=["res://.godot/imported/inventory_cell.png-a90f5cf731f19f285235ac1f4cd90c0a.ctex"]
+source_file="res://assets/assets/ninja_adventure/ui/theme_wood/inventory_cell.png"
+dest_files=["res://.godot/imported/inventory_cell.png-d11f7777b16c442e1aa0417a5167e38f.ctex"]
 
 [params]
 

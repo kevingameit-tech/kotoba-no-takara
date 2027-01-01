@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dn3l2klfcasil"
-path="res://.godot/imported/kyoto_market.png-d52c09af9e429f796792268362b9dd92.ctex"
+path="res://.godot/imported/kyoto_market.png-91eae35ec5823053b172eedcdf42ed80.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/prototype/scenes/kyoto_market.png"
-dest_files=["res://.godot/imported/kyoto_market.png-d52c09af9e429f796792268362b9dd92.ctex"]
+source_file="res://assets/assets/prototype/scenes/kyoto_market.png"
+dest_files=["res://.godot/imported/kyoto_market.png-91eae35ec5823053b172eedcdf42ed80.ctex"]
 
 [params]
 

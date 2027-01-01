@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://c5505e3wuug1j"
-path="res://.godot/imported/nara_temple.png-5ea9b0e889794e91bc8e8243c5e37aa5.ctex"
+path="res://.godot/imported/nara_temple.png-c9b81932d3b35264441f2c663cc02458.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/prototype/scenes/x4/nara_temple.png"
-dest_files=["res://.godot/imported/nara_temple.png-5ea9b0e889794e91bc8e8243c5e37aa5.ctex"]
+source_file="res://assets/assets/prototype/scenes/x4/nara_temple.png"
+dest_files=["res://.godot/imported/nara_temple.png-c9b81932d3b35264441f2c663cc02458.ctex"]
 
 [params]
 

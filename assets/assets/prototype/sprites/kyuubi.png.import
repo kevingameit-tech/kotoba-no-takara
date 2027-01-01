@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bdmn5ioucds35"
-path="res://.godot/imported/kyuubi.png-5dac0b83033135b329b929bb0c98fc4b.ctex"
+path="res://.godot/imported/kyuubi.png-39bf3bb45849006b408ddcaf7ba11c59.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/prototype/sprites/kyuubi.png"
-dest_files=["res://.godot/imported/kyuubi.png-5dac0b83033135b329b929bb0c98fc4b.ctex"]
+source_file="res://assets/assets/prototype/sprites/kyuubi.png"
+dest_files=["res://.godot/imported/kyuubi.png-39bf3bb45849006b408ddcaf7ba11c59.ctex"]
 
 [params]
 

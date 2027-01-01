@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://brmiltyt5er47"
-path="res://.godot/imported/oochochin.png-f02eda020c6dab2aff60ed03abd11aee.ctex"
+path="res://.godot/imported/oochochin.png-0467a38bc72d11dae190264f3430ad98.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/prototype/sprites/hd/oochochin.png"
-dest_files=["res://.godot/imported/oochochin.png-f02eda020c6dab2aff60ed03abd11aee.ctex"]
+source_file="res://assets/assets/prototype/sprites/hd/oochochin.png"
+dest_files=["res://.godot/imported/oochochin.png-0467a38bc72d11dae190264f3430ad98.ctex"]
 
 [params]
 

@@ -3,12 +3,12 @@
 importer="wav"
 type="AudioStreamWAV"
 uid="uid://be5sud2k7dspr"
-path="res://.godot/imported/town.wav-6fb2a17e78f5e9cd46bc6528da6f2c18.sample"
+path="res://.godot/imported/town.wav-b44b3988a41c0cb9db2fa46d61cb2d7d.sample"
 
 [deps]
 
-source_file="res://assets/prototype/audio/music/town.wav"
-dest_files=["res://.godot/imported/town.wav-6fb2a17e78f5e9cd46bc6528da6f2c18.sample"]
+source_file="res://assets/assets/prototype/audio/music/town.wav"
+dest_files=["res://.godot/imported/town.wav-b44b3988a41c0cb9db2fa46d61cb2d7d.sample"]
 
 [params]
 

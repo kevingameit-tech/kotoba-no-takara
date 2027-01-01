@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://8mxnid23uerf"
-path="res://.godot/imported/maiko.png-4dc602ecbc496d38290471475b988145.ctex"
+path="res://.godot/imported/maiko.png-46df9fc7af3a871477ccffb9d8685904.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/prototype/sprites/raw/maiko.png"
-dest_files=["res://.godot/imported/maiko.png-4dc602ecbc496d38290471475b988145.ctex"]
+source_file="res://assets/assets/prototype/sprites/raw/maiko.png"
+dest_files=["res://.godot/imported/maiko.png-46df9fc7af3a871477ccffb9d8685904.ctex"]
 
 [params]
 

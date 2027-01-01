@@ -3,12 +3,12 @@
 importer="oggvorbisstr"
 type="AudioStreamOggVorbis"
 uid="uid://dn625xgly2svi"
-path="res://.godot/imported/fight.ogg-76bdcb40a114ce7cf7946bd4bc5cc499.oggvorbisstr"
+path="res://.godot/imported/fight.ogg-ca84d77577771effbac648dfc1a978c6.oggvorbisstr"
 
 [deps]
 
-source_file="res://assets/ninja_adventure/audio/music/fight.ogg"
-dest_files=["res://.godot/imported/fight.ogg-76bdcb40a114ce7cf7946bd4bc5cc499.oggvorbisstr"]
+source_file="res://assets/assets/ninja_adventure/audio/music/fight.ogg"
+dest_files=["res://.godot/imported/fight.ogg-ca84d77577771effbac648dfc1a978c6.oggvorbisstr"]
 
 [params]
 

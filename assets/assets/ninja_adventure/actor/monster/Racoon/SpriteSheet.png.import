@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://rofij1rejmk0"
-path="res://.godot/imported/SpriteSheet.png-4e65610e3ca748e687c577f129de7e60.ctex"
+path="res://.godot/imported/SpriteSheet.png-fe3af24b4f8ef1efdf1a57cb25f82f05.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/ninja_adventure/actor/monster/Racoon/SpriteSheet.png"
-dest_files=["res://.godot/imported/SpriteSheet.png-4e65610e3ca748e687c577f129de7e60.ctex"]
+source_file="res://assets/assets/ninja_adventure/actor/monster/Racoon/SpriteSheet.png"
+dest_files=["res://.godot/imported/SpriteSheet.png-fe3af24b4f8ef1efdf1a57cb25f82f05.ctex"]
 
 [params]
 

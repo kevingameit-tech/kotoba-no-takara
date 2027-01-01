@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bqweraj1nja6n"
-path="res://.godot/imported/kasa.png-3b2713ac0dc1ca29a68729adea70f321.ctex"
+path="res://.godot/imported/kasa.png-223776ef6859339808592ed9f0be8326.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/prototype/sprites/kasa.png"
-dest_files=["res://.godot/imported/kasa.png-3b2713ac0dc1ca29a68729adea70f321.ctex"]
+source_file="res://assets/assets/prototype/sprites/kasa.png"
+dest_files=["res://.godot/imported/kasa.png-223776ef6859339808592ed9f0be8326.ctex"]
 
 [params]
 

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://c0tmrarod83td"
-path="res://.godot/imported/scroll.png-13d9866b72b202054bd85f4deaee11c1.ctex"
+path="res://.godot/imported/scroll.png-1c10c50920494b98f9dc7abbb7938594.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/prototype/sprites/hd/scroll.png"
-dest_files=["res://.godot/imported/scroll.png-13d9866b72b202054bd85f4deaee11c1.ctex"]
+source_file="res://assets/assets/prototype/sprites/hd/scroll.png"
+dest_files=["res://.godot/imported/scroll.png-1c10c50920494b98f9dc7abbb7938594.ctex"]
 
 [params]
 

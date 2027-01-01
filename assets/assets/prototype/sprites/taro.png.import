@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cnkuejaendtim"
-path="res://.godot/imported/taro.png-e12f6c9965779af46ceb30cb900a3eea.ctex"
+path="res://.godot/imported/taro.png-cee9976cfed465059665aa8159f5c13c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/prototype/sprites/taro.png"
-dest_files=["res://.godot/imported/taro.png-e12f6c9965779af46ceb30cb900a3eea.ctex"]
+source_file="res://assets/assets/prototype/sprites/taro.png"
+dest_files=["res://.godot/imported/taro.png-cee9976cfed465059665aa8159f5c13c.ctex"]
 
 [params]
 

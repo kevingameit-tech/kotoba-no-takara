@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://b7tp3qkqhk25i"
-path="res://.godot/imported/hero_hd.png-7fabf5483923ad7a035def4ee506c3d3.ctex"
+path="res://.godot/imported/hero_hd.png-cf288a7853faa41a2999d2b18d5686ac.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/prototype/sprites/hero_variants/hair_short/hero_hd.png"
-dest_files=["res://.godot/imported/hero_hd.png-7fabf5483923ad7a035def4ee506c3d3.ctex"]
+source_file="res://assets/assets/prototype/sprites/hero_variants/hair_short/hero_hd.png"
+dest_files=["res://.godot/imported/hero_hd.png-cf288a7853faa41a2999d2b18d5686ac.ctex"]
 
 [params]
 

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bq5ilfeixarlk"
-path="res://.godot/imported/kyoto_tea_ground.png-42af352f03af2b2ce570777e267bc59e.ctex"
+path="res://.godot/imported/kyoto_tea_ground.png-bad8c0e238f57e7e6dd3ba1231b49cd3.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/prototype/maps/layers/kyoto_tea_ground.png"
-dest_files=["res://.godot/imported/kyoto_tea_ground.png-42af352f03af2b2ce570777e267bc59e.ctex"]
+source_file="res://assets/assets/prototype/maps/layers/kyoto_tea_ground.png"
+dest_files=["res://.godot/imported/kyoto_tea_ground.png-bad8c0e238f57e7e6dd3ba1231b49cd3.ctex"]
 
 [params]
 

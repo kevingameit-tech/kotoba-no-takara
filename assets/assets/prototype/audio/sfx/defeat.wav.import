@@ -3,12 +3,12 @@
 importer="wav"
 type="AudioStreamWAV"
 uid="uid://b4h6j3pwqnid1"
-path="res://.godot/imported/defeat.wav-5dfdae6182d9668ba430a53d8a82ba3b.sample"
+path="res://.godot/imported/defeat.wav-e4e821a31f3b0a3df5189d5e6f237c4a.sample"
 
 [deps]
 
-source_file="res://assets/prototype/audio/sfx/defeat.wav"
-dest_files=["res://.godot/imported/defeat.wav-5dfdae6182d9668ba430a53d8a82ba3b.sample"]
+source_file="res://assets/assets/prototype/audio/sfx/defeat.wav"
+dest_files=["res://.godot/imported/defeat.wav-e4e821a31f3b0a3df5189d5e6f237c4a.sample"]
 
 [params]
 

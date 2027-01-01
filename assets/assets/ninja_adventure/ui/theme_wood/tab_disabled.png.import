@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://b4b64cx1gqsmc"
-path="res://.godot/imported/tab_disabled.png-efdfd52b596115711648f2738c9bf9ff.ctex"
+path="res://.godot/imported/tab_disabled.png-8f38bab9ef149892286cf2eeb3e7dc8f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/ninja_adventure/ui/theme_wood/tab_disabled.png"
-dest_files=["res://.godot/imported/tab_disabled.png-efdfd52b596115711648f2738c9bf9ff.ctex"]
+source_file="res://assets/assets/ninja_adventure/ui/theme_wood/tab_disabled.png"
+dest_files=["res://.godot/imported/tab_disabled.png-8f38bab9ef149892286cf2eeb3e7dc8f.ctex"]
 
 [params]
 

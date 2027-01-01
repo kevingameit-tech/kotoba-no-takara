@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://8ynm25b80ucl"
-path="res://.godot/imported/inu.png-428aa49e1d3af3fe145b487fd479fd75.ctex"
+path="res://.godot/imported/inu.png-55be87568f720e62bdbc8f88258a0fc7.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/prototype/sprites/raw/inu.png"
-dest_files=["res://.godot/imported/inu.png-428aa49e1d3af3fe145b487fd479fd75.ctex"]
+source_file="res://assets/assets/prototype/sprites/raw/inu.png"
+dest_files=["res://.godot/imported/inu.png-55be87568f720e62bdbc8f88258a0fc7.ctex"]
 
 [params]
 

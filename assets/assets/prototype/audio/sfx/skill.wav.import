@@ -3,12 +3,12 @@
 importer="wav"
 type="AudioStreamWAV"
 uid="uid://brd027dsmjtpx"
-path="res://.godot/imported/skill.wav-6698b165984dc5e7665d8103034e13ac.sample"
+path="res://.godot/imported/skill.wav-631bb2ca802324b4910a97b1046b18f7.sample"
 
 [deps]
 
-source_file="res://assets/prototype/audio/sfx/skill.wav"
-dest_files=["res://.godot/imported/skill.wav-6698b165984dc5e7665d8103034e13ac.sample"]
+source_file="res://assets/assets/prototype/audio/sfx/skill.wav"
+dest_files=["res://.godot/imported/skill.wav-631bb2ca802324b4910a97b1046b18f7.sample"]
 
 [params]
 

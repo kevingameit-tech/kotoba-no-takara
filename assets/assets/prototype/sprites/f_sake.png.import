@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://clh4nwos8tjok"
-path="res://.godot/imported/f_sake.png-91b463720b4be729a832487eea5859bc.ctex"
+path="res://.godot/imported/f_sake.png-bcb75b01f9f918e9a0cc5537b9a8903c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/prototype/sprites/f_sake.png"
-dest_files=["res://.godot/imported/f_sake.png-91b463720b4be729a832487eea5859bc.ctex"]
+source_file="res://assets/assets/prototype/sprites/f_sake.png"
+dest_files=["res://.godot/imported/f_sake.png-bcb75b01f9f918e9a0cc5537b9a8903c.ctex"]
 
 [params]
 

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://vcswwpflxspg"
-path="res://.godot/imported/kitsune.png-18d28dfb468d906401b41e93b98b06e6.ctex"
+path="res://.godot/imported/kitsune.png-31eb755da392ab4e33f505732e57a0b0.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/prototype/sprites/hd/kitsune.png"
-dest_files=["res://.godot/imported/kitsune.png-18d28dfb468d906401b41e93b98b06e6.ctex"]
+source_file="res://assets/assets/prototype/sprites/hd/kitsune.png"
+dest_files=["res://.godot/imported/kitsune.png-31eb755da392ab4e33f505732e57a0b0.ctex"]
 
 [params]
 

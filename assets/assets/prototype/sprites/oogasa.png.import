@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dwcrpkabo7vxv"
-path="res://.godot/imported/oogasa.png-865a403b7f43d5ca829cc72089f46f92.ctex"
+path="res://.godot/imported/oogasa.png-b8eb5773b9aea4c3086e156cedf6336b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/prototype/sprites/oogasa.png"
-dest_files=["res://.godot/imported/oogasa.png-865a403b7f43d5ca829cc72089f46f92.ctex"]
+source_file="res://assets/assets/prototype/sprites/oogasa.png"
+dest_files=["res://.godot/imported/oogasa.png-b8eb5773b9aea4c3086e156cedf6336b.ctex"]
 
 [params]
 

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://csj48esy2688d"
-path="res://.godot/imported/neko.png-7a8059535af25c0817473a3e407b2ac2.ctex"
+path="res://.godot/imported/neko.png-f5a1503d8d52bebfd5c8d83b11e2fbfe.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/prototype/sprites/hd/neko.png"
-dest_files=["res://.godot/imported/neko.png-7a8059535af25c0817473a3e407b2ac2.ctex"]
+source_file="res://assets/assets/prototype/sprites/hd/neko.png"
+dest_files=["res://.godot/imported/neko.png-f5a1503d8d52bebfd5c8d83b11e2fbfe.ctex"]
 
 [params]
 

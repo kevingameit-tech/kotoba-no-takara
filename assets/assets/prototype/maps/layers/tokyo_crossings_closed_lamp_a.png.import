@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://csvkq7bysgw20"
-path="res://.godot/imported/tokyo_crossings_closed_lamp_a.png-8b063f66829313b0c3c150557cfc0f2c.ctex"
+path="res://.godot/imported/tokyo_crossings_closed_lamp_a.png-643b29e8c4c2b562ba8ad7cbe22d0f45.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/prototype/maps/layers/tokyo_crossings_closed_lamp_a.png"
-dest_files=["res://.godot/imported/tokyo_crossings_closed_lamp_a.png-8b063f66829313b0c3c150557cfc0f2c.ctex"]
+source_file="res://assets/assets/prototype/maps/layers/tokyo_crossings_closed_lamp_a.png"
+dest_files=["res://.godot/imported/tokyo_crossings_closed_lamp_a.png-643b29e8c4c2b562ba8ad7cbe22d0f45.ctex"]
 
 [params]
 

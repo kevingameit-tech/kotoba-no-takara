@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dn4xud0yobf5o"
-path="res://.godot/imported/f_iwashi.png-a8c2e8300558cedce7ac6802bf46e117.ctex"
+path="res://.godot/imported/f_iwashi.png-9f69feb333976e8a70e55d2a98178db9.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/prototype/sprites/f_iwashi.png"
-dest_files=["res://.godot/imported/f_iwashi.png-a8c2e8300558cedce7ac6802bf46e117.ctex"]
+source_file="res://assets/assets/prototype/sprites/f_iwashi.png"
+dest_files=["res://.godot/imported/f_iwashi.png-9f69feb333976e8a70e55d2a98178db9.ctex"]
 
 [params]
 

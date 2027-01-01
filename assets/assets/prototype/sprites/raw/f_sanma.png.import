@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dslyoy6pdoju6"
-path="res://.godot/imported/f_sanma.png-0bacd183c42fdf62bd1de42788f03dbd.ctex"
+path="res://.godot/imported/f_sanma.png-79f3c7a3144e13b8272e5572ad4759b9.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/prototype/sprites/raw/f_sanma.png"
-dest_files=["res://.godot/imported/f_sanma.png-0bacd183c42fdf62bd1de42788f03dbd.ctex"]
+source_file="res://assets/assets/prototype/sprites/raw/f_sanma.png"
+dest_files=["res://.godot/imported/f_sanma.png-79f3c7a3144e13b8272e5572ad4759b9.ctex"]
 
 [params]
 

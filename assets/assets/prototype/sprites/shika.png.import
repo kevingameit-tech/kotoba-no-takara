@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://b5sobykfvasd6"
-path="res://.godot/imported/shika.png-159226dfadf2e33d4aa281e640d45d4c.ctex"
+path="res://.godot/imported/shika.png-8951740b3db615804fbc1e5fa9ea9f2a.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/prototype/sprites/shika.png"
-dest_files=["res://.godot/imported/shika.png-159226dfadf2e33d4aa281e640d45d4c.ctex"]
+source_file="res://assets/assets/prototype/sprites/shika.png"
+dest_files=["res://.godot/imported/shika.png-8951740b3db615804fbc1e5fa9ea9f2a.ctex"]
 
 [params]
 

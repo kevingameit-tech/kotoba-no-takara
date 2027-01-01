@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://b211fgi5fd700"
-path="res://.godot/imported/hato.png-9234a844383948754e6c686f8c87090c.ctex"
+path="res://.godot/imported/hato.png-a4a19c85d43fe74481a25a22ae47bf78.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/prototype/sprites/hato.png"
-dest_files=["res://.godot/imported/hato.png-9234a844383948754e6c686f8c87090c.ctex"]
+source_file="res://assets/assets/prototype/sprites/hato.png"
+dest_files=["res://.godot/imported/hato.png-a4a19c85d43fe74481a25a22ae47bf78.ctex"]
 
 [params]
 

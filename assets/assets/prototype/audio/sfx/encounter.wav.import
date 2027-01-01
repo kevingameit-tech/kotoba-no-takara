@@ -3,12 +3,12 @@
 importer="wav"
 type="AudioStreamWAV"
 uid="uid://bxvnror2n7bvg"
-path="res://.godot/imported/encounter.wav-3c731d20e1ab923d6406cd1a2958583b.sample"
+path="res://.godot/imported/encounter.wav-8931392b10d361ae26abdb061d08b3cc.sample"
 
 [deps]
 
-source_file="res://assets/prototype/audio/sfx/encounter.wav"
-dest_files=["res://.godot/imported/encounter.wav-3c731d20e1ab923d6406cd1a2958583b.sample"]
+source_file="res://assets/assets/prototype/audio/sfx/encounter.wav"
+dest_files=["res://.godot/imported/encounter.wav-8931392b10d361ae26abdb061d08b3cc.sample"]
 
 [params]
 

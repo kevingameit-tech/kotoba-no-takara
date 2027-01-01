@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dsbvs1wbu4t70"
-path="res://.godot/imported/shop_obaa_ground.png-b38d1691e1721c7b9d0bb58f3fcbccd1.ctex"
+path="res://.godot/imported/shop_obaa_ground.png-82dd2ef3876e4aad36e7150ca4b40156.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/prototype/maps/layers/shop_obaa_ground.png"
-dest_files=["res://.godot/imported/shop_obaa_ground.png-b38d1691e1721c7b9d0bb58f3fcbccd1.ctex"]
+source_file="res://assets/assets/prototype/maps/layers/shop_obaa_ground.png"
+dest_files=["res://.godot/imported/shop_obaa_ground.png-82dd2ef3876e4aad36e7150ca4b40156.ctex"]
 
 [params]
 

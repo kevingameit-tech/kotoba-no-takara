@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cvoknn5g664nn"
-path="res://.godot/imported/p_down_1.png-2c6c86869dce82798f731a21be3dd3e4.ctex"
+path="res://.godot/imported/p_down_1.png-9076d8271cc670572c5f7aa1043b4fc7.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/prototype/sprites/hero_variants/gear_mugiwara/p_down_1.png"
-dest_files=["res://.godot/imported/p_down_1.png-2c6c86869dce82798f731a21be3dd3e4.ctex"]
+source_file="res://assets/assets/prototype/sprites/hero_variants/gear_mugiwara/p_down_1.png"
+dest_files=["res://.godot/imported/p_down_1.png-9076d8271cc670572c5f7aa1043b4fc7.ctex"]
 
 [params]
 

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dkxj0tsls03mw"
-path="res://.godot/imported/hitotsume.png-308a9ce82d402074a2cef76bea85b307.ctex"
+path="res://.godot/imported/hitotsume.png-3944e8e3201303cf28c6f663a2e10347.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/prototype/sprites/hd/hitotsume.png"
-dest_files=["res://.godot/imported/hitotsume.png-308a9ce82d402074a2cef76bea85b307.ctex"]
+source_file="res://assets/assets/prototype/sprites/hd/hitotsume.png"
+dest_files=["res://.godot/imported/hitotsume.png-3944e8e3201303cf28c6f663a2e10347.ctex"]
 
 [params]
 

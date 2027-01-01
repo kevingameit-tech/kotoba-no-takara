@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://r82m8i12rx1c"
-path="res://.godot/imported/hills.png-993212af62f0c21269bc4491c1d335cf.ctex"
+path="res://.godot/imported/hills.png-121b72dbd37af4244b0298813340cf0f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/prototype/scenes/x4/hills.png"
-dest_files=["res://.godot/imported/hills.png-993212af62f0c21269bc4491c1d335cf.ctex"]
+source_file="res://assets/assets/prototype/scenes/x4/hills.png"
+dest_files=["res://.godot/imported/hills.png-121b72dbd37af4244b0298813340cf0f.ctex"]
 
 [params]
 

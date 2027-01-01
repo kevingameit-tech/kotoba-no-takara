@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dxrda2h0cosd2"
-path="res://.godot/imported/tokyo_objects_letters_stolen.png-0a94d327a9604e75000c02089c09623b.ctex"
+path="res://.godot/imported/tokyo_objects_letters_stolen.png-22cba02b6923f2b4266951e11d0a939f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/prototype/maps/layers/tokyo_objects_letters_stolen.png"
-dest_files=["res://.godot/imported/tokyo_objects_letters_stolen.png-0a94d327a9604e75000c02089c09623b.ctex"]
+source_file="res://assets/assets/prototype/maps/layers/tokyo_objects_letters_stolen.png"
+dest_files=["res://.godot/imported/tokyo_objects_letters_stolen.png-22cba02b6923f2b4266951e11d0a939f.ctex"]
 
 [params]
 

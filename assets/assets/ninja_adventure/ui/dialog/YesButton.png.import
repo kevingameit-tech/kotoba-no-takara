@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bnnsfombksd04"
-path="res://.godot/imported/YesButton.png-df62d2cc6cd7543f449ad1b3ff41840b.ctex"
+path="res://.godot/imported/YesButton.png-05a0ed80ef76061f17a7880dd3dc2f19.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/ninja_adventure/ui/dialog/YesButton.png"
-dest_files=["res://.godot/imported/YesButton.png-df62d2cc6cd7543f449ad1b3ff41840b.ctex"]
+source_file="res://assets/assets/ninja_adventure/ui/dialog/YesButton.png"
+dest_files=["res://.godot/imported/YesButton.png-05a0ed80ef76061f17a7880dd3dc2f19.ctex"]
 
 [params]
 

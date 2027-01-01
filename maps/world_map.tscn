@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://dta5s8mypnejk"]
 
 [ext_resource type="Texture2D" uid="uid://clwe08dkg68r2" path="res://assets/assets/prototype/maps/world.png" id="1_y7li3"]
-[ext_resource type="PackedScene" uid="uid://c0ud0ckxqp6l0" path="res://caractere/character_body.tscn" id="2_51nvh"]
+[ext_resource type="PackedScene" uid="uid://c0ud0ckxqp6l0" path="res://characters/character_body.tscn" id="2_51nvh"]
 [ext_resource type="Texture2D" uid="uid://bmllthcvbw4r8" path="res://assets/assets/prototype/sprites/kappa.png" id="3_myy60"]
 [ext_resource type="PackedScene" uid="uid://d3rj2ia07t6v4" path="res://mecanici/schimbare_scene.tscn" id="4_8gasl"]
 
@@ -16321,6 +16321,7 @@ size = Vector2(2064, 8)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_border_v"]
 size = Vector2(8, 1552)
+
 [node name="world_map" type="Node2D" unique_id=1341042915]
 
 [node name="TileMap" type="TileMap" parent="." unique_id=1048005576]
@@ -16360,17 +16361,17 @@ scale = Vector2(0.13810483, 0.12472482)
 next_scene_path = "uid://diwncw0mkdi2c"
 player = NodePath("../../TileMap/CharacterBody")
 
-[node name="Doors" type="Node" parent="."]
+[node name="Doors" type="Node" parent="." unique_id=1752723286]
 
-[node name="gate_kyoto_15_52" parent="Doors" node_paths=PackedStringArray("player") instance=ExtResource("4_8gasl")]
+[node name="gate_kyoto_15_52" parent="Doors" unique_id=816419069 node_paths=PackedStringArray("player") instance=ExtResource("4_8gasl")]
 position = Vector2(-792, -8)
 scale = Vector2(0.067039, 0.08)
-next_scene_path = "res://maps/map_2.tscn"
+next_scene_path = "res://maps/nara.tscn"
 player = NodePath("../../TileMap/CharacterBody")
 has_spawn_pos = true
 spawn_pos = Vector2(-8, 216)
 
-[node name="gate_nara_15_62" parent="Doors" node_paths=PackedStringArray("player") instance=ExtResource("4_8gasl")]
+[node name="gate_nara_15_62" parent="Doors" unique_id=884029919 node_paths=PackedStringArray("player") instance=ExtResource("4_8gasl")]
 position = Vector2(-792, 152)
 scale = Vector2(0.067039, 0.08)
 next_scene_path = "res://maps/nara.tscn"
@@ -16378,7 +16379,7 @@ player = NodePath("../../TileMap/CharacterBody")
 has_spawn_pos = true
 spawn_pos = Vector2(328, 488)
 
-[node name="gate_onsen_36_41" parent="Doors" node_paths=PackedStringArray("player") instance=ExtResource("4_8gasl")]
+[node name="gate_onsen_36_41" parent="Doors" unique_id=717612882 node_paths=PackedStringArray("player") instance=ExtResource("4_8gasl")]
 position = Vector2(-456, -184)
 scale = Vector2(0.067039, 0.08)
 next_scene_path = "res://maps/onsen.tscn"
@@ -16386,7 +16387,7 @@ player = NodePath("../../TileMap/CharacterBody")
 has_spawn_pos = true
 spawn_pos = Vector2(216, 296)
 
-[node name="gate_fishing_60_73" parent="Doors" node_paths=PackedStringArray("player") instance=ExtResource("4_8gasl")]
+[node name="gate_fishing_60_73" parent="Doors" unique_id=697714628 node_paths=PackedStringArray("player") instance=ExtResource("4_8gasl")]
 position = Vector2(-72, 328)
 scale = Vector2(0.067039, 0.08)
 next_scene_path = "res://maps/fishing.tscn"
@@ -16394,7 +16395,7 @@ player = NodePath("../../TileMap/CharacterBody")
 has_spawn_pos = true
 spawn_pos = Vector2(232, 24)
 
-[node name="gate_fishing_60_77" parent="Doors" node_paths=PackedStringArray("player") instance=ExtResource("4_8gasl")]
+[node name="gate_fishing_60_77" parent="Doors" unique_id=130745174 node_paths=PackedStringArray("player") instance=ExtResource("4_8gasl")]
 position = Vector2(-72, 392)
 scale = Vector2(0.067039, 0.08)
 next_scene_path = "res://maps/fishing.tscn"
@@ -16402,7 +16403,7 @@ player = NodePath("../../TileMap/CharacterBody")
 has_spawn_pos = true
 spawn_pos = Vector2(232, 24)
 
-[node name="gate_tokyo_66_52" parent="Doors" node_paths=PackedStringArray("player") instance=ExtResource("4_8gasl")]
+[node name="gate_tokyo_66_52" parent="Doors" unique_id=1626337824 node_paths=PackedStringArray("player") instance=ExtResource("4_8gasl")]
 position = Vector2(24, -8)
 scale = Vector2(0.067039, 0.08)
 next_scene_path = "res://maps/map_1.tscn"
@@ -16410,20 +16411,20 @@ player = NodePath("../../TileMap/CharacterBody")
 has_spawn_pos = true
 spawn_pos = Vector2(8, 328)
 
-[node name="BorderBlockers" type="StaticBody2D" parent="."]
+[node name="BorderBlockers" type="StaticBody2D" parent="." unique_id=1220350599]
 
-[node name="Top" type="CollisionShape2D" parent="BorderBlockers"]
+[node name="Top" type="CollisionShape2D" parent="BorderBlockers" unique_id=1786323613]
 position = Vector2(-16, -852)
 shape = SubResource("RectangleShape2D_border_h")
 
-[node name="Bottom" type="CollisionShape2D" parent="BorderBlockers"]
+[node name="Bottom" type="CollisionShape2D" parent="BorderBlockers" unique_id=1276336732]
 position = Vector2(-16, 692)
 shape = SubResource("RectangleShape2D_border_h")
 
-[node name="Left" type="CollisionShape2D" parent="BorderBlockers"]
+[node name="Left" type="CollisionShape2D" parent="BorderBlockers" unique_id=668559011]
 position = Vector2(-1044, -80)
 shape = SubResource("RectangleShape2D_border_v")
 
-[node name="Right" type="CollisionShape2D" parent="BorderBlockers"]
+[node name="Right" type="CollisionShape2D" parent="BorderBlockers" unique_id=1104116211]
 position = Vector2(1012, -80)
 shape = SubResource("RectangleShape2D_border_v")

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dbfi5e5bd11oi"
-path="res://.godot/imported/kodama.png-a6825f0b46be72b554e54e5fa5b97fbb.ctex"
+path="res://.godot/imported/kodama.png-4935955b5e9ac02a5fc9e948094b7d4a.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/prototype/sprites/hd/kodama.png"
-dest_files=["res://.godot/imported/kodama.png-a6825f0b46be72b554e54e5fa5b97fbb.ctex"]
+source_file="res://assets/assets/prototype/sprites/hd/kodama.png"
+dest_files=["res://.godot/imported/kodama.png-4935955b5e9ac02a5fc9e948094b7d4a.ctex"]
 
 [params]
 

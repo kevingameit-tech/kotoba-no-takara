@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://d00phdrsbeett"
-path="res://.godot/imported/salaryman2.png-f4ee6542e64bd987b0f2471eafe316b6.ctex"
+path="res://.godot/imported/salaryman2.png-f1531e31c3157d440a4a4de1d6c31a1e.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/prototype/sprites/hd/salaryman2.png"
-dest_files=["res://.godot/imported/salaryman2.png-f4ee6542e64bd987b0f2471eafe316b6.ctex"]
+source_file="res://assets/assets/prototype/sprites/hd/salaryman2.png"
+dest_files=["res://.godot/imported/salaryman2.png-f1531e31c3157d440a4a4de1d6c31a1e.ctex"]
 
 [params]
 

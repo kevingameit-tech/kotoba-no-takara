@@ -3,12 +3,12 @@
 importer="wav"
 type="AudioStreamWAV"
 uid="uid://bvowt4a5ak6l4"
-path="res://.godot/imported/sparkle.wav-794f59db45fceb16e983ea70e134bd72.sample"
+path="res://.godot/imported/sparkle.wav-b39147bd5ce7f6e1df2e7e34764d3466.sample"
 
 [deps]
 
-source_file="res://assets/prototype/audio/sfx/sparkle.wav"
-dest_files=["res://.godot/imported/sparkle.wav-794f59db45fceb16e983ea70e134bd72.sample"]
+source_file="res://assets/assets/prototype/audio/sfx/sparkle.wav"
+dest_files=["res://.godot/imported/sparkle.wav-b39147bd5ce7f6e1df2e7e34764d3466.sample"]
 
 [params]
 

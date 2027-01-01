@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://c0ud0ckxqp6l0"]
 
-[ext_resource type="Script" uid="uid://bhaxn6ygr5we4" path="res://caractere/character_body.gd" id="1_2tym1"]
+[ext_resource type="Script" uid="uid://bhaxn6ygr5we4" path="res://characters/character_body.gd" id="1_2tym1"]
 [ext_resource type="Texture2D" uid="uid://dmg7jha53tqa8" path="res://assets/assets/prototype/sprites/hero_variants/gear_gakuran/p_down_0.png" id="1_7lc58"]
 [ext_resource type="Texture2D" uid="uid://n76v6ke54p0p" path="res://assets/assets/prototype/sprites/hero_variants/gear_gakuran/p_down_1.png" id="2_2tym1"]
 [ext_resource type="Texture2D" uid="uid://2rs5ctmta8qa" path="res://assets/assets/prototype/sprites/hero_variants/gear_gakuran/p_down_2.png" id="3_2225c"]
@@ -13,7 +13,6 @@
 [ext_resource type="Texture2D" uid="uid://n87w2ksnairc" path="res://assets/assets/prototype/sprites/hero_variants/gear_gakuran/p_up_0.png" id="10_53jr5"]
 [ext_resource type="Texture2D" uid="uid://ynivh1e57qqy" path="res://assets/assets/prototype/sprites/hero_variants/gear_gakuran/p_up_1.png" id="11_7e1ag"]
 [ext_resource type="Texture2D" uid="uid://cxcbcvy5j5ksf" path="res://assets/assets/prototype/sprites/hero_variants/gear_gakuran/p_up_2.png" id="12_3n8rs"]
-[ext_resource type="Texture2D" uid="uid://cgrbjk3fnmepr" path="res://icon.svg" id="14_2225c"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_edd3m"]
 animations = [{
@@ -87,18 +86,5 @@ position = Vector2(0, -1)
 sprite_frames = SubResource("SpriteFrames_edd3m")
 animation = &"UP"
 
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=899757680]
-visible = false
-texture_filter = 1
-position = Vector2(0, -4.0000005)
-scale = Vector2(4.2704487, 5.3155746)
-texture = ExtResource("1_7lc58")
-
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=745991670]
 shape = SubResource("CapsuleShape2D_p84rs")
-
-[node name="pfoa" type="Sprite2D" parent="." unique_id=950515264]
-modulate = Color(17.99419, 18.892157, 0, 1)
-position = Vector2(4.000001, -6)
-scale = Vector2(0.015625002, 0.04817709)
-texture = ExtResource("14_2225c")

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bkoqhwvo36imu"
-path="res://.godot/imported/nine_path_panel_disabled.png-c322c2e2ef513bb01f358c0974e87fde.ctex"
+path="res://.godot/imported/nine_path_panel_disabled.png-dfc44fcbbb2c2a3fb04c8dc47b2dd885.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/ninja_adventure/ui/theme_wood/nine_path_panel_disabled.png"
-dest_files=["res://.godot/imported/nine_path_panel_disabled.png-c322c2e2ef513bb01f358c0974e87fde.ctex"]
+source_file="res://assets/assets/ninja_adventure/ui/theme_wood/nine_path_panel_disabled.png"
+dest_files=["res://.godot/imported/nine_path_panel_disabled.png-dfc44fcbbb2c2a3fb04c8dc47b2dd885.ctex"]
 
 [params]
 

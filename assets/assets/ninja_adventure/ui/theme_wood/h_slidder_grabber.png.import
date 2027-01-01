@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://ngc3deiii1d4"
-path="res://.godot/imported/h_slidder_grabber.png-bb22c1e5aa2a067add46ffbe89a10062.ctex"
+path="res://.godot/imported/h_slidder_grabber.png-ff0c87e961a48f49e6ddc6e717ccc489.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/ninja_adventure/ui/theme_wood/h_slidder_grabber.png"
-dest_files=["res://.godot/imported/h_slidder_grabber.png-bb22c1e5aa2a067add46ffbe89a10062.ctex"]
+source_file="res://assets/assets/ninja_adventure/ui/theme_wood/h_slidder_grabber.png"
+dest_files=["res://.godot/imported/h_slidder_grabber.png-ff0c87e961a48f49e6ddc6e717ccc489.ctex"]
 
 [params]
 

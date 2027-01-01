@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bbcek1chlpxty"
-path="res://.godot/imported/heart.png-d50365e5bf6a1cc724a0b726208e0453.ctex"
+path="res://.godot/imported/heart.png-20e67f39b58b6c632dc1c3e57ece3c4f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/prototype/sprites/hd/heart.png"
-dest_files=["res://.godot/imported/heart.png-d50365e5bf6a1cc724a0b726208e0453.ctex"]
+source_file="res://assets/assets/prototype/sprites/hd/heart.png"
+dest_files=["res://.godot/imported/heart.png-20e67f39b58b6c632dc1c3e57ece3c4f.ctex"]
 
 [params]
 

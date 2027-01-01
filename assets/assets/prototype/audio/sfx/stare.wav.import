@@ -3,12 +3,12 @@
 importer="wav"
 type="AudioStreamWAV"
 uid="uid://bq4x1o4m46m5"
-path="res://.godot/imported/stare.wav-ce5dde13fe64034f69abc0a032951813.sample"
+path="res://.godot/imported/stare.wav-4d775e6c7c3f9acd3c8bbba6e96b4a61.sample"
 
 [deps]
 
-source_file="res://assets/prototype/audio/sfx/stare.wav"
-dest_files=["res://.godot/imported/stare.wav-ce5dde13fe64034f69abc0a032951813.sample"]
+source_file="res://assets/assets/prototype/audio/sfx/stare.wav"
+dest_files=["res://.godot/imported/stare.wav-4d775e6c7c3f9acd3c8bbba6e96b4a61.sample"]
 
 [params]
 

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bhe1vut0uf43f"
-path="res://.godot/imported/beach.png-df539486796c4bf749afb307305308c9.ctex"
+path="res://.godot/imported/beach.png-ac04f125f2e7e2c7f249b06f58e6e7b6.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/prototype/scenes/beach.png"
-dest_files=["res://.godot/imported/beach.png-df539486796c4bf749afb307305308c9.ctex"]
+source_file="res://assets/assets/prototype/scenes/beach.png"
+dest_files=["res://.godot/imported/beach.png-ac04f125f2e7e2c7f249b06f58e6e7b6.ctex"]
 
 [params]
 

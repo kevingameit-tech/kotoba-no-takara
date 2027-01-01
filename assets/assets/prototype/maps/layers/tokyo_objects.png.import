@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bo61d2nxmssap"
-path="res://.godot/imported/tokyo_objects.png-dea24dc9a29fdd9903895ab6a6a7d1f7.ctex"
+path="res://.godot/imported/tokyo_objects.png-41d82ddbac75bb59271d30c7d160f59b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/prototype/maps/layers/tokyo_objects.png"
-dest_files=["res://.godot/imported/tokyo_objects.png-dea24dc9a29fdd9903895ab6a6a7d1f7.ctex"]
+source_file="res://assets/assets/prototype/maps/layers/tokyo_objects.png"
+dest_files=["res://.godot/imported/tokyo_objects.png-41d82ddbac75bb59271d30c7d160f59b.ctex"]
 
 [params]
 

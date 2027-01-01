@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://by0i5dmodbc0l"
-path="res://.godot/imported/p_right_2.png-9a8cb49a46019a89bc66ba8896b3187b.ctex"
+path="res://.godot/imported/p_right_2.png-fc3b84dc00b2cf9f51d6b8064837aff7.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/prototype/sprites/hero_variants/gear_yukata/p_right_2.png"
-dest_files=["res://.godot/imported/p_right_2.png-9a8cb49a46019a89bc66ba8896b3187b.ctex"]
+source_file="res://assets/assets/prototype/sprites/hero_variants/gear_yukata/p_right_2.png"
+dest_files=["res://.godot/imported/p_right_2.png-fc3b84dc00b2cf9f51d6b8064837aff7.ctex"]
 
 [params]
 

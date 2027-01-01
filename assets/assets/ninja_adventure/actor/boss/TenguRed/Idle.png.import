@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://71wfrk0wpudk"
-path="res://.godot/imported/Idle.png-cc5ebf8d51188e0500fd2301db4db049.ctex"
+path="res://.godot/imported/Idle.png-be5c35904a411a7141c044744e53f8c7.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/ninja_adventure/actor/boss/TenguRed/Idle.png"
-dest_files=["res://.godot/imported/Idle.png-cc5ebf8d51188e0500fd2301db4db049.ctex"]
+source_file="res://assets/assets/ninja_adventure/actor/boss/TenguRed/Idle.png"
+dest_files=["res://.godot/imported/Idle.png-be5c35904a411a7141c044744e53f8c7.ctex"]
 
 [params]
 

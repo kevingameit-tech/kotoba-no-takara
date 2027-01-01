@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://ny1ry76r8qm7"
-path="res://.godot/imported/f_ika.png-e176955bc34a73702fe7fef5f811bf86.ctex"
+path="res://.godot/imported/f_ika.png-757bcf6d6235ba8757c8e06c457cd1be.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/prototype/sprites/hd/f_ika.png"
-dest_files=["res://.godot/imported/f_ika.png-e176955bc34a73702fe7fef5f811bf86.ctex"]
+source_file="res://assets/assets/prototype/sprites/hd/f_ika.png"
+dest_files=["res://.godot/imported/f_ika.png-757bcf6d6235ba8757c8e06c457cd1be.ctex"]
 
 [params]
 

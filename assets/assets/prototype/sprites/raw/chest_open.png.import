@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bqaio7pr7lnqt"
-path="res://.godot/imported/chest_open.png-6536b41a8f98ec1a8767f339d26a8977.ctex"
+path="res://.godot/imported/chest_open.png-18ac18cfa672996883aa5a18a6e6bdc3.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/prototype/sprites/raw/chest_open.png"
-dest_files=["res://.godot/imported/chest_open.png-6536b41a8f98ec1a8767f339d26a8977.ctex"]
+source_file="res://assets/assets/prototype/sprites/raw/chest_open.png"
+dest_files=["res://.godot/imported/chest_open.png-18ac18cfa672996883aa5a18a6e6bdc3.ctex"]
 
 [params]
 

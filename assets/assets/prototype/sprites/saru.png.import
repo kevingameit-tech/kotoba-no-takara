@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://c1uea8kv0n3hu"
-path="res://.godot/imported/saru.png-aaa6551e4766dc04a11678ead268d08c.ctex"
+path="res://.godot/imported/saru.png-e800195dcc85b8523e873d5aaa19ad88.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/prototype/sprites/saru.png"
-dest_files=["res://.godot/imported/saru.png-aaa6551e4766dc04a11678ead268d08c.ctex"]
+source_file="res://assets/assets/prototype/sprites/saru.png"
+dest_files=["res://.godot/imported/saru.png-e800195dcc85b8523e873d5aaa19ad88.ctex"]
 
 [params]
 

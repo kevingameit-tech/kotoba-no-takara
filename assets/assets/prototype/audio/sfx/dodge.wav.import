@@ -3,12 +3,12 @@
 importer="wav"
 type="AudioStreamWAV"
 uid="uid://cj2rjkni6fgoo"
-path="res://.godot/imported/dodge.wav-19c3e12d5bf14d2c352cb282be4f6511.sample"
+path="res://.godot/imported/dodge.wav-fb2bba08e00ce927d3070068e5088d77.sample"
 
 [deps]
 
-source_file="res://assets/prototype/audio/sfx/dodge.wav"
-dest_files=["res://.godot/imported/dodge.wav-19c3e12d5bf14d2c352cb282be4f6511.sample"]
+source_file="res://assets/assets/prototype/audio/sfx/dodge.wav"
+dest_files=["res://.godot/imported/dodge.wav-fb2bba08e00ce927d3070068e5088d77.sample"]
 
 [params]
 

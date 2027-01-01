@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cc1q0bt217g5o"
-path="res://.godot/imported/Faceset.png-f3da0e7e870aa5e7309348f736f53c59.ctex"
+path="res://.godot/imported/Faceset.png-7d2985cfe67c4d4a82290fe7378912c7.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/ninja_adventure/actor/character/Princess/Faceset.png"
-dest_files=["res://.godot/imported/Faceset.png-f3da0e7e870aa5e7309348f736f53c59.ctex"]
+source_file="res://assets/assets/ninja_adventure/actor/character/Princess/Faceset.png"
+dest_files=["res://.godot/imported/Faceset.png-7d2985cfe67c4d4a82290fe7378912c7.ctex"]
 
 [params]
 

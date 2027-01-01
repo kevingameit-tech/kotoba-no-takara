@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://c03cb3g6p7jxj"
-path="res://.godot/imported/SpriteSheet.png-99135ffdd6b43f34698256513b958313.ctex"
+path="res://.godot/imported/SpriteSheet.png-ead3cd3f31aa4e2b09581b3e80d0fc43.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/ninja_adventure/actor/character/OldWoman/SpriteSheet.png"
-dest_files=["res://.godot/imported/SpriteSheet.png-99135ffdd6b43f34698256513b958313.ctex"]
+source_file="res://assets/assets/ninja_adventure/actor/character/OldWoman/SpriteSheet.png"
+dest_files=["res://.godot/imported/SpriteSheet.png-ead3cd3f31aa4e2b09581b3e80d0fc43.ctex"]
 
 [params]
 

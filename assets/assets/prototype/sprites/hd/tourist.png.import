@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cmtojbba4eplr"
-path="res://.godot/imported/tourist.png-13fee6d27894b4ba99ad9f9437c40fb8.ctex"
+path="res://.godot/imported/tourist.png-a6d49382c890ff187f32f968ad2b1148.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/prototype/sprites/hd/tourist.png"
-dest_files=["res://.godot/imported/tourist.png-13fee6d27894b4ba99ad9f9437c40fb8.ctex"]
+source_file="res://assets/assets/prototype/sprites/hd/tourist.png"
+dest_files=["res://.godot/imported/tourist.png-a6d49382c890ff187f32f968ad2b1148.ctex"]
 
 [params]
 

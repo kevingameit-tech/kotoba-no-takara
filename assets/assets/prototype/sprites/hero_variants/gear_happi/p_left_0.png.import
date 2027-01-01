@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bskcwmprxom0v"
-path="res://.godot/imported/p_left_0.png-d59ebed980d5e53398be8bcdfd18503a.ctex"
+path="res://.godot/imported/p_left_0.png-8a548dbd64b5d0c70eba612111beaa4e.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/prototype/sprites/hero_variants/gear_happi/p_left_0.png"
-dest_files=["res://.godot/imported/p_left_0.png-d59ebed980d5e53398be8bcdfd18503a.ctex"]
+source_file="res://assets/assets/prototype/sprites/hero_variants/gear_happi/p_left_0.png"
+dest_files=["res://.godot/imported/p_left_0.png-8a548dbd64b5d0c70eba612111beaa4e.ctex"]
 
 [params]
 

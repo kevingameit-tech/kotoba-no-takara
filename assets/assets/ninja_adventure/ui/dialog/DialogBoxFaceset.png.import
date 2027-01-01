@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cgo8u6bruyu00"
-path="res://.godot/imported/DialogBoxFaceset.png-cb03b1f54efcdeb81b504af694af1dea.ctex"
+path="res://.godot/imported/DialogBoxFaceset.png-073cd21d82092af17b3d45396babd3fe.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/ninja_adventure/ui/dialog/DialogBoxFaceset.png"
-dest_files=["res://.godot/imported/DialogBoxFaceset.png-cb03b1f54efcdeb81b504af694af1dea.ctex"]
+source_file="res://assets/assets/ninja_adventure/ui/dialog/DialogBoxFaceset.png"
+dest_files=["res://.godot/imported/DialogBoxFaceset.png-073cd21d82092af17b3d45396babd3fe.ctex"]
 
 [params]
 

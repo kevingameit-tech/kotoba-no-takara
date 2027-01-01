@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://b1haqb3i5dnla"
-path="res://.godot/imported/temple_objects.png-aca3cee99643126e9d3795fe6404e0f5.ctex"
+path="res://.godot/imported/temple_objects.png-c644698d88712154de4fc749e3df6f81.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/prototype/maps/layers/temple_objects.png"
-dest_files=["res://.godot/imported/temple_objects.png-aca3cee99643126e9d3795fe6404e0f5.ctex"]
+source_file="res://assets/assets/prototype/maps/layers/temple_objects.png"
+dest_files=["res://.godot/imported/temple_objects.png-c644698d88712154de4fc749e3df6f81.ctex"]
 
 [params]
 

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bxy2iqikh1bud"
-path="res://.godot/imported/p_right_0.png-dc070f34982a34e53734b85b618dde40.ctex"
+path="res://.godot/imported/p_right_0.png-eb01af79b0a8856f90be2e87f0423780.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/prototype/sprites/hero_variants/gear_gakuran/p_right_0.png"
-dest_files=["res://.godot/imported/p_right_0.png-dc070f34982a34e53734b85b618dde40.ctex"]
+source_file="res://assets/assets/prototype/sprites/hero_variants/gear_gakuran/p_right_0.png"
+dest_files=["res://.godot/imported/p_right_0.png-eb01af79b0a8856f90be2e87f0423780.ctex"]
 
 [params]
 

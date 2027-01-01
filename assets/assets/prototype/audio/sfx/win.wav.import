@@ -3,12 +3,12 @@
 importer="wav"
 type="AudioStreamWAV"
 uid="uid://0rarhu03d5u2"
-path="res://.godot/imported/win.wav-74637132e7ee322447c0e35c27a72511.sample"
+path="res://.godot/imported/win.wav-cbe43e8a5dc11550120ff02cf630dd51.sample"
 
 [deps]
 
-source_file="res://assets/prototype/audio/sfx/win.wav"
-dest_files=["res://.godot/imported/win.wav-74637132e7ee322447c0e35c27a72511.sample"]
+source_file="res://assets/assets/prototype/audio/sfx/win.wav"
+dest_files=["res://.godot/imported/win.wav-cbe43e8a5dc11550120ff02cf630dd51.sample"]
 
 [params]
 

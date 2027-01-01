@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cr7raoaxwgc13"
-path="res://.godot/imported/shop_flower_objects.png-b488a3ff183461fd1f4476d29823c222.ctex"
+path="res://.godot/imported/shop_flower_objects.png-b709412884dd742b7bdd33a0931f8111.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/prototype/maps/layers/shop_flower_objects.png"
-dest_files=["res://.godot/imported/shop_flower_objects.png-b488a3ff183461fd1f4476d29823c222.ctex"]
+source_file="res://assets/assets/prototype/maps/layers/shop_flower_objects.png"
+dest_files=["res://.godot/imported/shop_flower_objects.png-b709412884dd742b7bdd33a0931f8111.ctex"]
 
 [params]
 

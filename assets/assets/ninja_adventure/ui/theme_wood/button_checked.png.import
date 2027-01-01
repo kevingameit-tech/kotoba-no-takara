@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://c62dvd06hqq6e"
-path="res://.godot/imported/button_checked.png-e63e90334e9f42718cef39c44d31e6f6.ctex"
+path="res://.godot/imported/button_checked.png-0c299eb14f511951491d1c9f7d3c1c41.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/ninja_adventure/ui/theme_wood/button_checked.png"
-dest_files=["res://.godot/imported/button_checked.png-e63e90334e9f42718cef39c44d31e6f6.ctex"]
+source_file="res://assets/assets/ninja_adventure/ui/theme_wood/button_checked.png"
+dest_files=["res://.godot/imported/button_checked.png-0c299eb14f511951491d1c9f7d3c1c41.ctex"]
 
 [params]
 

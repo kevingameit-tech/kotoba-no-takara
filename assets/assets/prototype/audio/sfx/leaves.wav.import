@@ -3,12 +3,12 @@
 importer="wav"
 type="AudioStreamWAV"
 uid="uid://ijo4xf8a7txt"
-path="res://.godot/imported/leaves.wav-bc3903da8b5aa3968406d2f8097a41c5.sample"
+path="res://.godot/imported/leaves.wav-a643d0c39e5d484c117a36941fab277c.sample"
 
 [deps]
 
-source_file="res://assets/prototype/audio/sfx/leaves.wav"
-dest_files=["res://.godot/imported/leaves.wav-bc3903da8b5aa3968406d2f8097a41c5.sample"]
+source_file="res://assets/assets/prototype/audio/sfx/leaves.wav"
+dest_files=["res://.godot/imported/leaves.wav-a643d0c39e5d484c117a36941fab277c.sample"]
 
 [params]
 

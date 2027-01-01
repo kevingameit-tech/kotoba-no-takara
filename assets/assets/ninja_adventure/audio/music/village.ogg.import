@@ -3,12 +3,12 @@
 importer="oggvorbisstr"
 type="AudioStreamOggVorbis"
 uid="uid://dnut14xtjelgo"
-path="res://.godot/imported/village.ogg-97f1db32f1b17d613d4987606d177f0d.oggvorbisstr"
+path="res://.godot/imported/village.ogg-1205e4c7cbaf1353d3e7ed06e965d124.oggvorbisstr"
 
 [deps]
 
-source_file="res://assets/ninja_adventure/audio/music/village.ogg"
-dest_files=["res://.godot/imported/village.ogg-97f1db32f1b17d613d4987606d177f0d.oggvorbisstr"]
+source_file="res://assets/assets/ninja_adventure/audio/music/village.ogg"
+dest_files=["res://.godot/imported/village.ogg-1205e4c7cbaf1353d3e7ed06e965d124.oggvorbisstr"]
 
 [params]
 

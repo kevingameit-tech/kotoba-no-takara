@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://c8tv4kvcsgfhc"
-path="res://.godot/imported/nekomata.png-a391499dd37b2c475284f3f2a31f5a45.ctex"
+path="res://.godot/imported/nekomata.png-c9a914229a2dd37d972c5d607a09294b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/prototype/sprites/hd/nekomata.png"
-dest_files=["res://.godot/imported/nekomata.png-a391499dd37b2c475284f3f2a31f5a45.ctex"]
+source_file="res://assets/assets/prototype/sprites/hd/nekomata.png"
+dest_files=["res://.godot/imported/nekomata.png-c9a914229a2dd37d972c5d607a09294b.ctex"]
 
 [params]
 

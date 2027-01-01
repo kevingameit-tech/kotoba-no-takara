@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://m13ws6btosxw"
-path="res://.godot/imported/inari.png-15c941ade9fe66e881e0ec354963de3b.ctex"
+path="res://.godot/imported/inari.png-88b07317beca6aa81d3bb1013c939a36.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/prototype/scenes/inari.png"
-dest_files=["res://.godot/imported/inari.png-15c941ade9fe66e881e0ec354963de3b.ctex"]
+source_file="res://assets/assets/prototype/scenes/inari.png"
+dest_files=["res://.godot/imported/inari.png-88b07317beca6aa81d3bb1013c939a36.ctex"]
 
 [params]
 

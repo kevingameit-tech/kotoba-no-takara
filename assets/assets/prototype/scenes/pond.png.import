@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://foxyywep2hw8"
-path="res://.godot/imported/pond.png-7351a1271fb4a65695cf77dff8044df9.ctex"
+path="res://.godot/imported/pond.png-312033eba460399813601bfa7e99debf.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/prototype/scenes/pond.png"
-dest_files=["res://.godot/imported/pond.png-7351a1271fb4a65695cf77dff8044df9.ctex"]
+source_file="res://assets/assets/prototype/scenes/pond.png"
+dest_files=["res://.godot/imported/pond.png-312033eba460399813601bfa7e99debf.ctex"]
 
 [params]
 

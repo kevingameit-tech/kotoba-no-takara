@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://c6wlahhq2vcv0"
-path="res://.godot/imported/chochin.png-e3efc6af9b8ee478bf1703e0dc35062c.ctex"
+path="res://.godot/imported/chochin.png-b0037f9db3dce2e25d6ac5be906155a5.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/prototype/sprites/hd/chochin.png"
-dest_files=["res://.godot/imported/chochin.png-e3efc6af9b8ee478bf1703e0dc35062c.ctex"]
+source_file="res://assets/assets/prototype/sprites/hd/chochin.png"
+dest_files=["res://.godot/imported/chochin.png-b0037f9db3dce2e25d6ac5be906155a5.ctex"]
 
 [params]
 

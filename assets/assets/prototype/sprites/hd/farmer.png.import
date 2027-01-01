@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://ds8s2g0fotuq0"
-path="res://.godot/imported/farmer.png-5148259256834d56344142afbf8ca3a0.ctex"
+path="res://.godot/imported/farmer.png-9a0d4eda95a9c56ce0d2b877f0b5243e.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/prototype/sprites/hd/farmer.png"
-dest_files=["res://.godot/imported/farmer.png-5148259256834d56344142afbf8ca3a0.ctex"]
+source_file="res://assets/assets/prototype/sprites/hd/farmer.png"
+dest_files=["res://.godot/imported/farmer.png-9a0d4eda95a9c56ce0d2b877f0b5243e.ctex"]
 
 [params]
 

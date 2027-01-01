@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cxu3uvi0dh1td"
-path="res://.godot/imported/p_down_2.png-759da0910e7254a43377a6a52ef89c8f.ctex"
+path="res://.godot/imported/p_down_2.png-9eb3126054157caa897e90d1a83c5d69.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/prototype/sprites/hero_variants/gear_kitsune_men/p_down_2.png"
-dest_files=["res://.godot/imported/p_down_2.png-759da0910e7254a43377a6a52ef89c8f.ctex"]
+source_file="res://assets/assets/prototype/sprites/hero_variants/gear_kitsune_men/p_down_2.png"
+dest_files=["res://.godot/imported/p_down_2.png-9eb3126054157caa897e90d1a83c5d69.ctex"]
 
 [params]
 
