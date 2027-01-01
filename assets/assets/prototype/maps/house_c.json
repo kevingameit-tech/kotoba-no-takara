@@ -1,0 +1,113 @@
+{
+  "id": "house_c",
+  "chapter": 1,
+  "size_tiles": [
+    12,
+    9
+  ],
+  "tile_px": 16,
+  "size_px": [
+    192,
+    144
+  ],
+  "wrap": false,
+  "theme": "room",
+  "room_kind": "house",
+  "png": "house_c.png",
+  "rows": [
+    "xWWWWWWWWWWx",
+    "xWWWWWWWWWWx",
+    "xttttttttttx",
+    "xttttttttttx",
+    "xttttttttttx",
+    "xttttttttttx",
+    "xttttttttttx",
+    "xttttttttttx",
+    "xxxxxDDxxxxx"
+  ],
+  "blocked": [
+    "############",
+    "############",
+    "##.........#",
+    "#.......##.#",
+    "#...###.##.#",
+    "#..........#",
+    "#.........##",
+    "#..........#",
+    "#####..#####"
+  ],
+  "doors": {},
+  "objects": [
+    {
+      "kind": "table",
+      "x": 4,
+      "y": 4,
+      "w": 3,
+      "h": 1
+    },
+    {
+      "kind": "futon",
+      "x": 8,
+      "y": 3,
+      "w": 2,
+      "h": 2
+    },
+    {
+      "kind": "tansu",
+      "x": 1,
+      "y": 2,
+      "w": 1,
+      "h": 1
+    },
+    {
+      "kind": "window",
+      "x": 3,
+      "y": 0,
+      "w": 2,
+      "h": 1
+    },
+    {
+      "kind": "plant",
+      "x": 10,
+      "y": 6,
+      "w": 1,
+      "h": 1
+    }
+  ],
+  "places": [
+    {
+      "kind": "npc",
+      "x": 3,
+      "y": 6,
+      "sprite": "kid2",
+      "quest": "q_homework",
+      "word": "inu",
+      "name": {
+        "ro": "Un copil",
+        "en": "A kid"
+      },
+      "line": {
+        "text": {
+          "ro": "Câinele meu a ieșit la plimbare. Câine se spune „inu”!",
+          "en": "My dog went out for a walk. Dog is “inu”!"
+        },
+        "ja": "いぬが すき！",
+        "romaji": "Inu ga suki!"
+      }
+    }
+  ],
+  "stations": [],
+  "rooms_exiting_here": [],
+  "room_exit": {
+    "map": "tokyo",
+    "x": 3,
+    "y": 33,
+    "dir": "down"
+  },
+  "town_gates": null,
+  "town_exit": null,
+  "crowd": null,
+  "birds": null,
+  "vending": [],
+  "signboards": []
+}

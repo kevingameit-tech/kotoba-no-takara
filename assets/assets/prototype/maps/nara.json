@@ -1,0 +1,545 @@
+{
+  "id": "nara",
+  "chapter": 3,
+  "size_tiles": [
+    40,
+    32
+  ],
+  "tile_px": 16,
+  "size_px": [
+    640,
+    512
+  ],
+  "wrap": false,
+  "theme": "city",
+  "room_kind": null,
+  "png": "nara.png",
+  "rows": [
+    "P^^^P^^^P^^^P^^^P^^^P^^^P^^^P^^^P^^^P^^^",
+    "^P^^^P^^^P^^^P^^^P^^^P^^^P^^^P^^^P^^^P^^",
+    "^^..........ssssssssssssssss..........P^",
+    "^^..........ssssssssssssssss..ssssssss^P",
+    "P^..........ssssssssssssssss..ssssssss^^",
+    "^P..........ssssssssssssssss..ssssssss^^",
+    "^^..........ssssssssssssssss..ssssssssP^",
+    "^^..........ssssssssssssssss.....ss...^P",
+    "P^..........ssssssssssssssss.....ss...^^",
+    "^P..........ssssssssssssssss.....ss...^^",
+    "^^..........ssssssssssssssss.....ss...P^",
+    "^^.................ss............ss...^P",
+    "P^..............T..ss...T........ss...^^",
+    "^P............T....ss............ss...^^",
+    "^^.~~~~~~~~........ss......T.....ss...P^",
+    "^^.~~~~~~~~........ss............ss...^P",
+    "P^.~~~~~~~~........ssssssssssssssss...^^",
+    "^P.~~~~~~~~.....T..ss.................^^",
+    "^^.~~~~~~~~........ss....T............P^",
+    "^^.~~~~~~~~...T....ss.................^P",
+    "P^.................ss..T..............^^",
+    "^P.................ss.................^^",
+    "^^.................ss.................P^",
+    "^^.................ss.................^P",
+    "P^.ssssssssssssssssssssssssssssssssss.^^",
+    "^P.ssssssssssssssssssssssssssssssssss.^^",
+    "^^.................ss.................P^",
+    "^^.................ss.................^P",
+    "P^........K........ss.........K.......^^",
+    "^P.K...............ss...............K.^^",
+    "^^P^^^P^^^P^^^P^^^.ss.P^^^P^^^P^^^P^^^P^",
+    "^^^P^^^P^^^P^^^P^^.ss.^P^^^P^^^P^^^P^^^P"
+  ],
+  "blocked": [
+    "########################################",
+    "########################################",
+    "##...........##############...........##",
+    "##...........##############....####.#.##",
+    "##...........##############.....###...##",
+    "##...........##############...........##",
+    "##...........##############...........##",
+    "##...........##############...........##",
+    "##...###..............................##",
+    "##...###..............................##",
+    "##...###..............................##",
+    "##...###..............................##",
+    "##...###........#.......#.............##",
+    "##............#.......................##",
+    "##.########................#..........##",
+    "##.########...........#.#.#.#.#.#.....##",
+    "##.########...........................##",
+    "##.########.....#.....#.#.#.#.#.#.....##",
+    "##.########..............#............##",
+    "##.########...#.......................##",
+    "##.....................#..............##",
+    "##.####.####...........####.####......##",
+    "##.####.####...........####.####......##",
+    "##.####.####...........####.####......##",
+    "##....................................##",
+    "##....................................##",
+    "##.####..........#....#.....####......##",
+    "##.####......#...........#..####......##",
+    "##.####...#.................####......##",
+    "##.#................................#.##",
+    "##################....##################",
+    "##################....##################"
+  ],
+  "doors": {},
+  "objects": [
+    {
+      "kind": "temple",
+      "x": 13,
+      "y": 2,
+      "w": 14,
+      "h": 6
+    },
+    {
+      "kind": "pagoda",
+      "x": 5,
+      "y": 8,
+      "w": 3,
+      "h": 5
+    },
+    {
+      "kind": "shrine",
+      "x": 32,
+      "y": 3,
+      "w": 1,
+      "h": 1
+    },
+    {
+      "kind": "lantern",
+      "x": 31,
+      "y": 3,
+      "w": 1,
+      "h": 1
+    },
+    {
+      "kind": "lantern",
+      "x": 36,
+      "y": 3,
+      "w": 1,
+      "h": 1
+    },
+    {
+      "kind": "lantern",
+      "x": 22,
+      "y": 15,
+      "w": 1,
+      "h": 1
+    },
+    {
+      "kind": "lantern",
+      "x": 24,
+      "y": 15,
+      "w": 1,
+      "h": 1
+    },
+    {
+      "kind": "lantern",
+      "x": 26,
+      "y": 15,
+      "w": 1,
+      "h": 1
+    },
+    {
+      "kind": "lantern",
+      "x": 28,
+      "y": 15,
+      "w": 1,
+      "h": 1
+    },
+    {
+      "kind": "lantern",
+      "x": 30,
+      "y": 15,
+      "w": 1,
+      "h": 1
+    },
+    {
+      "kind": "lantern",
+      "x": 32,
+      "y": 15,
+      "w": 1,
+      "h": 1
+    },
+    {
+      "kind": "lantern",
+      "x": 22,
+      "y": 17,
+      "w": 1,
+      "h": 1
+    },
+    {
+      "kind": "lantern",
+      "x": 24,
+      "y": 17,
+      "w": 1,
+      "h": 1
+    },
+    {
+      "kind": "lantern",
+      "x": 26,
+      "y": 17,
+      "w": 1,
+      "h": 1
+    },
+    {
+      "kind": "lantern",
+      "x": 28,
+      "y": 17,
+      "w": 1,
+      "h": 1
+    },
+    {
+      "kind": "lantern",
+      "x": 30,
+      "y": 17,
+      "w": 1,
+      "h": 1
+    },
+    {
+      "kind": "lantern",
+      "x": 32,
+      "y": 17,
+      "w": 1,
+      "h": 1
+    },
+    {
+      "kind": "shop",
+      "x": 3,
+      "y": 21,
+      "w": 4,
+      "h": 3,
+      "extra": {
+        "sign": "一番",
+        "color": 0
+      }
+    },
+    {
+      "kind": "shop",
+      "x": 8,
+      "y": 21,
+      "w": 4,
+      "h": 3,
+      "extra": {
+        "sign": "三笠",
+        "color": 1
+      }
+    },
+    {
+      "kind": "shop",
+      "x": 23,
+      "y": 21,
+      "w": 4,
+      "h": 3,
+      "extra": {
+        "sign": "日本茶",
+        "color": 2
+      }
+    },
+    {
+      "kind": "shop",
+      "x": 28,
+      "y": 21,
+      "w": 4,
+      "h": 3,
+      "extra": {
+        "sign": "月見",
+        "color": 3
+      }
+    },
+    {
+      "kind": "shop",
+      "x": 3,
+      "y": 26,
+      "w": 4,
+      "h": 3,
+      "extra": {
+        "sign": "人形",
+        "color": 4
+      }
+    },
+    {
+      "kind": "shop",
+      "x": 28,
+      "y": 26,
+      "w": 4,
+      "h": 3,
+      "extra": {
+        "sign": "小鹿",
+        "color": 5
+      }
+    },
+    {
+      "kind": "bench",
+      "x": 13,
+      "y": 27,
+      "w": 1,
+      "h": 1
+    },
+    {
+      "kind": "bench",
+      "x": 25,
+      "y": 27,
+      "w": 1,
+      "h": 1
+    },
+    {
+      "kind": "lantern",
+      "x": 17,
+      "y": 26,
+      "w": 1,
+      "h": 1
+    },
+    {
+      "kind": "lantern",
+      "x": 22,
+      "y": 26,
+      "w": 1,
+      "h": 1
+    }
+  ],
+  "places": [
+    {
+      "kind": "npc",
+      "x": 16,
+      "y": 15,
+      "sprite": "shika",
+      "wander": 3,
+      "name": {
+        "ro": "O căprioară",
+        "en": "A deer"
+      },
+      "line": {
+        "text": {
+          "ro": "(Căprioara se înclină. În Nara, căprioarele se înclină când le saluți.)",
+          "en": "(The deer bows. In Nara, the deer bow when you greet them.)"
+        },
+        "ja": "ぺこり。",
+        "romaji": "Pekori."
+      }
+    },
+    {
+      "kind": "npc",
+      "x": 24,
+      "y": 19,
+      "sprite": "shika",
+      "wander": 3,
+      "name": {
+        "ro": "O căprioară",
+        "en": "A deer"
+      },
+      "line": {
+        "text": {
+          "ro": "(Căprioara se uită la biscuiții tăi.)",
+          "en": "(The deer looks at your crackers.)"
+        },
+        "ja": "じー…",
+        "romaji": "Jii..."
+      }
+    },
+    {
+      "kind": "npc",
+      "x": 12,
+      "y": 28,
+      "sprite": "shika",
+      "wander": 2,
+      "name": {
+        "ro": "Un pui de căprioară",
+        "en": "A fawn"
+      },
+      "line": {
+        "text": {
+          "ro": "(Puiul de căprioară îți adulmecă mâna.)",
+          "en": "(The fawn sniffs your hand.)"
+        },
+        "ja": "くんくん。",
+        "romaji": "Kunkun."
+      }
+    },
+    {
+      "kind": "npc",
+      "x": 31,
+      "y": 24,
+      "sprite": "obaasan",
+      "name": {
+        "ro": "Vânzătoarea de biscuiți",
+        "en": "The cracker seller"
+      },
+      "line": {
+        "text": {
+          "ro": "Biscuiți pentru căprioare! Le ții în mână, ele se înclină, tu le dai unul.",
+          "en": "Crackers for the deer! You hold one up, they bow, you give it to them."
+        },
+        "ja": "しかせんべい、いかが？",
+        "romaji": "Shika senbei, ikaga?"
+      }
+    },
+    {
+      "kind": "npc",
+      "x": 17,
+      "y": 11,
+      "sprite": "monk",
+      "name": {
+        "ro": "Un călugăr",
+        "en": "A monk"
+      },
+      "line": {
+        "text": {
+          "ro": "Buddha cel mare a fost turnat din bronz acum aproape 1300 de ani.",
+          "en": "The Great Buddha was cast in bronze almost 1,300 years ago."
+        },
+        "ja": "だいぶつは おおきいでしょう。",
+        "romaji": "Daibutsu wa ookii deshou."
+      }
+    },
+    {
+      "kind": "npc",
+      "x": 23,
+      "y": 12,
+      "sprite": "tourist2",
+      "quest": "q_n_ticket",
+      "name": {
+        "ro": "O mamă cu copilul ei",
+        "en": "A mother with her child"
+      },
+      "line": {
+        "text": {
+          "ro": "Vrem să intrăm să vedem statuia!",
+          "en": "We want to go in and see the statue!"
+        },
+        "ja": "だいぶつを みたい！",
+        "romaji": "Daibutsu o mitai!"
+      }
+    },
+    {
+      "kind": "sign",
+      "x": 18,
+      "y": 28,
+      "text": {
+        "ro": "Nara: căprioarele sunt mesagerii zeilor. Nu le hrăni decât cu biscuiții lor.",
+        "en": "Nara: the deer are messengers of the gods. Feed them only their own crackers."
+      },
+      "ja": "なら",
+      "romaji": "nara"
+    }
+  ],
+  "stations": [
+    {
+      "station": "n_gate",
+      "map": "nara",
+      "x": 21,
+      "y": 28,
+      "sprite": "shika",
+      "scene": "nara_town",
+      "talk": true
+    },
+    {
+      "station": "n_town",
+      "map": "nara",
+      "x": 14,
+      "y": 24,
+      "sprite": "hyakume",
+      "scene": "nara_town"
+    },
+    {
+      "station": "n_hill",
+      "map": "nara",
+      "x": 33,
+      "y": 12,
+      "sprite": "yamabiko",
+      "scene": "nara_hill"
+    },
+    {
+      "station": "n_daibutsu",
+      "map": "nara",
+      "x": 20,
+      "y": 11,
+      "sprite": "nopperabo",
+      "scene": "nara_temple"
+    },
+    {
+      "station": "n_pond",
+      "map": "nara",
+      "x": 11,
+      "y": 16,
+      "sprite": "ryuu",
+      "scene": "nara_pond"
+    }
+  ],
+  "rooms_exiting_here": [],
+  "room_exit": null,
+  "town_gates": null,
+  "town_exit": {
+    "x": 15,
+    "y": 63,
+    "dir": "down"
+  },
+  "crowd": null,
+  "birds": [
+    [
+      19,
+      27
+    ],
+    [
+      21,
+      23
+    ]
+  ],
+  "vending": [],
+  "signboards": [
+    {
+      "kind": "shop",
+      "x": 3,
+      "y": 21,
+      "w": 4,
+      "h": 3,
+      "sign": "一番",
+      "room": null
+    },
+    {
+      "kind": "shop",
+      "x": 8,
+      "y": 21,
+      "w": 4,
+      "h": 3,
+      "sign": "三笠",
+      "room": null
+    },
+    {
+      "kind": "shop",
+      "x": 23,
+      "y": 21,
+      "w": 4,
+      "h": 3,
+      "sign": "日本茶",
+      "room": null
+    },
+    {
+      "kind": "shop",
+      "x": 28,
+      "y": 21,
+      "w": 4,
+      "h": 3,
+      "sign": "月見",
+      "room": null
+    },
+    {
+      "kind": "shop",
+      "x": 3,
+      "y": 26,
+      "w": 4,
+      "h": 3,
+      "sign": "人形",
+      "room": null
+    },
+    {
+      "kind": "shop",
+      "x": 28,
+      "y": 26,
+      "w": 4,
+      "h": 3,
+      "sign": "小鹿",
+      "room": null
+    }
+  ]
+}

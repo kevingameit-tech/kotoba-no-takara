@@ -1,0 +1,177 @@
+{
+  "id": "terakoya",
+  "chapter": 1,
+  "size_tiles": [
+    12,
+    9
+  ],
+  "tile_px": 16,
+  "size_px": [
+    192,
+    144
+  ],
+  "wrap": false,
+  "theme": "room",
+  "room_kind": "terakoya",
+  "png": "terakoya.png",
+  "png_x4": "x4/terakoya.png",
+  "rows": [
+    "xWWWWWWWWWWx",
+    "xWWWWWWWWWWx",
+    "xttttttttttx",
+    "xttttttttttx",
+    "xttttttttttx",
+    "xttttttttttx",
+    "xttttttttttx",
+    "xttttttttttx",
+    "xxxxxDDxxxxx"
+  ],
+  "blocked": [
+    "############",
+    "############",
+    "##.........#",
+    "#..........#",
+    "#.#.#..#.#.#",
+    "#..........#",
+    "#.#......#.#",
+    "#..........#",
+    "#####..#####"
+  ],
+  "doors": {},
+  "objects": [
+    {
+      "kind": "blackboard",
+      "x": 4,
+      "y": 0,
+      "w": 4,
+      "h": 2
+    },
+    {
+      "kind": "desk",
+      "x": 2,
+      "y": 4,
+      "w": 1,
+      "h": 1
+    },
+    {
+      "kind": "desk",
+      "x": 4,
+      "y": 4,
+      "w": 1,
+      "h": 1
+    },
+    {
+      "kind": "desk",
+      "x": 7,
+      "y": 4,
+      "w": 1,
+      "h": 1
+    },
+    {
+      "kind": "desk",
+      "x": 9,
+      "y": 4,
+      "w": 1,
+      "h": 1
+    },
+    {
+      "kind": "desk",
+      "x": 2,
+      "y": 6,
+      "w": 1,
+      "h": 1
+    },
+    {
+      "kind": "desk",
+      "x": 9,
+      "y": 6,
+      "w": 1,
+      "h": 1
+    },
+    {
+      "kind": "plant",
+      "x": 1,
+      "y": 2,
+      "w": 1,
+      "h": 1
+    }
+  ],
+  "places": [
+    {
+      "kind": "board",
+      "x": 4,
+      "y": 1,
+      "w": 4
+    },
+    {
+      "kind": "npc",
+      "x": 3,
+      "y": 6,
+      "sprite": "student",
+      "word": "ohayou",
+      "name": {
+        "ro": "Hana, o elevă",
+        "en": "Hana, a pupil"
+      },
+      "line": {
+        "text": {
+          "ro": "Bună dimineața! Aici învățăm cu Kenji-sensei. Tabla te ajută să repeți.",
+          "en": "Good morning! We learn with Kenji-sensei here. The board helps you review."
+        },
+        "ja": "おはよう！",
+        "romaji": "Ohayou!"
+      },
+      "role": "karuta",
+      "offer": {
+        "text": {
+          "ro": "Hai să jucăm karuta! Kenji citește o literă, iar cine prinde primul cartea ei o câștigă.",
+          "en": "Let's play karuta! Kenji reads a letter, and whoever grabs its card first wins it."
+        },
+        "ja": "かるたを しよう！",
+        "romaji": "Karuta o shiyou!"
+      }
+    },
+    {
+      "kind": "npc",
+      "x": 8,
+      "y": 6,
+      "sprite": "taro",
+      "word": "hai",
+      "name": {
+        "ro": "Un elev",
+        "en": "A pupil"
+      },
+      "line": {
+        "text": {
+          "ro": "Când sensei întreabă, răspunzi „hai”: da!",
+          "en": "When sensei asks, you answer “hai”: yes!"
+        },
+        "ja": "はい！",
+        "romaji": "Hai!"
+      }
+    }
+  ],
+  "stations": [
+    {
+      "station": "school",
+      "x": 6,
+      "y": 2,
+      "sprite": "kenji",
+      "scene": "school",
+      "map": "terakoya"
+    }
+  ],
+  "rooms_exiting_here": [],
+  "room_exit": {
+    "map": "tokyo",
+    "x": 19,
+    "y": 30,
+    "dir": "down"
+  },
+  "town_gates": null,
+  "town_exit": null,
+  "crowd": null,
+  "birds": null,
+  "vending": [],
+  "signboards": []
+}

@@ -1,0 +1,113 @@
+{
+  "id": "temple",
+  "chapter": 1,
+  "size_tiles": [
+    12,
+    9
+  ],
+  "tile_px": 16,
+  "size_px": [
+    192,
+    144
+  ],
+  "wrap": false,
+  "theme": "room",
+  "room_kind": "temple",
+  "png": "temple.png",
+  "rows": [
+    "xWWWWWWWWWWx",
+    "xWWWWWWWWWWx",
+    "xffffffffffx",
+    "xffffffffffx",
+    "xffffffffffx",
+    "xffffffffffx",
+    "xffffffffffx",
+    "xffffffffffx",
+    "xxxxxDDxxxxx"
+  ],
+  "blocked": [
+    "############",
+    "############",
+    "#.#.####.#.#",
+    "#..........#",
+    "#........#.#",
+    "#..........#",
+    "#..........#",
+    "#..........#",
+    "#####..#####"
+  ],
+  "doors": {},
+  "objects": [
+    {
+      "kind": "altar",
+      "x": 4,
+      "y": 1,
+      "w": 4,
+      "h": 2
+    },
+    {
+      "kind": "omikuji",
+      "x": 9,
+      "y": 4,
+      "w": 1,
+      "h": 1
+    },
+    {
+      "kind": "lantern_in",
+      "x": 2,
+      "y": 2,
+      "w": 1,
+      "h": 1
+    },
+    {
+      "kind": "lantern_in",
+      "x": 9,
+      "y": 2,
+      "w": 1,
+      "h": 1
+    }
+  ],
+  "places": [
+    {
+      "kind": "npc",
+      "x": 6,
+      "y": 3,
+      "sprite": "monk",
+      "words": [
+        "tera",
+        "sayounara"
+      ],
+      "name": {
+        "ro": "Călugărul templului",
+        "en": "The temple monk"
+      },
+      "line": {
+        "text": {
+          "ro": "Încearcă o omikuji: un bilet cu norocul tău. La plecare spui „sayounara”.",
+          "en": "Try an omikuji: a slip with your fortune. When you leave you say “sayounara”."
+        },
+        "ja": "ようこそ。",
+        "romaji": "Youkoso."
+      }
+    },
+    {
+      "kind": "omikuji",
+      "x": 9,
+      "y": 4
+    }
+  ],
+  "stations": [],
+  "rooms_exiting_here": [],
+  "room_exit": {
+    "map": "tokyo",
+    "x": 5,
+    "y": 5,
+    "dir": "down"
+  },
+  "town_gates": null,
+  "town_exit": null,
+  "crowd": null,
+  "birds": null,
+  "vending": [],
+  "signboards": []
+}

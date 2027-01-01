@@ -1,0 +1,113 @@
+[gd_scene format=3 uid="uid://dwmwwmaqswxyn"]
+
+[ext_resource type="Script" uid="uid://bg4wbmqyxvtif" path="res://caractere/player0_1.gd" id="1_yakos"]
+[ext_resource type="Texture2D" uid="uid://dmg7jha53tqa8" path="res://assets/assets/prototype/sprites/hero_variants/gear_gakuran/p_down_0.png" id="2_0qqqb"]
+[ext_resource type="Texture2D" uid="uid://n76v6ke54p0p" path="res://assets/assets/prototype/sprites/hero_variants/gear_gakuran/p_down_1.png" id="3_1wkbr"]
+[ext_resource type="Texture2D" uid="uid://2rs5ctmta8qa" path="res://assets/assets/prototype/sprites/hero_variants/gear_gakuran/p_down_2.png" id="4_suncr"]
+[ext_resource type="Texture2D" uid="uid://buk8jpj0l1r68" path="res://assets/assets/prototype/sprites/hero_variants/gear_gakuran/p_left_0.png" id="5_bb2gd"]
+[ext_resource type="Texture2D" uid="uid://cgrbjk3fnmepr" path="res://icon.svg" id="5_irlya"]
+[ext_resource type="Texture2D" uid="uid://mq8yndtiin8j" path="res://assets/assets/prototype/sprites/hero_variants/gear_gakuran/p_left_1.png" id="6_kbh0e"]
+[ext_resource type="Texture2D" uid="uid://hisg46we2gxe" path="res://assets/assets/prototype/sprites/hero_variants/gear_gakuran/p_left_2.png" id="7_fxkbj"]
+[ext_resource type="Texture2D" uid="uid://bxy2iqikh1bud" path="res://assets/assets/prototype/sprites/hero_variants/gear_gakuran/p_right_0.png" id="8_22qao"]
+[ext_resource type="Texture2D" uid="uid://bs10aw35gisea" path="res://assets/assets/prototype/sprites/hero_variants/gear_gakuran/p_right_1.png" id="9_8lhcf"]
+[ext_resource type="Texture2D" uid="uid://c6re2a131ahug" path="res://assets/assets/prototype/sprites/hero_variants/gear_gakuran/p_right_2.png" id="10_lrlxw"]
+[ext_resource type="Texture2D" uid="uid://n87w2ksnairc" path="res://assets/assets/prototype/sprites/hero_variants/gear_gakuran/p_up_0.png" id="11_xhssp"]
+[ext_resource type="Texture2D" uid="uid://ynivh1e57qqy" path="res://assets/assets/prototype/sprites/hero_variants/gear_gakuran/p_up_1.png" id="12_gj8np"]
+[ext_resource type="Texture2D" uid="uid://cxcbcvy5j5ksf" path="res://assets/assets/prototype/sprites/hero_variants/gear_gakuran/p_up_2.png" id="13_sc4jx"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_g4v7s"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_0qqqb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_1wkbr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_suncr")
+}],
+"loop": 1,
+"name": &"down",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("5_bb2gd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_kbh0e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_fxkbj")
+}],
+"loop": 1,
+"name": &"left",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("8_22qao")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_8lhcf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_lrlxw")
+}],
+"loop": 1,
+"name": &"right",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("11_xhssp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_gj8np")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_sc4jx")
+}],
+"loop": 1,
+"name": &"up",
+"speed": 5.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_g4v7s"]
+radius = 7.0
+height = 18.0
+
+[node name="player" type="CharacterBody2D" unique_id=1825406463 node_paths=PackedStringArray("pfoa")]
+z_index = 2
+script = ExtResource("1_yakos")
+pfoa = NodePath("pfoa")
+SPEED = 300.0
+SPRINT_SPEED = 750.0
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1402722671]
+texture_filter = 1
+position = Vector2(0, -1)
+sprite_frames = SubResource("SpriteFrames_g4v7s")
+animation = &"left"
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=174227399]
+visible = false
+texture_filter = 1
+position = Vector2(0, -4.0000005)
+scale = Vector2(4.2704487, 5.3155746)
+texture = ExtResource("2_0qqqb")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=169826590]
+shape = SubResource("CapsuleShape2D_g4v7s")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1390300085]
+position_smoothing_enabled = true
+position_smoothing_speed = 3.5
+
+[node name="pfoa" type="Sprite2D" parent="." unique_id=189232916]
+visible = false
+modulate = Color(17.99419, 18.892157, 0, 1)
+position = Vector2(21, -21)
+scale = Vector2(0.09375, 0.2890625)
+texture = ExtResource("5_irlya")

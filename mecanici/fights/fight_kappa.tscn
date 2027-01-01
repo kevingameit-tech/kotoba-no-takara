@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://diwncw0mkdi2c"]
+
+[ext_resource type="Texture2D" uid="uid://kqy6owglsqe8" path="res://assets/assets/prototype/scenes/forest.png" id="1_6vjeg"]
+[ext_resource type="Texture2D" uid="uid://bmllthcvbw4r8" path="res://assets/assets/prototype/sprites/kappa.png" id="2_ow7ob"]
+
+[node name="fight_kappa" type="Node2D" unique_id=2123785234]
+
+[node name="Forest" type="Sprite2D" parent="." unique_id=1623105211]
+texture_filter = 1
+position = Vector2(0, -1)
+texture = ExtResource("1_6vjeg")
+
+[node name="Kappa" type="Sprite2D" parent="." unique_id=2102255823]
+texture_filter = 1
+position = Vector2(-20, 16)
+texture = ExtResource("2_ow7ob")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=695380757]
+zoom = Vector2(6, 6)

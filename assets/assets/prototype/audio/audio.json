@@ -1,0 +1,1184 @@
+{
+  "_about": "Rendered offline (OfflineAudioContext) with the prototype's own synth functions tone()/playNote(). SFX: 44.1 kHz mono 16-bit. Music: 32 kHz mono 16-bit, exactly one loop each (the second pass of two, so the tails of the previous pass are already at the start: loop the whole file). In the game the master gain is 1; music plays through its own gain node (fades to 0 with setTargetAtTime(0, t, 0.06) when it stops). Noise SFX use a random buffer, so they differ slightly every time in the prototype.",
+  "synth": "sfx(name): notes [freq Hz, duration s, wave (default square), volume (default 0.045), end freq (optional glide, exponential)]; each note starts at the previous start + 0.85*duration; gain starts at volume and ramps exponentially to 0.0001 over the duration. \"noise\" = white noise through a band-pass filter (Q 1.1) at freq (glides to end). Music: TRACKS voices, notes NAME+OCTAVE:eighths, eighth = 60/bpm/2 s, note length 0.92*duration (min 0.05 s); drums: k = triangle 160->45 Hz 0.12 s vol*2.6, s = noise 1900 Hz 0.1 s vol*1.6, h = noise 7000 Hz 0.035 s vol*0.9.",
+  "which_music": {
+    "title": "title, story pages, pre/post-test, results",
+    "town": "Tokyo map and rooms, villages, dialogues keep the current music",
+    "school": "terakoya map; lesson checks and practice; karuta",
+    "field": "the overworld (world map)",
+    "battle": "every non-boss battle (also wild); stops when the battle is over",
+    "boss": "Tengu phase 1",
+    "boss2": "Tengu phase 2 (and later bosses phase 2)"
+  },
+  "sfx": {
+    "blip": {
+      "seconds": 0.11,
+      "notes": [
+        [
+          880,
+          0.05,
+          "square",
+          0.03
+        ]
+      ]
+    },
+    "bump": {
+      "seconds": 0.13,
+      "notes": [
+        [
+          120,
+          0.07,
+          "square",
+          0.04
+        ]
+      ]
+    },
+    "start": {
+      "seconds": 0.268,
+      "notes": [
+        [
+          523,
+          0.08
+        ],
+        [
+          784,
+          0.14
+        ]
+      ]
+    },
+    "correct": {
+      "seconds": 0.239,
+      "notes": [
+        [
+          660,
+          0.07
+        ],
+        [
+          990,
+          0.12
+        ]
+      ]
+    },
+    "crit": {
+      "seconds": 0.342,
+      "notes": [
+        [
+          660,
+          0.06
+        ],
+        [
+          880,
+          0.06
+        ],
+        [
+          1320,
+          0.18
+        ]
+      ]
+    },
+    "wrong": {
+      "seconds": 0.362,
+      "notes": [
+        [
+          233,
+          0.12,
+          "sawtooth",
+          0.035
+        ],
+        [
+          175,
+          0.2,
+          "sawtooth",
+          0.035
+        ]
+      ]
+    },
+    "hit": {
+      "seconds": 0.288,
+      "notes": [
+        [
+          180,
+          0.08,
+          "square",
+          0.05
+        ],
+        [
+          110,
+          0.16,
+          "square",
+          0.05
+        ]
+      ]
+    },
+    "win": {
+      "seconds": 0.885,
+      "notes": [
+        [
+          523,
+          0.1
+        ],
+        [
+          659,
+          0.1
+        ],
+        [
+          784,
+          0.1
+        ],
+        [
+          1047,
+          0.12
+        ],
+        [
+          784,
+          0.08
+        ],
+        [
+          1047,
+          0.4
+        ]
+      ]
+    },
+    "lose": {
+      "seconds": 1.104,
+      "notes": [
+        [
+          392,
+          0.16,
+          "triangle",
+          0.07
+        ],
+        [
+          330,
+          0.16,
+          "triangle",
+          0.07
+        ],
+        [
+          262,
+          0.32,
+          "triangle",
+          0.07
+        ],
+        [
+          196,
+          0.5,
+          "triangle",
+          0.06
+        ]
+      ]
+    },
+    "chest": {
+      "seconds": 0.564,
+      "notes": [
+        [
+          784,
+          0.08
+        ],
+        [
+          988,
+          0.08
+        ],
+        [
+          1175,
+          0.08
+        ],
+        [
+          1568,
+          0.3
+        ]
+      ]
+    },
+    "phase": {
+      "seconds": 0.607,
+      "notes": [
+        [
+          110,
+          0.22,
+          "sawtooth",
+          0.05
+        ],
+        [
+          92,
+          0.36,
+          "sawtooth",
+          0.05
+        ]
+      ]
+    },
+    "skill": {
+      "seconds": 0.302,
+      "notes": [
+        [
+          523,
+          0.06
+        ],
+        [
+          659,
+          0.06
+        ],
+        [
+          880,
+          0.14
+        ]
+      ]
+    },
+    "level": {
+      "seconds": 0.652,
+      "notes": [
+        [
+          523,
+          0.08
+        ],
+        [
+          659,
+          0.08
+        ],
+        [
+          784,
+          0.08
+        ],
+        [
+          1047,
+          0.08
+        ],
+        [
+          1319,
+          0.32
+        ]
+      ]
+    },
+    "coin": {
+      "seconds": 0.222,
+      "notes": [
+        [
+          1319,
+          0.05
+        ],
+        [
+          1760,
+          0.12
+        ]
+      ]
+    },
+    "kan": {
+      "seconds": 0.16,
+      "notes": [
+        [
+          1175,
+          0.1,
+          "triangle",
+          0.035
+        ]
+      ]
+    },
+    "page": {
+      "seconds": 0.1,
+      "notes": [
+        [
+          660,
+          0.04,
+          "triangle",
+          0.04
+        ]
+      ]
+    },
+    "door": {
+      "seconds": 0.211,
+      "notes": [
+        [
+          330,
+          0.06,
+          "triangle",
+          0.05
+        ],
+        [
+          440,
+          0.1,
+          "triangle",
+          0.05
+        ]
+      ]
+    },
+    "cursor": {
+      "seconds": 0.085,
+      "notes": [
+        [
+          1320,
+          0.025,
+          "square",
+          0.016
+        ]
+      ]
+    },
+    "select": {
+      "seconds": 0.14,
+      "notes": [
+        [
+          988,
+          0.035,
+          "square",
+          0.022
+        ],
+        [
+          1319,
+          0.05,
+          "square",
+          0.02
+        ]
+      ]
+    },
+    "cancel": {
+      "seconds": 0.154,
+      "notes": [
+        [
+          660,
+          0.04,
+          "square",
+          0.02
+        ],
+        [
+          440,
+          0.06,
+          "square",
+          0.018
+        ]
+      ]
+    },
+    "open": {
+      "seconds": 0.18,
+      "notes": [
+        [
+          500,
+          0.12,
+          "noise",
+          0.06,
+          2400
+        ]
+      ]
+    },
+    "close": {
+      "seconds": 0.16,
+      "notes": [
+        [
+          2400,
+          0.1,
+          "noise",
+          0.05,
+          500
+        ]
+      ]
+    },
+    "type": {
+      "seconds": 0.074,
+      "notes": [
+        [
+          1760,
+          0.014,
+          "square",
+          0.01
+        ]
+      ]
+    },
+    "step": {
+      "seconds": 0.095,
+      "notes": [
+        [
+          260,
+          0.035,
+          "noise",
+          0.022
+        ]
+      ]
+    },
+    "encounter": {
+      "seconds": 0.538,
+      "notes": [
+        [
+          220,
+          0.07,
+          "square",
+          0.04,
+          880
+        ],
+        [
+          330,
+          0.07,
+          "square",
+          0.04,
+          1320
+        ],
+        [
+          440,
+          0.07,
+          "square",
+          0.04,
+          1760
+        ],
+        [
+          880,
+          0.3,
+          "square",
+          0.035,
+          110
+        ]
+      ]
+    },
+    "shot": {
+      "seconds": 0.26,
+      "notes": [
+        [
+          700,
+          0.2,
+          "noise",
+          0.06,
+          3600
+        ]
+      ]
+    },
+    "impact": {
+      "seconds": 0.249,
+      "notes": [
+        [
+          110,
+          0.14,
+          "triangle",
+          0.1,
+          40
+        ],
+        [
+          1800,
+          0.07,
+          "noise",
+          0.06,
+          600
+        ]
+      ]
+    },
+    "windup": {
+      "seconds": 0.36,
+      "notes": [
+        [
+          220,
+          0.3,
+          "sawtooth",
+          0.022,
+          660
+        ]
+      ]
+    },
+    "dodge": {
+      "seconds": 0.2,
+      "notes": [
+        [
+          1400,
+          0.14,
+          "noise",
+          0.05,
+          300
+        ]
+      ]
+    },
+    "lunge": {
+      "seconds": 0.316,
+      "notes": [
+        [
+          600,
+          0.16,
+          "noise",
+          0.055,
+          140
+        ],
+        [
+          160,
+          0.12,
+          "sawtooth",
+          0.03,
+          90
+        ]
+      ]
+    },
+    "charge": {
+      "seconds": 0.46,
+      "notes": [
+        [
+          220,
+          0.4,
+          "sawtooth",
+          0.022,
+          880
+        ]
+      ]
+    },
+    "grab": {
+      "seconds": 0.16,
+      "notes": [
+        [
+          260,
+          0.07,
+          "noise",
+          0.09,
+          120
+        ],
+        [
+          1400,
+          0.04,
+          "square",
+          0.02
+        ]
+      ]
+    },
+    "bite": {
+      "seconds": 0.222,
+      "notes": [
+        [
+          990,
+          0.06,
+          "square",
+          0.04
+        ],
+        [
+          1320,
+          0.06,
+          "square",
+          0.04
+        ],
+        [
+          990,
+          0.06,
+          "square",
+          0.04
+        ]
+      ]
+    },
+    "plop": {
+      "seconds": 0.242,
+      "notes": [
+        [
+          700,
+          0.12,
+          "sine",
+          0.06,
+          220
+        ],
+        [
+          1600,
+          0.08,
+          "noise",
+          0.03,
+          500
+        ]
+      ]
+    },
+    "reel": {
+      "seconds": 0.36,
+      "notes": [
+        [
+          500,
+          0.3,
+          "square",
+          0.018,
+          1300
+        ]
+      ]
+    },
+    "flap": {
+      "seconds": 0.195,
+      "notes": [
+        [
+          1700,
+          0.05,
+          "noise",
+          0.035,
+          800
+        ],
+        [
+          1500,
+          0.05,
+          "noise",
+          0.03,
+          700
+        ],
+        [
+          1700,
+          0.05,
+          "noise",
+          0.03,
+          800
+        ]
+      ]
+    },
+    "evade": {
+      "seconds": 0.222,
+      "notes": [
+        [
+          2600,
+          0.12,
+          "noise",
+          0.045,
+          700
+        ],
+        [
+          1200,
+          0.06,
+          "triangle",
+          0.03,
+          1800
+        ]
+      ]
+    },
+    "roar": {
+      "seconds": 0.978,
+      "notes": [
+        [
+          95,
+          0.55,
+          "sawtooth",
+          0.06,
+          55
+        ],
+        [
+          240,
+          0.45,
+          "noise",
+          0.06,
+          70
+        ]
+      ]
+    },
+    "splash": {
+      "seconds": 0.399,
+      "notes": [
+        [
+          1900,
+          0.2,
+          "noise",
+          0.065,
+          300
+        ],
+        [
+          520,
+          0.14,
+          "noise",
+          0.045,
+          1800
+        ],
+        [
+          900,
+          0.05,
+          "sine",
+          0.03,
+          1400
+        ]
+      ]
+    },
+    "leaves": {
+      "seconds": 0.598,
+      "notes": [
+        [
+          3200,
+          0.28,
+          "noise",
+          0.04,
+          1300
+        ],
+        [
+          2500,
+          0.3,
+          "noise",
+          0.035,
+          3800
+        ]
+      ]
+    },
+    "drum": {
+      "seconds": 0.436,
+      "notes": [
+        [
+          150,
+          0.16,
+          "triangle",
+          0.13,
+          60
+        ],
+        [
+          120,
+          0.24,
+          "triangle",
+          0.13,
+          50
+        ]
+      ]
+    },
+    "gust": {
+      "seconds": 0.928,
+      "notes": [
+        [
+          380,
+          0.55,
+          "noise",
+          0.065,
+          2800
+        ],
+        [
+          2800,
+          0.4,
+          "noise",
+          0.045,
+          450
+        ]
+      ]
+    },
+    "foxfire": {
+      "seconds": 0.595,
+      "notes": [
+        [
+          320,
+          0.3,
+          "sine",
+          0.055,
+          950
+        ],
+        [
+          950,
+          0.28,
+          "sine",
+          0.045,
+          420
+        ]
+      ]
+    },
+    "fireball": {
+      "seconds": 0.601,
+      "notes": [
+        [
+          220,
+          0.26,
+          "noise",
+          0.06,
+          1900
+        ],
+        [
+          95,
+          0.32,
+          "triangle",
+          0.11,
+          40
+        ]
+      ]
+    },
+    "tongue": {
+      "seconds": 0.303,
+      "notes": [
+        [
+          300,
+          0.18,
+          "sine",
+          0.065,
+          1300
+        ],
+        [
+          1300,
+          0.09,
+          "sine",
+          0.045,
+          520
+        ]
+      ]
+    },
+    "stare": {
+      "seconds": 0.546,
+      "notes": [
+        [
+          110,
+          0.42,
+          "sawtooth",
+          0.035,
+          92
+        ],
+        [
+          990,
+          0.07,
+          "square",
+          0.025
+        ],
+        [
+          990,
+          0.07,
+          "square",
+          0.025
+        ]
+      ]
+    },
+    "defeat": {
+      "seconds": 0.663,
+      "notes": [
+        [
+          880,
+          0.06,
+          "square",
+          0.035
+        ],
+        [
+          660,
+          0.06,
+          "square",
+          0.035
+        ],
+        [
+          440,
+          0.06,
+          "square",
+          0.035
+        ],
+        [
+          600,
+          0.45,
+          "noise",
+          0.06,
+          80
+        ]
+      ]
+    },
+    "heal": {
+      "seconds": 0.396,
+      "notes": [
+        [
+          784,
+          0.08,
+          "triangle",
+          0.05
+        ],
+        [
+          988,
+          0.08,
+          "triangle",
+          0.05
+        ],
+        [
+          1319,
+          0.2,
+          "triangle",
+          0.05
+        ]
+      ]
+    },
+    "write": {
+      "seconds": 0.215,
+      "notes": [
+        [
+          3400,
+          0.05,
+          "noise",
+          0.03
+        ],
+        [
+          2600,
+          0.05,
+          "noise",
+          0.028
+        ],
+        [
+          3800,
+          0.07,
+          "noise",
+          0.03
+        ]
+      ]
+    },
+    "sparkle": {
+      "seconds": 0.433,
+      "notes": [
+        [
+          1319,
+          0.06,
+          "triangle",
+          0.04
+        ],
+        [
+          1568,
+          0.06,
+          "triangle",
+          0.04
+        ],
+        [
+          1976,
+          0.06,
+          "triangle",
+          0.04
+        ],
+        [
+          2637,
+          0.22,
+          "triangle",
+          0.035
+        ]
+      ]
+    },
+    "word": {
+      "seconds": 0.251,
+      "notes": [
+        [
+          1047,
+          0.06,
+          "triangle",
+          0.045
+        ],
+        [
+          1568,
+          0.14,
+          "triangle",
+          0.04
+        ]
+      ]
+    },
+    "quest": {
+      "seconds": 0.339,
+      "notes": [
+        [
+          523,
+          0.07
+        ],
+        [
+          784,
+          0.07
+        ],
+        [
+          1047,
+          0.16
+        ]
+      ]
+    },
+    "questdone": {
+      "seconds": 0.652,
+      "notes": [
+        [
+          659,
+          0.08
+        ],
+        [
+          784,
+          0.08
+        ],
+        [
+          1047,
+          0.08
+        ],
+        [
+          1319,
+          0.08
+        ],
+        [
+          1568,
+          0.32
+        ]
+      ]
+    },
+    "notebook": {
+      "seconds": 0.196,
+      "notes": [
+        [
+          900,
+          0.09,
+          "noise",
+          0.04,
+          2600
+        ],
+        [
+          600,
+          0.06,
+          "noise",
+          0.025,
+          300
+        ]
+      ]
+    },
+    "kenji": {
+      "seconds": 0.251,
+      "notes": [
+        [
+          659,
+          0.06,
+          "triangle",
+          0.05
+        ],
+        [
+          880,
+          0.14,
+          "triangle",
+          0.05
+        ]
+      ]
+    },
+    "train": {
+      "seconds": 0.96,
+      "notes": [
+        [
+          90,
+          0.9,
+          "noise",
+          0.05,
+          70
+        ]
+      ]
+    }
+  },
+  "music": {
+    "title": {
+      "seconds": 22.857,
+      "bpm": 84,
+      "loop_eighths": 64,
+      "loop": true,
+      "voices": [
+        {
+          "wave": "triangle",
+          "vol": 0.06,
+          "notes": "E5:2 F5:2 A5:4 | B5:2 A5:2 F5:4 | E5:2 C5:2 B4:4 | A4:6 -:2 | A4:2 B4:2 C5:4 | E5:2 F5:2 E5:4 | C5:2 B4:2 A4:2 F4:2 | E4:6 -:2"
+        },
+        {
+          "wave": "triangle",
+          "vol": 0.035,
+          "notes": "A3:1 E4:1 A4:1 B4:1 C5:1 B4:1 A4:1 E4:1 | F3:1 C4:1 F4:1 A4:1 C5:1 A4:1 F4:1 C4:1 | A3:1 E4:1 A4:1 B4:1 C5:1 B4:1 A4:1 E4:1 | E3:1 B3:1 E4:1 F4:1 A4:1 F4:1 E4:1 B3:1 | A3:1 E4:1 A4:1 B4:1 C5:1 B4:1 A4:1 E4:1 | F3:1 C4:1 F4:1 A4:1 C5:1 A4:1 F4:1 C4:1 | D3:1 A3:1 D4:1 F4:1 A4:1 F4:1 D4:1 A3:1 | E3:1 B3:1 E4:1 F4:1 A4:1 F4:1 E4:1 B3:1"
+        }
+      ]
+    },
+    "town": {
+      "seconds": 17.143,
+      "bpm": 112,
+      "loop_eighths": 64,
+      "loop": true,
+      "voices": [
+        {
+          "wave": "square",
+          "vol": 0.026,
+          "notes": "A4:2 G4:1 A4:1 C5:2 D5:2 | C5:2 A4:2 G4:4 | F4:2 G4:1 A4:1 G4:2 F4:2 | D4:2 F4:2 G4:4 | A4:2 C5:2 D5:2 F5:2 | D5:2 C5:2 A4:4 | G4:2 A4:2 C5:1 A4:1 G4:2 | F4:6 -:2"
+        },
+        {
+          "wave": "triangle",
+          "vol": 0.06,
+          "notes": "F3:2 C4:2 F3:2 C4:2 | F3:2 C4:2 C3:2 G3:2 | D3:2 A3:2 D3:2 A3:2 | G2:2 D3:2 G2:2 D3:2 | F3:2 C4:2 F3:2 C4:2 | D3:2 A3:2 D3:2 A3:2 | C3:2 G3:2 C3:2 G3:2 | F3:2 C4:2 F3:2 A3:2"
+        },
+        {
+          "wave": "drums",
+          "vol": 0.03,
+          "notes": "k:2 h:2 s:2 h:2 | k:2 h:2 s:2 h:2 | k:2 h:2 s:2 h:2 | k:2 h:2 s:2 h:1 h:1 | k:2 h:2 s:2 h:2 | k:2 h:2 s:2 h:2 | k:2 h:2 s:2 h:2 | k:2 k:2 s:2 h:2"
+        }
+      ]
+    },
+    "school": {
+      "seconds": 20,
+      "bpm": 96,
+      "loop_eighths": 64,
+      "loop": true,
+      "voices": [
+        {
+          "wave": "square",
+          "vol": 0.02,
+          "notes": "C5:2 D5:2 F5:2 D5:2 | C5:4 A4:4 | G4:2 A4:2 C5:2 A4:2 | G4:6 -:2 | F4:2 G4:2 A4:2 C5:2 | D5:2 C5:2 A4:4 | G4:2 F4:2 D4:2 F4:2 | C4:6 -:2"
+        },
+        {
+          "wave": "triangle",
+          "vol": 0.05,
+          "notes": "F3:4 C4:4 | F3:4 A3:4 | C3:4 G3:4 | C3:4 E3:4 | D3:4 A3:4 | F3:4 C4:4 | G2:4 D3:4 | C3:4 G3:4"
+        }
+      ]
+    },
+    "field": {
+      "seconds": 14.545,
+      "bpm": 132,
+      "loop_eighths": 64,
+      "loop": true,
+      "voices": [
+        {
+          "wave": "square",
+          "vol": 0.026,
+          "notes": "D5:2 E5:1 D5:1 B4:2 A4:2 | G4:2 A4:2 B4:4 | D5:2 E5:2 G5:2 E5:2 | D5:6 -:2 | B4:2 A4:1 B4:1 D5:2 B4:2 | A4:2 G4:2 E4:4 | G4:2 A4:2 B4:2 D5:2 | A4:6 -:2"
+        },
+        {
+          "wave": "triangle",
+          "vol": 0.06,
+          "notes": "G2:2 D3:2 G2:2 D3:2 | E3:2 B3:2 E3:2 B3:2 | C3:2 G3:2 C3:2 G3:2 | D3:2 A3:2 D3:2 A3:2 | G2:2 D3:2 G2:2 D3:2 | E3:2 B3:2 E3:2 B3:2 | C3:2 G3:2 A2:2 E3:2 | D3:2 A3:2 D3:2 A3:2"
+        },
+        {
+          "wave": "drums",
+          "vol": 0.03,
+          "notes": "k:2 h:1 h:1 s:2 h:2 | k:2 h:1 h:1 s:2 h:2 | k:2 h:1 h:1 s:2 h:2 | k:1 k:1 h:2 s:2 s:1 s:1 | k:2 h:1 h:1 s:2 h:2 | k:2 h:1 h:1 s:2 h:2 | k:2 h:1 h:1 s:2 h:2 | k:2 s:1 s:1 s:2 s:2"
+        }
+      ]
+    },
+    "battle": {
+      "seconds": 12,
+      "bpm": 160,
+      "loop_eighths": 64,
+      "loop": true,
+      "voices": [
+        {
+          "wave": "square",
+          "vol": 0.026,
+          "notes": "A4:1 C5:1 E5:2 D5:1 C5:1 A4:2 | G4:1 A4:1 B4:2 E5:4 | F5:2 E5:1 D5:1 E5:2 A4:2 | B4:2 C5:2 B4:2 G#4:2 | A4:1 C5:1 E5:2 A5:2 G5:1 F5:1 | E5:2 D5:2 C5:2 B4:2 | C5:1 D5:1 E5:2 F5:2 D5:2 | E5:4 E4:2 G#4:2"
+        },
+        {
+          "wave": "triangle",
+          "vol": 0.065,
+          "notes": "A2:1 A2:1 A3:1 A2:1 G2:1 G2:1 G3:1 G2:1 | F2:1 F2:1 F3:1 F2:1 E2:1 E2:1 E3:1 E2:1 | A2:1 A2:1 A3:1 A2:1 G2:1 G2:1 G3:1 G2:1 | F2:1 F2:1 F3:1 F2:1 E2:1 E2:1 E3:1 E2:1 | A2:1 A2:1 A3:1 A2:1 G2:1 G2:1 G3:1 G2:1 | F2:1 F2:1 F3:1 F2:1 E2:1 E2:1 E3:1 E2:1 | D2:1 D2:1 D3:1 D2:1 F2:1 F2:1 F3:1 F2:1 | E2:1 E2:1 E3:1 E2:1 E2:1 E3:1 G#2:1 B2:1"
+        },
+        {
+          "wave": "drums",
+          "vol": 0.032,
+          "notes": "k:1 h:1 s:1 h:1 k:1 k:1 s:1 h:1 | k:1 h:1 s:1 h:1 k:1 k:1 s:1 h:1 | k:1 h:1 s:1 h:1 k:1 k:1 s:1 h:1 | k:1 h:1 s:1 h:1 k:1 s:1 s:1 s:1 | k:1 h:1 s:1 h:1 k:1 k:1 s:1 h:1 | k:1 h:1 s:1 h:1 k:1 k:1 s:1 h:1 | k:1 h:1 s:1 h:1 k:1 k:1 s:1 h:1 | k:1 s:1 k:1 s:1 k:1 s:1 s:1 s:1"
+        }
+      ]
+    },
+    "boss": {
+      "seconds": 12.8,
+      "bpm": 150,
+      "loop_eighths": 64,
+      "loop": true,
+      "voices": [
+        {
+          "wave": "square",
+          "vol": 0.026,
+          "notes": "D5:3 F5:1 Eb5:2 D5:2 | C5:3 D5:1 Bb4:4 | D5:2 A5:2 G5:2 F5:2 | Eb5:4 D5:4 | F5:3 G5:1 A5:2 Bb5:2 | A5:2 G5:2 F5:4 | Eb5:2 D5:2 C5:2 Bb4:2 | A4:4 Eb5:4"
+        },
+        {
+          "wave": "triangle",
+          "vol": 0.065,
+          "notes": "D2:1 D3:1 D2:1 D3:1 Eb2:1 Eb3:1 Eb2:1 Eb3:1 | C2:1 C3:1 C2:1 C3:1 Bb1:1 Bb2:1 Bb1:1 Bb2:1 | D2:1 D3:1 D2:1 D3:1 Eb2:1 Eb3:1 Eb2:1 Eb3:1 | C2:1 C3:1 C2:1 C3:1 A1:1 A2:1 A1:1 A2:1 | D2:1 D3:1 D2:1 D3:1 Eb2:1 Eb3:1 Eb2:1 Eb3:1 | C2:1 C3:1 C2:1 C3:1 Bb1:1 Bb2:1 Bb1:1 Bb2:1 | G1:1 G2:1 G1:1 G2:1 A1:1 A2:1 A1:1 A2:1 | D2:1 D3:1 D2:1 D3:1 A1:1 A2:1 Eb2:1 Eb3:1"
+        },
+        {
+          "wave": "drums",
+          "vol": 0.034,
+          "notes": "k:1 k:1 s:1 h:1 k:1 h:1 s:1 h:1 | k:1 k:1 s:1 h:1 k:1 h:1 s:1 h:1 | k:1 k:1 s:1 h:1 k:1 h:1 s:1 h:1 | k:1 k:1 s:1 s:1 k:1 s:1 s:1 s:1 | k:1 k:1 s:1 h:1 k:1 h:1 s:1 h:1 | k:1 k:1 s:1 h:1 k:1 h:1 s:1 h:1 | k:1 k:1 s:1 h:1 k:1 h:1 s:1 h:1 | k:1 s:1 k:1 s:1 s:1 s:1 s:1 s:1"
+        }
+      ]
+    },
+    "boss2": {
+      "seconds": 10.787,
+      "bpm": 178,
+      "loop_eighths": 64,
+      "loop": true,
+      "voices": [
+        {
+          "wave": "square",
+          "vol": 0.026,
+          "notes": "D5:3 F5:1 Eb5:2 D5:2 | C5:3 D5:1 Bb4:4 | D5:2 A5:2 G5:2 F5:2 | Eb5:4 D5:4 | F5:3 G5:1 A5:2 Bb5:2 | A5:2 G5:2 F5:4 | Eb5:2 D5:2 C5:2 Bb4:2 | A4:4 Eb5:4"
+        },
+        {
+          "wave": "triangle",
+          "vol": 0.065,
+          "notes": "D2:1 D3:1 D2:1 D3:1 Eb2:1 Eb3:1 Eb2:1 Eb3:1 | C2:1 C3:1 C2:1 C3:1 Bb1:1 Bb2:1 Bb1:1 Bb2:1 | D2:1 D3:1 D2:1 D3:1 Eb2:1 Eb3:1 Eb2:1 Eb3:1 | C2:1 C3:1 C2:1 C3:1 A1:1 A2:1 A1:1 A2:1 | D2:1 D3:1 D2:1 D3:1 Eb2:1 Eb3:1 Eb2:1 Eb3:1 | C2:1 C3:1 C2:1 C3:1 Bb1:1 Bb2:1 Bb1:1 Bb2:1 | G1:1 G2:1 G1:1 G2:1 A1:1 A2:1 A1:1 A2:1 | D2:1 D3:1 D2:1 D3:1 A1:1 A2:1 Eb2:1 Eb3:1"
+        },
+        {
+          "wave": "drums",
+          "vol": 0.034,
+          "notes": "k:1 k:1 s:1 h:1 k:1 h:1 s:1 h:1 | k:1 k:1 s:1 h:1 k:1 h:1 s:1 h:1 | k:1 k:1 s:1 h:1 k:1 h:1 s:1 h:1 | k:1 k:1 s:1 s:1 k:1 s:1 s:1 s:1 | k:1 k:1 s:1 h:1 k:1 h:1 s:1 h:1 | k:1 k:1 s:1 h:1 k:1 h:1 s:1 h:1 | k:1 k:1 s:1 h:1 k:1 h:1 s:1 h:1 | k:1 s:1 k:1 s:1 s:1 s:1 s:1 s:1"
+        },
+        {
+          "wave": "square",
+          "vol": 0.014,
+          "notes": "D6:1 A5:1 F5:1 A5:1 D6:1 A5:1 F5:1 A5:1 | C6:1 G5:1 Eb5:1 G5:1 Bb5:1 F5:1 D5:1 F5:1 | D6:1 A5:1 F5:1 A5:1 D6:1 A5:1 F5:1 A5:1 | C6:1 G5:1 Eb5:1 G5:1 A5:1 E5:1 C#5:1 E5:1"
+        }
+      ]
+    }
+  }
+}

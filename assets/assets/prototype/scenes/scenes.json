@@ -1,0 +1,802 @@
+{
+  "_about": "Side-view backdrops (SCENES + drawScene). Native art size 192x112 (12x7 tiles of 16 px: 2 extra sky rows + the 5 rows listed). The game draws them at 4x (x4/ folder = exactly the game canvas, 768x448) and stretches them with CSS object-fit: cover to the 16:9 screen (object-position: center; on a phone held upright: center bottom). Native PNGs are a nearest downsample of the 4x canvas (identical except the kana written with a font on the school blackboard; use x4/school.png for that).",
+  "used_by": {
+    "title": "shrine",
+    "dialogue_and_battle": "STATIONS[step.station].scene: town (Tokyo, Kenji), school (terakoya lessons), river (kappa 1), forest (kodama), field (tanuki), pond (kappa 2), shrine (tengu, treasure, end)",
+    "wild_battles": "SCENE_BY_TILE: field (. , grass), paddy (w), river (r), hills (h), forest (T P K), beach (:)",
+    "training_battle": "field"
+  },
+  "scenes": {
+    "town": {
+      "chapter": 1,
+      "size": [
+        192,
+        112
+      ],
+      "sky": "day",
+      "custom_draw": false,
+      "tile_rows_bottom5": [
+        "kkkkkkkkkkkk",
+        "kkkkkkkkkkkk",
+        "............",
+        "..,......,..",
+        "============"
+      ],
+      "objects": [
+        [
+          "cloud",
+          20,
+          4
+        ],
+        [
+          "cloud",
+          118,
+          10
+        ],
+        [
+          "sun",
+          160,
+          4
+        ],
+        [
+          "tree",
+          0,
+          16,
+          "K"
+        ],
+        [
+          "house",
+          14,
+          16,
+          "blue"
+        ],
+        [
+          "tower",
+          50,
+          0
+        ],
+        [
+          "house",
+          132,
+          16,
+          "red"
+        ],
+        [
+          "tree",
+          166,
+          16,
+          "T"
+        ]
+      ]
+    },
+    "school": {
+      "chapter": 1,
+      "size": [
+        192,
+        112
+      ],
+      "sky": "day",
+      "custom_draw": true,
+      "tile_rows_bottom5": [
+        "ttttttttttt",
+        "ttttttttttt",
+        "ttttttttttt",
+        "ttttttttttt",
+        "ttttttttttt"
+      ],
+      "objects": []
+    },
+    "river": {
+      "chapter": 1,
+      "size": [
+        192,
+        112
+      ],
+      "sky": "day",
+      "custom_draw": false,
+      "tile_rows_bottom5": [
+        "kkkkkkkkkkkk",
+        "kkkkkkkkkkkk",
+        "rr..r....r.r",
+        "~~~~~~~~~~~~",
+        "~~~o~~~~~o~~"
+      ],
+      "objects": [
+        [
+          "cloud",
+          30,
+          6
+        ],
+        [
+          "cloud",
+          130,
+          3
+        ],
+        [
+          "tree",
+          0,
+          16,
+          "T"
+        ],
+        [
+          "tree",
+          16,
+          16,
+          "P"
+        ],
+        [
+          "tree",
+          32,
+          16,
+          "T"
+        ],
+        [
+          "tree",
+          48,
+          16,
+          "T"
+        ],
+        [
+          "tree",
+          64,
+          16,
+          "P"
+        ],
+        [
+          "tree",
+          80,
+          16,
+          "T"
+        ],
+        [
+          "tree",
+          96,
+          16,
+          "T"
+        ],
+        [
+          "tree",
+          112,
+          16,
+          "P"
+        ],
+        [
+          "tree",
+          128,
+          16,
+          "T"
+        ],
+        [
+          "tree",
+          144,
+          16,
+          "K"
+        ],
+        [
+          "tree",
+          160,
+          16,
+          "T"
+        ],
+        [
+          "tree",
+          176,
+          16,
+          "P"
+        ]
+      ]
+    },
+    "forest": {
+      "chapter": 1,
+      "size": [
+        192,
+        112
+      ],
+      "sky": "day",
+      "custom_draw": false,
+      "tile_rows_bottom5": [
+        "kkkkkkkkkkkk",
+        "kkkkkkkkkkkk",
+        "............",
+        "..,....,..,.",
+        "............"
+      ],
+      "objects": [
+        [
+          "tree",
+          0,
+          0,
+          "P"
+        ],
+        [
+          "tree",
+          14,
+          2,
+          "T"
+        ],
+        [
+          "tree",
+          30,
+          0,
+          "P"
+        ],
+        [
+          "tree",
+          148,
+          0,
+          "P"
+        ],
+        [
+          "tree",
+          162,
+          2,
+          "T"
+        ],
+        [
+          "tree",
+          176,
+          0,
+          "P"
+        ],
+        [
+          "tree",
+          0,
+          16,
+          "T"
+        ],
+        [
+          "tree",
+          20,
+          16,
+          "P"
+        ],
+        [
+          "tree",
+          38,
+          16,
+          "T"
+        ],
+        [
+          "tree",
+          138,
+          16,
+          "T"
+        ],
+        [
+          "tree",
+          156,
+          16,
+          "P"
+        ],
+        [
+          "tree",
+          176,
+          16,
+          "T"
+        ]
+      ]
+    },
+    "field": {
+      "chapter": 1,
+      "size": [
+        192,
+        112
+      ],
+      "sky": "day",
+      "custom_draw": false,
+      "tile_rows_bottom5": [
+        "kkkkkkkkkkkk",
+        "kkkkkkkkkkkk",
+        ",.,.,,.,.,.,",
+        ".,.,,.,.,.,.",
+        ",.,..,.,,.,."
+      ],
+      "objects": [
+        [
+          "sun",
+          150,
+          8
+        ],
+        [
+          "cloud",
+          20,
+          6
+        ],
+        [
+          "cloud",
+          88,
+          12
+        ],
+        [
+          "tree",
+          4,
+          16,
+          "T"
+        ],
+        [
+          "tree",
+          172,
+          16,
+          "K"
+        ]
+      ]
+    },
+    "pond": {
+      "chapter": 1,
+      "size": [
+        192,
+        112
+      ],
+      "sky": "day",
+      "custom_draw": false,
+      "tile_rows_bottom5": [
+        "kkkkkkkkkkkk",
+        "kkkkkkkkkkkk",
+        "............",
+        "r.~~~~~~~~.r",
+        "..~~o~~~o~.."
+      ],
+      "objects": [
+        [
+          "cloud",
+          40,
+          4
+        ],
+        [
+          "cloud",
+          140,
+          9
+        ],
+        [
+          "tree",
+          0,
+          16,
+          "T"
+        ],
+        [
+          "tree",
+          16,
+          16,
+          "P"
+        ],
+        [
+          "tree",
+          150,
+          16,
+          "K"
+        ],
+        [
+          "tree",
+          166,
+          16,
+          "T"
+        ]
+      ]
+    },
+    "shrine": {
+      "chapter": 1,
+      "size": [
+        192,
+        112
+      ],
+      "sky": "dusk",
+      "custom_draw": false,
+      "tile_rows_bottom5": [
+        "kkkkkkkkkkkk",
+        "kkkkkkkkkkkk",
+        "ssssssssssss",
+        "ssssssssssss",
+        "ssssssssssss"
+      ],
+      "objects": [
+        [
+          "moon",
+          152,
+          5
+        ],
+        [
+          "tree",
+          0,
+          16,
+          "K"
+        ],
+        [
+          "lantern",
+          40,
+          16
+        ],
+        [
+          "shrine",
+          72,
+          0
+        ],
+        [
+          "lantern",
+          136,
+          16
+        ],
+        [
+          "tree",
+          176,
+          16,
+          "K"
+        ]
+      ]
+    },
+    "beach": {
+      "chapter": 1,
+      "size": [
+        192,
+        112
+      ],
+      "sky": "day",
+      "custom_draw": false,
+      "tile_rows_bottom5": [
+        "kkkkkkkkkkkk",
+        "kkkkkkkkkkkk",
+        "~~~~~~~~~~~~",
+        "::::::::::::",
+        "::::::::::::"
+      ],
+      "objects": [
+        [
+          "cloud",
+          24,
+          6
+        ],
+        [
+          "cloud",
+          120,
+          2
+        ],
+        [
+          "sun",
+          160,
+          6
+        ],
+        [
+          "tree",
+          2,
+          16,
+          "P"
+        ],
+        [
+          "tree",
+          174,
+          16,
+          "P"
+        ]
+      ]
+    },
+    "hills": {
+      "chapter": 1,
+      "size": [
+        192,
+        112
+      ],
+      "sky": "day",
+      "custom_draw": false,
+      "tile_rows_bottom5": [
+        "kkkkkkkkkkkk",
+        "kkkkkkkkkkkk",
+        "hhhhhhhhhhhh",
+        "hh..hh.hhh.h",
+        "............"
+      ],
+      "objects": [
+        [
+          "cloud",
+          40,
+          4
+        ],
+        [
+          "cloud",
+          140,
+          10
+        ],
+        [
+          "tree",
+          10,
+          16,
+          "P"
+        ],
+        [
+          "tree",
+          168,
+          16,
+          "T"
+        ]
+      ]
+    },
+    "paddy": {
+      "chapter": 1,
+      "size": [
+        192,
+        112
+      ],
+      "sky": "day",
+      "custom_draw": false,
+      "tile_rows_bottom5": [
+        "kkkkkkkkkkkk",
+        "kkkkkkkkkkkk",
+        "wwwwwwwwwwww",
+        "wwwwwwwwwwww",
+        "============"
+      ],
+      "objects": [
+        [
+          "cloud",
+          30,
+          6
+        ],
+        [
+          "sun",
+          150,
+          8
+        ],
+        [
+          "tree",
+          0,
+          16,
+          "T"
+        ],
+        [
+          "tree",
+          176,
+          16,
+          "K"
+        ]
+      ]
+    },
+    "kyoto_town": {
+      "chapter": 2,
+      "size": [
+        192,
+        112
+      ],
+      "sky": "day",
+      "custom_draw": false,
+      "tile_rows_bottom5": [
+        "kkkkkkkkkkkk",
+        "kkkkkkkkkkkk",
+        "............",
+        "............",
+        "ssssssssssss"
+      ],
+      "objects": [
+        [
+          "cloud",
+          24,
+          4
+        ],
+        [
+          "cloud",
+          130,
+          10
+        ]
+      ]
+    },
+    "kyoto_river": {
+      "chapter": 2,
+      "size": [
+        192,
+        112
+      ],
+      "sky": "day",
+      "custom_draw": false,
+      "tile_rows_bottom5": [
+        "kkkkkkkkkkkk",
+        "kkkkkkkkkkkk",
+        "..K.....K...",
+        "~~~~~~~~~~~~",
+        "~~~~~~~~~~~~"
+      ],
+      "objects": [
+        [
+          "cloud",
+          30,
+          6
+        ],
+        [
+          "cloud",
+          130,
+          3
+        ]
+      ]
+    },
+    "bamboo": {
+      "chapter": 2,
+      "size": [
+        192,
+        112
+      ],
+      "sky": "day",
+      "custom_draw": false,
+      "tile_rows_bottom5": [
+        "kkkkkkkkkkkk",
+        "jjjjjjjjjjjj",
+        "jjjjjjjjjjjj",
+        "jjjj....jjjj",
+        "............"
+      ],
+      "objects": []
+    },
+    "kyoto_temple": {
+      "chapter": 2,
+      "size": [
+        192,
+        112
+      ],
+      "sky": "day",
+      "custom_draw": false,
+      "tile_rows_bottom5": [
+        "kkkkkkkkkkkk",
+        "kkkkkkkkkkkk",
+        "ssssssssssss",
+        "ssssssssssss",
+        "ssssssssssss"
+      ],
+      "objects": [
+        [
+          "cloud",
+          20,
+          6
+        ],
+        [
+          "tree",
+          0,
+          16,
+          "K"
+        ]
+      ]
+    },
+    "inari": {
+      "chapter": 2,
+      "size": [
+        192,
+        112
+      ],
+      "sky": "dusk",
+      "custom_draw": false,
+      "tile_rows_bottom5": [
+        "kkkkkkkkkkkk",
+        "kkkkkkkkkkkk",
+        "............",
+        "............",
+        "ssssssssssss"
+      ],
+      "objects": [
+        [
+          "moon",
+          152,
+          5
+        ]
+      ]
+    },
+    "kyoto_market": {
+      "chapter": 2,
+      "size": [
+        192,
+        112
+      ],
+      "sky": "day",
+      "custom_draw": false,
+      "tile_rows_bottom5": [
+        "kkkkkkkkkkkk",
+        "kkkkkkkkkkkk",
+        "............",
+        "............",
+        "nnnnnnnnnnnn"
+      ],
+      "objects": [
+        [
+          "cloud",
+          40,
+          4
+        ],
+        [
+          "cloud",
+          150,
+          8
+        ]
+      ]
+    },
+    "nara_town": {
+      "chapter": 3,
+      "size": [
+        192,
+        112
+      ],
+      "sky": "day",
+      "custom_draw": false,
+      "tile_rows_bottom5": [
+        "kkkkkkkkkkkk",
+        "kkkkkkkkkkkk",
+        "............",
+        "............",
+        "ssssssssssss"
+      ],
+      "objects": [
+        [
+          "cloud",
+          30,
+          6
+        ],
+        [
+          "cloud",
+          140,
+          4
+        ]
+      ]
+    },
+    "nara_hill": {
+      "chapter": 3,
+      "size": [
+        192,
+        112
+      ],
+      "sky": "day",
+      "custom_draw": false,
+      "tile_rows_bottom5": [
+        "kkkkkkkkkkkk",
+        "kkkkkkkkkkkk",
+        "............",
+        "............",
+        "ssssssssssss"
+      ],
+      "objects": [
+        [
+          "cloud",
+          50,
+          8
+        ]
+      ]
+    },
+    "nara_temple": {
+      "chapter": 3,
+      "size": [
+        192,
+        112
+      ],
+      "sky": "day",
+      "custom_draw": false,
+      "tile_rows_bottom5": [
+        "kkkkkkkkkkkk",
+        "kkkkkkkkkkkk",
+        "ssssssssssss",
+        "ssssssssssss",
+        "ssssssssssss"
+      ],
+      "objects": [
+        [
+          "cloud",
+          20,
+          6
+        ]
+      ]
+    },
+    "nara_pond": {
+      "chapter": 3,
+      "size": [
+        192,
+        112
+      ],
+      "sky": "dusk",
+      "custom_draw": false,
+      "tile_rows_bottom5": [
+        "kkkkkkkkkkkk",
+        "kkkkkkkkkkkk",
+        "............",
+        "~~~~~~~~~~~~",
+        "~~~~~~~~~~~~"
+      ],
+      "objects": [
+        [
+          "moon",
+          30,
+          6
+        ]
+      ]
+    }
+  }
+}

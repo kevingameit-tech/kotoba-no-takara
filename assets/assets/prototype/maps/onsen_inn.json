@@ -1,0 +1,97 @@
+{
+  "id": "onsen_inn",
+  "chapter": 1,
+  "size_tiles": [
+    12,
+    9
+  ],
+  "tile_px": 16,
+  "size_px": [
+    192,
+    144
+  ],
+  "wrap": false,
+  "theme": "room",
+  "room_kind": "onsen",
+  "png": "onsen_inn.png",
+  "rows": [
+    "xWWWWWWWWWWx",
+    "xWWWWWWWWWWx",
+    "xttttttbbbbx",
+    "xttttttbbbbx",
+    "xttttttbbbbx",
+    "xttttttbbbbx",
+    "xttttttttttx",
+    "xttttttttttx",
+    "xxxxxDDxxxxx"
+  ],
+  "blocked": [
+    "############",
+    "############",
+    "#......#####",
+    "#......#####",
+    "#......#####",
+    "#.###..#####",
+    "#..........#",
+    "#..........#",
+    "#####..#####"
+  ],
+  "doors": {},
+  "objects": [
+    {
+      "kind": "window",
+      "x": 2,
+      "y": 0,
+      "w": 3,
+      "h": 1
+    },
+    {
+      "kind": "table",
+      "x": 2,
+      "y": 5,
+      "w": 3,
+      "h": 1
+    }
+  ],
+  "places": [
+    {
+      "kind": "npc",
+      "x": 3,
+      "y": 4,
+      "sprite": "obaasan",
+      "role": "shop",
+      "shop": "inn",
+      "words": [
+        "oyu",
+        "natsu",
+        "aki"
+      ],
+      "name": {
+        "ro": "Hangița",
+        "en": "The innkeeper"
+      },
+      "line": {
+        "text": {
+          "ro": "Apa caldă vine din munte, vara și toamna, în tot anul.",
+          "en": "The hot water comes from the mountain, summer and autumn, all year."
+        },
+        "ja": "おゆに はいって！",
+        "romaji": "Oyu ni haitte!"
+      }
+    }
+  ],
+  "stations": [],
+  "rooms_exiting_here": [],
+  "room_exit": {
+    "map": "onsen",
+    "x": 7,
+    "y": 8,
+    "dir": "down"
+  },
+  "town_gates": null,
+  "town_exit": null,
+  "crowd": null,
+  "birds": null,
+  "vending": [],
+  "signboards": []
+}

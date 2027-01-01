@@ -1,0 +1,105 @@
+{
+  "id": "shop_obaa",
+  "chapter": 1,
+  "size_tiles": [
+    12,
+    9
+  ],
+  "tile_px": 16,
+  "size_px": [
+    192,
+    144
+  ],
+  "wrap": false,
+  "theme": "room",
+  "room_kind": "shop",
+  "png": "shop_obaa.png",
+  "rows": [
+    "xWWWWWWWWWWx",
+    "xWWWWWWWWWWx",
+    "xffffffffffx",
+    "xffffffffffx",
+    "xWWWWWWWWWWx",
+    "xffffffffffx",
+    "xffffffffffx",
+    "xffffffffffx",
+    "xxxxxDDxxxxx"
+  ],
+  "blocked": [
+    "############",
+    "############",
+    "#####..#####",
+    "#..........#",
+    "############",
+    "#..........#",
+    "#..........#",
+    "#..........#",
+    "#####..#####"
+  ],
+  "doors": {},
+  "objects": [
+    {
+      "kind": "shelf",
+      "x": 1,
+      "y": 2,
+      "w": 4,
+      "h": 1
+    },
+    {
+      "kind": "shelf",
+      "x": 7,
+      "y": 2,
+      "w": 4,
+      "h": 1
+    },
+    {
+      "kind": "counter",
+      "x": 2,
+      "y": 4,
+      "w": 3,
+      "h": 1
+    },
+    {
+      "kind": "counter",
+      "x": 6,
+      "y": 4,
+      "w": 4,
+      "h": 1
+    }
+  ],
+  "places": [
+    {
+      "kind": "npc",
+      "x": 5,
+      "y": 3,
+      "sprite": "obaasan",
+      "role": "shop",
+      "name": {
+        "ro": "Obaa-san, negustoreasa",
+        "en": "Obaa-san, the shopkeeper"
+      },
+      "line": {
+        "text": {
+          "ro": "Bine ai venit! Un onigiri îți dă putere în luptă.",
+          "en": "Welcome! An onigiri gives you strength in battle."
+        },
+        "ja": "いらっしゃい！",
+        "romaji": "Irasshai!"
+      }
+    }
+  ],
+  "stations": [],
+  "rooms_exiting_here": [],
+  "room_exit": {
+    "map": "tokyo",
+    "x": 25,
+    "y": 29,
+    "dir": "down"
+  },
+  "town_gates": null,
+  "town_exit": null,
+  "crowd": null,
+  "birds": null,
+  "vending": [],
+  "signboards": []
+}

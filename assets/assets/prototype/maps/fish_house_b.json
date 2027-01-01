@@ -1,0 +1,115 @@
+{
+  "id": "fish_house_b",
+  "chapter": 1,
+  "size_tiles": [
+    12,
+    9
+  ],
+  "tile_px": 16,
+  "size_px": [
+    192,
+    144
+  ],
+  "wrap": false,
+  "theme": "room",
+  "room_kind": "house",
+  "png": "fish_house_b.png",
+  "rows": [
+    "xWWWWWWWWWWx",
+    "xWWWWWWWWWWx",
+    "xttttttttttx",
+    "xttttttttttx",
+    "xttttttttttx",
+    "xttttttttttx",
+    "xttttttttttx",
+    "xttttttttttx",
+    "xxxxxDDxxxxx"
+  ],
+  "blocked": [
+    "############",
+    "############",
+    "##.........#",
+    "#.......##.#",
+    "#...###.##.#",
+    "#..........#",
+    "#.........##",
+    "#..........#",
+    "#####..#####"
+  ],
+  "doors": {},
+  "objects": [
+    {
+      "kind": "table",
+      "x": 4,
+      "y": 4,
+      "w": 3,
+      "h": 1
+    },
+    {
+      "kind": "futon",
+      "x": 8,
+      "y": 3,
+      "w": 2,
+      "h": 2
+    },
+    {
+      "kind": "tansu",
+      "x": 1,
+      "y": 2,
+      "w": 1,
+      "h": 1
+    },
+    {
+      "kind": "window",
+      "x": 3,
+      "y": 0,
+      "w": 2,
+      "h": 1
+    },
+    {
+      "kind": "plant",
+      "x": 10,
+      "y": 6,
+      "w": 1,
+      "h": 1
+    }
+  ],
+  "places": [
+    {
+      "kind": "npc",
+      "x": 8,
+      "y": 6,
+      "sprite": "kid2",
+      "words": [
+        "ame",
+        "sora"
+      ],
+      "name": {
+        "ro": "Un copil",
+        "en": "A kid"
+      },
+      "line": {
+        "text": {
+          "ro": "Cerul e gri... azi plouă, nu ieșim cu barca.",
+          "en": "The sky is grey... it rains today, no boat."
+        },
+        "ja": "あめだ…",
+        "romaji": "Ame da..."
+      }
+    }
+  ],
+  "stations": [],
+  "rooms_exiting_here": [],
+  "room_exit": {
+    "map": "fishing",
+    "x": 11,
+    "y": 8,
+    "dir": "down"
+  },
+  "town_gates": null,
+  "town_exit": null,
+  "crowd": null,
+  "birds": null,
+  "vending": [],
+  "signboards": []
+}

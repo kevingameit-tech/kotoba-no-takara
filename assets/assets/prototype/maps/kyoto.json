@@ -1,0 +1,957 @@
+{
+  "id": "kyoto",
+  "chapter": 2,
+  "size_tiles": [
+    62,
+    40
+  ],
+  "tile_px": 16,
+  "size_px": [
+    992,
+    640
+  ],
+  "wrap": false,
+  "theme": "city",
+  "room_kind": null,
+  "png": "kyoto.png",
+  "rows": [
+    "P^^^P^^^P^^^P^^^P^^^P^^^P^^^P^^^P^^^P^^^P^^^P^^^P^^^P^^^P^^^P^",
+    "^P^^^P^^^P^^^P^^^P^^^P^^^P^^^P^^^P^^^P^^^P^^^P^^^P^^^P^^^P^^^P",
+    "^^TPPPPTPPPPTPPPPTPssssssssssPPPTPPPPTPPPPTPPPPTPPPPTPPPPTPP^^",
+    "^^PTPPPPTPPPPTPPPPTssssssssssPPPPTPPPPTPPPPTPPPPTPPPPTPPPPTP^^",
+    "P^PPTPPPPTPPPPTPPPPssssssssssTPPPPTPPPPTPPPPTPPPPTPPPPTPPPPTP^",
+    "^PPPPTPPPPTPPPPTPPPPTPyyyyPPPPTPPPPTPPPPTPPPPTPPPPTPPPPTPPPP^P",
+    "^^PPPPTPPPPTPPPPTPPPPTyyyyTPPPPTPPPPTPPPPTPPPPTPPPPTPPPPTPPP^^",
+    "^^TPPPPTPPPPTPPPPTPPPPyyyyPTPPPPTPPPPTPPPPTPPPPTPPPPTPPPPTPP^^",
+    "P^PTPPPPTPPPPTPPPPTPPPyyyyPPTPPPPTPPPPTPPPPTPPPPTPPPPTPPPPTPP^",
+    "^PPPTPPPPTPPPPTPPPPTPPyyyyPPPTPPPPTPPPPTPPPPTPPPPTPPPPTPPPPT^P",
+    "^^jjjjjjjjjjjjjjjj....yyyy...sssssKsssssssssssTPPPTPPPTPPPTP^^",
+    "^^jjjj=======jjjjj....ssss...sssssssssssssssKsPTPPPTPPPTPPPT^^",
+    "P^jj......jj=jjjjj....ssssssssssssssssssssssssPPTPPPTPPPTPPPP^",
+    "^Pjj......jj=jjjjj....ssssssssssssssssssssssssPPPTPPPTPPPTPP^P",
+    "^^jj......jj===========sss...sssssssssssssssssTPPPTPPPTPPPTP^^",
+    "^^jjjjjjjjjjjjjjjj....ssss...sssssssssssssssssPTPPPTPPPTPPPT^^",
+    "P^jjjjjjjjjjjjjjjj....ssss.fffffffssssssssssssPPTPPPTPPPTPPPP^",
+    "^Pjjjjjjjjjjjjjjjj....ssss.fffffffssssssssssssPPPTPPPTPPPTPP^P",
+    "^^..K....K.....K......................K....K................^^",
+    "^^~~~~~~~~~~~~~~~~~~~~####~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^",
+    "P^~~~~~~~~~~~~~~~~~~~~####~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~P^",
+    "^P~~~~~~~~~~~~~~~~~~~~####~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^P",
+    "^^...K......K.........ssss.....K........K...K..K.....K....K.^^",
+    "^^....................ssss..................................^^",
+    "P^........=...........ssss...........=......................P^",
+    "^P........=...........ssss...........=......................^P",
+    "^^........=...........ssss...........=......................^^",
+    "^^........=...........ssss...........=......................^^",
+    "P^.sssssss=ssssssssssssssssssssssssss=sssssssnnnnnnnnnnnnnn.P^",
+    "^P.sssssss=ssssssssssssssssssssssssss=sssssssnnnnnnnnnnnnnn.^P",
+    "^^........=...........ssss...........=......................^^",
+    "^^........=...........ssss...........=......................^^",
+    "P^.K......=...........ssss...........=......K...............P^",
+    "^P............ssssssssssssssssssss..........................^P",
+    "^^............ssssssssssssssssssss..........................^^",
+    "^^............ssssssssssssssssssss.......................K..^^",
+    "P^............ssssssssssssssssssss................K.........P^",
+    "^P............sKssssssssssssssssKs..........................^P",
+    "^^P^^^P^^^P^^^ssssssssssssssssssssP^^^P^^^P^^^P^^^P^^^P^^^P^^^",
+    "^^^P^^^P^^^P^^^P^^^P..ssss..^^^P^^^P^^^P^^^P^^^P^^^P^^^P^^^P^^"
+  ],
+  "blocked": [
+    "##############################################################",
+    "##############################################################",
+    "####################..###...##################################",
+    "###################.#.###..#.#################################",
+    "###################..........#################################",
+    "######################....####################################",
+    "######################....####################################",
+    "######################....####################################",
+    "######################....####################################",
+    "######################....####################################",
+    "##################..............#######..###..################",
+    "######.......#####..............#######..####.################",
+    "####......##.#####..............#######..###..################",
+    "####......##.#####..............#######..###..################",
+    "####......##.............................###..################",
+    "##################............#........#......################",
+    "##################..........#..#..............################",
+    "##################............................################",
+    "##..#....#.....#......................#....#................##",
+    "######################....####################################",
+    "######################....####################################",
+    "######################....####################################",
+    "##...#......#..................#........#...#..#.....#....#.##",
+    "##..........................................................##",
+    "##.######..####.###........########...#######...............##",
+    "##.######..####.###........########...#######.########.####.##",
+    "##.######..##.#.###........########...#######.########.####.##",
+    "##............................................########.####.##",
+    "##..........................................................##",
+    "##..........................................................##",
+    "##.######..####..####......#######....#######.########.####.##",
+    "##.######..####..####......#######....#######.########.####.##",
+    "##.######..####..##.#......#######....#######.########.####.##",
+    "##............#..................#..........................##",
+    "##..............................................#...#...#...##",
+    "##.......................................................#..##",
+    "##...............#............#...................#.........##",
+    "##.............#................#...........................##",
+    "##############....................############################",
+    "####################........##################################"
+  ],
+  "doors": {
+    "13,26": "kyoto_shop",
+    "19,32": "kyoto_tea"
+  },
+  "objects": [
+    {
+      "kind": "shrine",
+      "x": 22,
+      "y": 2,
+      "w": 1,
+      "h": 1
+    },
+    {
+      "kind": "fox_statue",
+      "x": 20,
+      "y": 3,
+      "w": 1,
+      "h": 1
+    },
+    {
+      "kind": "fox_statue",
+      "x": 27,
+      "y": 3,
+      "w": 1,
+      "h": 1,
+      "extra": {
+        "flip": true
+      }
+    },
+    {
+      "kind": "lantern",
+      "x": 19,
+      "y": 2,
+      "w": 1,
+      "h": 1
+    },
+    {
+      "kind": "lantern",
+      "x": 28,
+      "y": 2,
+      "w": 1,
+      "h": 1
+    },
+    {
+      "kind": "temple",
+      "x": 32,
+      "y": 10,
+      "w": 7,
+      "h": 4
+    },
+    {
+      "kind": "pagoda",
+      "x": 41,
+      "y": 10,
+      "w": 3,
+      "h": 5
+    },
+    {
+      "kind": "lantern",
+      "x": 30,
+      "y": 15,
+      "w": 1,
+      "h": 1
+    },
+    {
+      "kind": "lantern",
+      "x": 39,
+      "y": 15,
+      "w": 1,
+      "h": 1
+    },
+    {
+      "kind": "bench",
+      "x": 28,
+      "y": 16,
+      "w": 1,
+      "h": 1
+    },
+    {
+      "kind": "bench",
+      "x": 31,
+      "y": 16,
+      "w": 1,
+      "h": 1
+    },
+    {
+      "kind": "machiya",
+      "x": 3,
+      "y": 24,
+      "w": 3,
+      "h": 3,
+      "extra": {
+        "color": 0
+      }
+    },
+    {
+      "kind": "machiya",
+      "x": 6,
+      "y": 24,
+      "w": 3,
+      "h": 3,
+      "extra": {
+        "color": 1
+      }
+    },
+    {
+      "kind": "shop",
+      "x": 11,
+      "y": 24,
+      "w": 4,
+      "h": 3,
+      "extra": {
+        "sign": "カメラ",
+        "door": [
+          13,
+          26
+        ],
+        "room": "kyoto_shop",
+        "color": 8
+      }
+    },
+    {
+      "kind": "machiya",
+      "x": 16,
+      "y": 24,
+      "w": 3,
+      "h": 3,
+      "extra": {
+        "color": 0
+      }
+    },
+    {
+      "kind": "shop",
+      "x": 17,
+      "y": 30,
+      "w": 4,
+      "h": 3,
+      "extra": {
+        "sign": "おちゃ",
+        "door": [
+          19,
+          32
+        ],
+        "room": "kyoto_tea",
+        "color": 6
+      }
+    },
+    {
+      "kind": "machiya",
+      "x": 3,
+      "y": 30,
+      "w": 3,
+      "h": 3,
+      "extra": {
+        "color": 1
+      }
+    },
+    {
+      "kind": "machiya",
+      "x": 6,
+      "y": 30,
+      "w": 3,
+      "h": 3,
+      "extra": {
+        "color": 0
+      }
+    },
+    {
+      "kind": "shop",
+      "x": 11,
+      "y": 30,
+      "w": 4,
+      "h": 3,
+      "extra": {
+        "sign": "ココア",
+        "color": 4
+      }
+    },
+    {
+      "kind": "shop",
+      "x": 27,
+      "y": 24,
+      "w": 5,
+      "h": 3,
+      "extra": {
+        "sign": "ホテル",
+        "color": 0
+      }
+    },
+    {
+      "kind": "machiya",
+      "x": 32,
+      "y": 24,
+      "w": 3,
+      "h": 3,
+      "extra": {
+        "color": 1
+      }
+    },
+    {
+      "kind": "shop",
+      "x": 38,
+      "y": 24,
+      "w": 4,
+      "h": 3,
+      "extra": {
+        "sign": "メロン",
+        "color": 2
+      }
+    },
+    {
+      "kind": "machiya",
+      "x": 42,
+      "y": 24,
+      "w": 3,
+      "h": 3,
+      "extra": {
+        "color": 0
+      }
+    },
+    {
+      "kind": "shop",
+      "x": 27,
+      "y": 30,
+      "w": 4,
+      "h": 3,
+      "extra": {
+        "sign": "アイス",
+        "color": 3
+      }
+    },
+    {
+      "kind": "machiya",
+      "x": 31,
+      "y": 30,
+      "w": 3,
+      "h": 3,
+      "extra": {
+        "color": 0
+      }
+    },
+    {
+      "kind": "shop",
+      "x": 38,
+      "y": 30,
+      "w": 4,
+      "h": 3,
+      "extra": {
+        "sign": "トマト",
+        "color": 7
+      }
+    },
+    {
+      "kind": "machiya",
+      "x": 42,
+      "y": 30,
+      "w": 3,
+      "h": 3,
+      "extra": {
+        "color": 1
+      }
+    },
+    {
+      "kind": "lantern",
+      "x": 14,
+      "y": 33,
+      "w": 1,
+      "h": 1
+    },
+    {
+      "kind": "lantern",
+      "x": 33,
+      "y": 33,
+      "w": 1,
+      "h": 1
+    },
+    {
+      "kind": "bench",
+      "x": 17,
+      "y": 36,
+      "w": 1,
+      "h": 1
+    },
+    {
+      "kind": "bench",
+      "x": 30,
+      "y": 36,
+      "w": 1,
+      "h": 1
+    },
+    {
+      "kind": "market",
+      "x": 46,
+      "y": 25,
+      "w": 4,
+      "h": 3,
+      "extra": {
+        "sign": "パン",
+        "color": 0
+      }
+    },
+    {
+      "kind": "market",
+      "x": 50,
+      "y": 25,
+      "w": 4,
+      "h": 3,
+      "extra": {
+        "sign": "ゲーム",
+        "color": 1
+      }
+    },
+    {
+      "kind": "market",
+      "x": 55,
+      "y": 25,
+      "w": 4,
+      "h": 3,
+      "extra": {
+        "sign": "テレビ",
+        "color": 2
+      }
+    },
+    {
+      "kind": "market",
+      "x": 46,
+      "y": 30,
+      "w": 4,
+      "h": 3,
+      "extra": {
+        "sign": "ジュース",
+        "color": 3
+      }
+    },
+    {
+      "kind": "market",
+      "x": 50,
+      "y": 30,
+      "w": 4,
+      "h": 3,
+      "extra": {
+        "sign": "ケーキ",
+        "color": 4
+      }
+    },
+    {
+      "kind": "market",
+      "x": 55,
+      "y": 30,
+      "w": 4,
+      "h": 3,
+      "extra": {
+        "sign": "コーヒー",
+        "color": 5
+      }
+    },
+    {
+      "kind": "bench",
+      "x": 52,
+      "y": 34,
+      "w": 1,
+      "h": 1
+    },
+    {
+      "kind": "lantern",
+      "x": 48,
+      "y": 34,
+      "w": 1,
+      "h": 1
+    },
+    {
+      "kind": "lantern",
+      "x": 56,
+      "y": 34,
+      "w": 1,
+      "h": 1
+    }
+  ],
+  "places": [
+    {
+      "kind": "npc",
+      "x": 20,
+      "y": 28,
+      "sprite": "maiko",
+      "words": [
+        "konnichiwa"
+      ],
+      "name": {
+        "ro": "O maiko",
+        "en": "A maiko"
+      },
+      "line": {
+        "text": {
+          "ro": "Bine ai venit! Așa salutăm noi în Kyoto: „okoshiyasu”.",
+          "en": "Welcome! This is how we greet people in Kyoto: “okoshiyasu”."
+        },
+        "ja": "おこしやす！",
+        "romaji": "Okoshiyasu!"
+      }
+    },
+    {
+      "kind": "npc",
+      "x": 30,
+      "y": 35,
+      "sprite": "tourist2",
+      "quest": "q_k_cocoa",
+      "name": {
+        "ro": "O turistă înghețată",
+        "en": "A frozen tourist"
+      },
+      "line": {
+        "text": {
+          "ro": "Brr, ce frig e în templele astea!",
+          "en": "Brr, these temples are so cold!"
+        },
+        "ja": "さむい！",
+        "romaji": "Samui!"
+      }
+    },
+    {
+      "kind": "npc",
+      "x": 33,
+      "y": 28,
+      "sprite": "kid2",
+      "quest": "q_k_ice",
+      "wander": 2,
+      "name": {
+        "ro": "Un copil",
+        "en": "A kid"
+      },
+      "line": {
+        "text": {
+          "ro": "Vreau ceva dulce! Dar nu pot citi firmele...",
+          "en": "I want something sweet! But I can't read the signs..."
+        },
+        "ja": "あまい もの！",
+        "romaji": "Amai mono!"
+      }
+    },
+    {
+      "kind": "npc",
+      "x": 25,
+      "y": 23,
+      "sprite": "salaryman2",
+      "quest": "q_k_hotel",
+      "name": {
+        "ro": "Un călător rătăcit",
+        "en": "A lost traveller"
+      },
+      "line": {
+        "text": {
+          "ro": "Am rezervare la un hotel, dar nu-l găsesc.",
+          "en": "I have a booking at a hotel, but I can't find it."
+        },
+        "ja": "ホテルは どこ？",
+        "romaji": "Hoteru wa doko?"
+      }
+    },
+    {
+      "kind": "npc",
+      "x": 37,
+      "y": 16,
+      "sprite": "monk",
+      "words": [
+        "tera"
+      ],
+      "name": {
+        "ro": "Un călugăr",
+        "en": "A monk"
+      },
+      "line": {
+        "text": {
+          "ro": "Pagoda are cinci acoperișuri. Fiecare e un element: pământ, apă, foc, vânt, cer.",
+          "en": "The pagoda has five roofs. Each is an element: earth, water, fire, wind, sky."
+        },
+        "ja": "ごじゅうのとう。",
+        "romaji": "Gojuu no tou."
+      }
+    },
+    {
+      "kind": "npc",
+      "x": 6,
+      "y": 27,
+      "sprite": "neko3",
+      "wander": 3,
+      "name": {
+        "ro": "O pisică neagră",
+        "en": "A black cat"
+      },
+      "line": {
+        "text": {
+          "ro": "Miau? (Nu e nekomata. Are o singură coadă.)",
+          "en": "Meow? (It isn't the nekomata. It has only one tail.)"
+        },
+        "ja": "にゃあ？",
+        "romaji": "Nyaa?"
+      }
+    },
+    {
+      "kind": "npc",
+      "x": 40,
+      "y": 35,
+      "sprite": "student2",
+      "wander": 2,
+      "words": [
+        "kawa"
+      ],
+      "name": {
+        "ro": "O studentă",
+        "en": "A student"
+      },
+      "line": {
+        "text": {
+          "ro": "Vara, restaurantele scot terase deasupra râului Kamo.",
+          "en": "In summer, the restaurants put terraces out over the Kamo river."
+        },
+        "ja": "なつは かわの うえで たべるよ。",
+        "romaji": "Natsu wa kawa no ue de taberu yo."
+      }
+    },
+    {
+      "kind": "sign",
+      "x": 21,
+      "y": 23,
+      "text": {
+        "ro": "Râul Kamo",
+        "en": "The Kamo river"
+      },
+      "ja": "かもがわ",
+      "romaji": "kamogawa"
+    },
+    {
+      "kind": "sign",
+      "x": 21,
+      "y": 11,
+      "text": {
+        "ro": "Fushimi Inari: o mie de porți torii",
+        "en": "Fushimi Inari: a thousand torii gates"
+      },
+      "ja": "ふしみいなり",
+      "romaji": "fushimi inari"
+    },
+    {
+      "kind": "sign",
+      "x": 21,
+      "y": 34,
+      "text": {
+        "ro": "Kyoto",
+        "en": "Kyoto"
+      },
+      "ja": "きょうと",
+      "romaji": "kyouto"
+    },
+    {
+      "kind": "npc",
+      "x": 47,
+      "y": 28,
+      "sprite": "obaasan",
+      "words": [
+        "pan"
+      ],
+      "name": {
+        "ro": "Brutăreasa",
+        "en": "The baker"
+      },
+      "line": {
+        "text": {
+          "ro": "Pâine caldă! Gustă, e pufoasă.",
+          "en": "Warm bread! Have a taste, it's fluffy."
+        },
+        "ja": "パンは いかが？",
+        "romaji": "Pan wa ikaga?"
+      }
+    },
+    {
+      "kind": "npc",
+      "x": 55,
+      "y": 28,
+      "sprite": "kid2",
+      "words": [
+        "geemu"
+      ],
+      "name": {
+        "ro": "Un copil",
+        "en": "A kid"
+      },
+      "line": {
+        "text": {
+          "ro": "Am un joc nou! Vrei să ne jucăm?",
+          "en": "I've got a new game! Want to play?"
+        },
+        "ja": "ゲーム、しようよ！",
+        "romaji": "Geemu, shiyou yo!"
+      }
+    },
+    {
+      "kind": "npc",
+      "x": 50,
+      "y": 34,
+      "sprite": "tourist2",
+      "quest": "q_k_romania",
+      "name": {
+        "ro": "O turistă din România",
+        "en": "A tourist from Romania"
+      },
+      "line": {
+        "text": {
+          "ro": "Bună! Și eu sunt din România!",
+          "en": "Hi! I'm from Romania too!"
+        },
+        "ja": "ルーマニアから きました！",
+        "romaji": "Ruumania kara kimashita!"
+      }
+    },
+    {
+      "kind": "sign",
+      "x": 45,
+      "y": 27,
+      "text": {
+        "ro": "Piața Nishiki",
+        "en": "Nishiki market"
+      },
+      "ja": "にしきいちば",
+      "romaji": "nishiki ichiba"
+    }
+  ],
+  "stations": [
+    {
+      "station": "k_gate",
+      "map": "kyoto",
+      "x": 23,
+      "y": 35,
+      "sprite": "miko",
+      "scene": "kyoto_town",
+      "talk": true
+    },
+    {
+      "station": "k_street",
+      "map": "kyoto",
+      "x": 12,
+      "y": 29,
+      "sprite": "nekomata",
+      "scene": "kyoto_town"
+    },
+    {
+      "station": "k_river",
+      "map": "kyoto",
+      "x": 26,
+      "y": 17,
+      "sprite": "rokurokubi",
+      "scene": "kyoto_river"
+    },
+    {
+      "station": "k_bamboo",
+      "map": "kyoto",
+      "x": 7,
+      "y": 13,
+      "sprite": "kamaitachi",
+      "scene": "bamboo",
+      "wander": true
+    },
+    {
+      "station": "k_temple",
+      "map": "kyoto",
+      "x": 35,
+      "y": 15,
+      "sprite": "oni",
+      "scene": "kyoto_temple"
+    },
+    {
+      "station": "k_inari",
+      "map": "kyoto",
+      "x": 23,
+      "y": 4,
+      "sprite": "kyuubi",
+      "scene": "inari"
+    },
+    {
+      "station": "k_market",
+      "map": "kyoto",
+      "x": 52,
+      "y": 28,
+      "sprite": "oogasa",
+      "scene": "kyoto_market"
+    },
+    {
+      "station": "k_cafe",
+      "map": "kyoto",
+      "x": 57,
+      "y": 29,
+      "sprite": "oochochin",
+      "scene": "kyoto_market"
+    }
+  ],
+  "rooms_exiting_here": [
+    {
+      "room": "kyoto_shop",
+      "exit_to": {
+        "map": "kyoto",
+        "x": 13,
+        "y": 27,
+        "dir": "down"
+      }
+    },
+    {
+      "room": "kyoto_tea",
+      "exit_to": {
+        "map": "kyoto",
+        "x": 19,
+        "y": 33,
+        "dir": "down"
+      }
+    }
+  ],
+  "room_exit": null,
+  "town_gates": null,
+  "town_exit": {
+    "x": 15,
+    "y": 53,
+    "dir": "down"
+  },
+  "crowd": null,
+  "birds": [
+    [
+      18,
+      35
+    ],
+    [
+      29,
+      34
+    ],
+    [
+      16,
+      36
+    ]
+  ],
+  "vending": [],
+  "signboards": [
+    {
+      "kind": "shop",
+      "x": 11,
+      "y": 24,
+      "w": 4,
+      "h": 3,
+      "sign": "カメラ",
+      "room": "kyoto_shop"
+    },
+    {
+      "kind": "shop",
+      "x": 17,
+      "y": 30,
+      "w": 4,
+      "h": 3,
+      "sign": "おちゃ",
+      "room": "kyoto_tea"
+    },
+    {
+      "kind": "shop",
+      "x": 11,
+      "y": 30,
+      "w": 4,
+      "h": 3,
+      "sign": "ココア",
+      "room": null
+    },
+    {
+      "kind": "shop",
+      "x": 27,
+      "y": 24,
+      "w": 5,
+      "h": 3,
+      "sign": "ホテル",
+      "room": null
+    },
+    {
+      "kind": "shop",
+      "x": 38,
+      "y": 24,
+      "w": 4,
+      "h": 3,
+      "sign": "メロン",
+      "room": null
+    },
+    {
+      "kind": "shop",
+      "x": 27,
+      "y": 30,
+      "w": 4,
+      "h": 3,
+      "sign": "アイス",
+      "room": null
+    },
+    {
+      "kind": "shop",
+      "x": 38,
+      "y": 30,
+      "w": 4,
+      "h": 3,
+      "sign": "トマト",
+      "room": null
+    },
+    {
+      "kind": "market",
+      "x": 46,
+      "y": 25,
+      "w": 4,
+      "h": 3,
+      "sign": "パン",
+      "room": null
+    },
+    {
+      "kind": "market",
+      "x": 50,
+      "y": 25,
+      "w": 4,
+      "h": 3,
+      "sign": "ゲーム",
+      "room": null
+    },
+    {
+      "kind": "market",
+      "x": 55,
+      "y": 25,
+      "w": 4,
+      "h": 3,
+      "sign": "テレビ",
+      "room": null
+    },
+    {
+      "kind": "market",
+      "x": 46,
+      "y": 30,
+      "w": 4,
+      "h": 3,
+      "sign": "ジュース",
+      "room": null
+    },
+    {
+      "kind": "market",
+      "x": 50,
+      "y": 30,
+      "w": 4,
+      "h": 3,
+      "sign": "ケーキ",
+      "room": null
+    },
+    {
+      "kind": "market",
+      "x": 55,
+      "y": 30,
+      "w": 4,
+      "h": 3,
+      "sign": "コーヒー",
+      "room": null
+    }
+  ]
+}
